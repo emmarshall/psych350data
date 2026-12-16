@@ -15,7 +15,7 @@ export_superman_combined_sav(
 \item{use_sentinel}{If TRUE (default), NA becomes -99 with SPSS missing codes.}
 }
 \value{
-Invisibly returns the labelled data frame.
+Invisibly returns the labeled data frame.
 }
 \description{
 Exports the joined Superman movies + actor dataset with full SPSS labels.

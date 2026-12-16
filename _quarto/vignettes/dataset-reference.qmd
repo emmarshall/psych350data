@@ -68,7 +68,7 @@ For guidance on how to use these datasets, see the [Getting Started](getting-sta
 |                         |                                 |                                     |
 |                         | `export_tip_jokes_sav()`        |                                     |
 +-------------------------+---------------------------------+-------------------------------------+
-| `mcu`                   | `prep_mcu()`                    | IMDb via openintro package          |
+| `mcu`                   | `prep_mcu()`                    | IMDb, through the openintro package |
 |                         |                                 |                                     |
 |                         | `label_mcu()`                   |                                     |
 |                         |                                 |                                     |
@@ -104,7 +104,7 @@ For guidance on how to use these datasets, see the [Getting Started](getting-sta
 |                         |                                 |                                     |
 |                         | `export_huskers_sav()`          |                                     |
 +-------------------------+---------------------------------+-------------------------------------+
-| `cheese_data`           | `prep_cheese()`                 | cheese.com via TidyTuesday          |
+| `cheese_data`           | `prep_cheese()`                 | cheese.com, through TidyTuesday     |
 |                         |                                 |                                     |
 |                         | `label_cheese()`                |                                     |
 |                         |                                 |                                     |
@@ -157,7 +157,7 @@ Use `list_datasets()` to see all available dataset names from the R console.
 
 ## How Categorical Variables Work
 
-**In R (raw):** Categorical variables use human-readable character values like `"Film"`, `"Control"`, or `"Minimal"`. These are ideal for plotting and exploration.
+**In R (raw):** Categorical variables use human-readable character values like `"Film"`, `"Control"`, or `"Minimal"`. These work well for plotting and exploration.
 
 **After `prep_*()`:** Character categories are replaced with numeric codes that match SPSS. Use this when your R output needs to match SPSS output or when working with psych350lab functions.
 
@@ -282,7 +282,7 @@ glimpse(hotones)
 
 **Dataset:** `hotones_sauces` \| **Export:** `export_hotones_sauces_sav()`
 
-Data on the hot sauces used in each season and position of Hot Ones, including Scoville Heat Unit (SHU) ratings. All variables are numeric — no categorical conversion needed.
+Data on the hot sauces used in each season and position of Hot Ones, including Scoville Heat Unit (SHU) ratings. All variables are numeric, so no categorical conversion is needed.
 
 **Source:** [Hot Ones / First We Feast](https://www.youtube.com/firstwefeast) (YouTube).
 
@@ -296,7 +296,7 @@ glimpse(hotones_sauces)
 
 **Dataset:** `hotones_episodes` \| **Export:** `export_hotones_episodes_sav()`
 
-Episode-level data from Hot Ones including guest names, episode titles, and YouTube engagement metrics (views, likes, comments). All variables are numeric or character — no categorical conversion needed.
+Episode-level data from Hot Ones including guest names, episode titles, and YouTube engagement metrics (views, likes, comments). All variables are numeric or character, so no categorical conversion is needed.
 
 **Source:** [Hot Ones / First We Feast](https://www.youtube.com/firstwefeast) (YouTube).
 
@@ -336,7 +336,7 @@ glimpse(tip_jokes)
 
 Box office performance and Rotten Tomatoes scores for Marvel Cinematic Universe films through the Infinity Saga (Phases 1–3).
 
-**Source:** Internet Movie Database (IMDb), via the [openintro](https://github.com/OpenIntroStat/openintro-statistics) package.
+**Source:** Internet Movie Database (IMDb), through the [openintro](https://github.com/OpenIntroStat/openintro-statistics) package.
 
 ```{r}
 glimpse(mcu)
@@ -444,7 +444,7 @@ glimpse(huskers)
 
 Cleaned subset of the cheese.com dataset originally featured in TidyTuesday (June 2024). Contains cheeses with known calcium content, with fat content and milk source cleaned and recoded for teaching data entry and transformation.
 
-**Source:** [cheese.com](https://www.cheese.com/) via [TidyTuesday 2024-06-04](https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-06-04/readme.md).
+**Source:** [cheese.com](https://www.cheese.com/), through [TidyTuesday 2024-06-04](https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-06-04/readme.md).
 
 ```{r}
 glimpse(cheese_data)
@@ -463,7 +463,7 @@ glimpse(cheese_data)
 
 **Dataset:** `lpd_data` \| **Export:** `export_lpd_sav()`
 
-Traffic and pedestrian stop records from the Lincoln Police Department, built from the yearly CSV files on the Lincoln Open Data Portal. The data cover 2014 to 2026, and `outcome` is missing for every 2022 record. No variable says whether a record is a traffic or a pedestrian stop. Times written `13:33` and `13:33:XX` are read the same way. Times that the raw files do not state completely are missing. `time_of_day` is missing for those stops too, except 359 where the raw file gives a complete hour. Categorical variables are stored as integer codes; `export_lpd_sav()` adds the value labels.
+Traffic and pedestrian stop records from the Lincoln Police Department, built from the yearly CSV files on the Lincoln Open Data Portal. The data cover 2014 to 2026. `outcome` is missing for every 2022 record, and no variable indicates whether a record is a traffic or a pedestrian stop. Times written as `13:33` and `13:33:XX` are read the same way, and times that the raw files do not state completely are missing. `time_of_day` is also missing for those stops, except for 359 in which the raw file gives a complete hour. Categorical variables are stored as integer codes, and `export_lpd_sav()` adds the value labels.
 
 **Source:** [Lincoln Police Department Open Data Portal](https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about).
 
@@ -489,7 +489,7 @@ glimpse(lpd_data)
 
 **Dataset:** `parent_child_data` \| **100 rows, 11 columns**
 
-Simulated observational data from a study examining the effects of a remediation treatment on parenting behaviours. Includes maternal and child demographics alongside coded behavioural counts (praise, directives, and negative behaviours) from structured observations. All categorical variables are already stored as numeric codes.
+Simulated observational data from a study examining the effects of a remediation treatment on parenting behaviors. Includes maternal and child demographics alongside coded behavioral counts (praise, directives, and negative behaviors) from structured observations. All categorical variables are already stored as numeric codes.
 
 **Source:** Simulated data generated to resemble a plausible parent-child observational study.
 
@@ -509,11 +509,11 @@ glimpse(parent_child_data)
 
 ------------------------------------------------------------------------
 
-## Hindsight Bias Data — Between-Groups {#sec-hindsight-mg}
+## Hindsight Bias Data: Between-Groups {#sec-hindsight-mg}
 
 **Dataset:** `hindsight_mg_data` \| **600 rows, 7 columns**
 
-Simulated data from a hindsight bias study in which participants viewed celebrity faces and estimated recognition time at baseline and again after receiving an outcome cue. The between-groups factor is whether participants saw old or new faces in the hindsight phase. Each row represents one participant-face trial (60 participants × 10 faces). All categorical variables are already stored as numeric codes.
+Simulated data from a hindsight bias study in which participants viewed celebrity faces and estimated recognition time at baseline and again after receiving an outcome cue. The between-groups factor is whether participants saw old or new faces in the hindsight phase. Each row represents one trial, in which one participant viewed one face (60 participants × 10 faces). All categorical variables are already stored as numeric codes.
 
 **Source:** Simulated data generated to illustrate hindsight bias in a between-groups design.
 
@@ -531,7 +531,7 @@ glimpse(hindsight_mg_data)
 
 ------------------------------------------------------------------------
 
-## Hindsight Bias Data — Within-Groups {#sec-hindsight-wg}
+## Hindsight Bias Data: Within-Groups {#sec-hindsight-wg}
 
 **Dataset:** `hindsight_wg_data` \| **60 rows, 6 columns**
 
@@ -555,7 +555,7 @@ glimpse(hindsight_wg_data)
 
 **Dataset:** `interpersonal_data` \| **574 rows, 33 columns**
 
-Simulated survey data from college students at a predominantly white rural state university. Contains demographics, relationship variables, and scores on several interpersonal and psychological scales. All categorical variables are already stored as numeric codes.
+Simulated survey data from college students at a predominantly White rural state university. Contains demographics, relationship variables, and scores on several interpersonal and psychological scales. All categorical variables are already stored as numeric codes.
 
 **Source:** Simulated data generated to resemble plausible survey responses from undergraduate psychology students.
 
@@ -576,7 +576,7 @@ glimpse(interpersonal_data)
 
 ### Scale Variables
 
-The following composite scale scores are included: DAQ (Dating and Assertion Questionnaire) subscales, IDI (Interpersonal Dependency Inventory) subscales, IRI (Interpersonal Reactivity Index) subscales, Sociability subscales, RISC (Relational-Interdependent Self-Construal), GCB (Generic Conspiracist Beliefs), and LSAS-SR (Liebowitz Social Anxiety Scale — Self Report).
+The following composite scale scores are included: DAQ (Dating and Assertion Questionnaire) subscales, IDI (Interpersonal Dependency Inventory) subscales, IRI (Interpersonal Reactivity Index) subscales, Sociability subscales, RISC (Relational-Interdependent Self-Construal), GCB (Generic Conspiracist Beliefs), and LSAS-SR (Liebowitz Social Anxiety Scale, Self-Report).
 
 ------------------------------------------------------------------------
 
@@ -584,7 +584,7 @@ The following composite scale scores are included: DAQ (Dating and Assertion Que
 
 **Dataset:** `self_descriptive_data` \| **547 rows, 37 columns**
 
-Simulated survey data from college students at a predominantly white rural state university. Contains demographics, relationship variables, and scores on personality and self-concept measures. All categorical variables are already stored as numeric codes.
+Simulated survey data from college students at a predominantly White rural state university. Contains demographics, relationship variables, and scores on personality and self-concept measures. All categorical variables are already stored as numeric codes.
 
 **Source:** Simulated data generated to resemble plausible survey responses from undergraduate psychology students.
 

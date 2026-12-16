@@ -12,7 +12,7 @@ export_lpd_sav(path = "lpd_data.sav", use_sentinel = TRUE)
 \item{use_sentinel}{If TRUE (default), NA becomes -99 with SPSS missing codes.}
 }
 \value{
-Invisibly returns the labelled data frame.
+Invisibly returns the labeled data frame.
 }
 \description{
 Export Lincoln Police Department traffic stops data as SPSS .sav file

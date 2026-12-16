@@ -24,7 +24,7 @@ get_dataset <- function(name) {
 #' Export Parent Child data as SPSS .sav file
 #'
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_parent_child_sav <- function(
     path = "parent_child_data.sav",

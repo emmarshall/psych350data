@@ -24,6 +24,6 @@ A named list, one element per variable, each containing:
 }
 }
 \description{
-Calls the dataset's labelling function (via apply_spss_metadata) to get
+Calls the dataset's labeling function (via apply_spss_metadata) to get
 variable labels and value labels, without modifying the actual data.
 }

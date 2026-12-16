@@ -12,7 +12,7 @@ export_candy_simple_sav(path = "candy_simple_data.sav", use_sentinel = TRUE)
 \item{use_sentinel}{If TRUE (default), NA becomes -99 with SPSS missing codes.}
 }
 \value{
-Invisibly returns the labelled data frame.
+Invisibly returns the labeled data frame.
 }
 \description{
 Export Candy data (simplified) as SPSS .sav file

@@ -134,7 +134,7 @@
     "href": "man/export_mock_jury_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Mock Jury data as SPSS .sav file\n\n\n\nexport_mock_jury_sav(path = \"mock_jury_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Mock Jury data as SPSS .sav file\n\n\n\nexport_mock_jury_sav(path = \"mock_jury_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -146,7 +146,7 @@
     "href": "man/export_mock_jury_sav.html#export-mock-jury-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Mock Jury data as SPSS .sav file\n\n\n\nexport_mock_jury_sav(path = \"mock_jury_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Mock Jury data as SPSS .sav file\n\n\n\nexport_mock_jury_sav(path = \"mock_jury_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -302,7 +302,7 @@
     "href": "man/export_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Converts a psych350data dataset to a labelled SPSS file with variable labels, value labels, and defined missing values (-99).\n\nexport_sav(dataset, path = NULL, use_sentinel = TRUE)\n\n\n\n\n\ndataset\n\n\nCharacter string naming the dataset, or the dataset object itself. Valid names: \"superman\", \"superman_smes\", \"superman_movies\", \"superman_combined\", \"hotones\", \"hotones_sauces\", \"hotones_episodes\", \"tip_jokes\", \"mcu\", \"mock_jury\", \"candy\", \"candy_simple\", \"football\", \"huskers\", \"cheese_data\", \"lpd_data\", \"parent_child_data\", \"hindsight_mg_data\", \"hindsight_wg_data\", \"interpersonal_data\", \"selfdescriptive_data\"\n\n\n\n\npath\n\n\nFile path for the output .sav file. If NULL, saves to the working directory with a default name.\n\n\n\n\nuse_sentinel\n\n\nLogical. If TRUE (default), NA values are replaced with -99 and marked as SPSS user-defined missing. If FALSE, NAs are written as system-missing.\n\n\n\nInvisibly returns the labelled data frame that was written.\n\n\nlibrary(\"psych350data\")\n\nexport_sav(\"superman\", path = \"superman_data.sav\")\nexport_sav(\"hotones\", path = \"~/Desktop/hotones_data.sav\")\n\n# Export a subset of variables\nlibrary(dplyr)\nsuperman |&gt;\n  select(1:8) |&gt;\n  export_sav(path = \"superman_subset.sav\")",
+    "text": "Converts a psych350data dataset to a labeled SPSS file with variable labels, value labels, and defined missing values (-99).\n\nexport_sav(dataset, path = NULL, use_sentinel = TRUE)\n\n\n\n\n\ndataset\n\n\nCharacter string naming the dataset, or the dataset object itself. Valid names: \"superman\", \"superman_smes\", \"superman_movies\", \"superman_combined\", \"hotones\", \"hotones_sauces\", \"hotones_episodes\", \"tip_jokes\", \"mcu\", \"mock_jury\", \"candy\", \"candy_simple\", \"football\", \"huskers\", \"cheese_data\", \"lpd_data\", \"parent_child_data\", \"hindsight_mg_data\", \"hindsight_wg_data\", \"interpersonal_data\", \"selfdescriptive_data\"\n\n\n\n\npath\n\n\nFile path for the output .sav file. If NULL, saves to the working directory with a default name.\n\n\n\n\nuse_sentinel\n\n\nLogical. If TRUE (default), NA values are replaced with -99 and marked as SPSS user-defined missing. If FALSE, NAs are written as system-missing.\n\n\n\nInvisibly returns the labeled data frame that was written.\n\n\nlibrary(\"psych350data\")\n\nexport_sav(\"superman\", path = \"superman_data.sav\")\nexport_sav(\"hotones\", path = \"~/Desktop/hotones_data.sav\")\n\n# Export a subset of variables\nlibrary(dplyr)\nsuperman |&gt;\n  select(1:8) |&gt;\n  export_sav(path = \"superman_subset.sav\")",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -314,7 +314,7 @@
     "href": "man/export_sav.html#export-a-dataset-as-an-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Converts a psych350data dataset to a labelled SPSS file with variable labels, value labels, and defined missing values (-99).\n\nexport_sav(dataset, path = NULL, use_sentinel = TRUE)\n\n\n\n\n\ndataset\n\n\nCharacter string naming the dataset, or the dataset object itself. Valid names: \"superman\", \"superman_smes\", \"superman_movies\", \"superman_combined\", \"hotones\", \"hotones_sauces\", \"hotones_episodes\", \"tip_jokes\", \"mcu\", \"mock_jury\", \"candy\", \"candy_simple\", \"football\", \"huskers\", \"cheese_data\", \"lpd_data\", \"parent_child_data\", \"hindsight_mg_data\", \"hindsight_wg_data\", \"interpersonal_data\", \"selfdescriptive_data\"\n\n\n\n\npath\n\n\nFile path for the output .sav file. If NULL, saves to the working directory with a default name.\n\n\n\n\nuse_sentinel\n\n\nLogical. If TRUE (default), NA values are replaced with -99 and marked as SPSS user-defined missing. If FALSE, NAs are written as system-missing.\n\n\n\nInvisibly returns the labelled data frame that was written.\n\n\nlibrary(\"psych350data\")\n\nexport_sav(\"superman\", path = \"superman_data.sav\")\nexport_sav(\"hotones\", path = \"~/Desktop/hotones_data.sav\")\n\n# Export a subset of variables\nlibrary(dplyr)\nsuperman |&gt;\n  select(1:8) |&gt;\n  export_sav(path = \"superman_subset.sav\")",
+    "text": "Converts a psych350data dataset to a labeled SPSS file with variable labels, value labels, and defined missing values (-99).\n\nexport_sav(dataset, path = NULL, use_sentinel = TRUE)\n\n\n\n\n\ndataset\n\n\nCharacter string naming the dataset, or the dataset object itself. Valid names: \"superman\", \"superman_smes\", \"superman_movies\", \"superman_combined\", \"hotones\", \"hotones_sauces\", \"hotones_episodes\", \"tip_jokes\", \"mcu\", \"mock_jury\", \"candy\", \"candy_simple\", \"football\", \"huskers\", \"cheese_data\", \"lpd_data\", \"parent_child_data\", \"hindsight_mg_data\", \"hindsight_wg_data\", \"interpersonal_data\", \"selfdescriptive_data\"\n\n\n\n\npath\n\n\nFile path for the output .sav file. If NULL, saves to the working directory with a default name.\n\n\n\n\nuse_sentinel\n\n\nLogical. If TRUE (default), NA values are replaced with -99 and marked as SPSS user-defined missing. If FALSE, NAs are written as system-missing.\n\n\n\nInvisibly returns the labeled data frame that was written.\n\n\nlibrary(\"psych350data\")\n\nexport_sav(\"superman\", path = \"superman_data.sav\")\nexport_sav(\"hotones\", path = \"~/Desktop/hotones_data.sav\")\n\n# Export a subset of variables\nlibrary(dplyr)\nsuperman |&gt;\n  select(1:8) |&gt;\n  export_sav(path = \"superman_subset.sav\")",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -364,7 +364,7 @@
     "href": "man/export_superman_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Superman data as SPSS .sav file\n\n\n\nexport_superman_sav(path = \"superman_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Superman data as SPSS .sav file\n\n\n\nexport_superman_sav(path = \"superman_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -376,7 +376,7 @@
     "href": "man/export_superman_sav.html#export-superman-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Superman data as SPSS .sav file\n\n\n\nexport_superman_sav(path = \"superman_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Superman data as SPSS .sav file\n\n\n\nexport_superman_sav(path = \"superman_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -388,7 +388,7 @@
     "href": "man/export_football_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Football Concussion data as SPSS .sav file\n\n\n\nexport_football_sav(path = \"football_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Football Concussion data as SPSS .sav file\n\n\n\nexport_football_sav(path = \"football_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -400,7 +400,7 @@
     "href": "man/export_football_sav.html#export-football-concussion-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Football Concussion data as SPSS .sav file\n\n\n\nexport_football_sav(path = \"football_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Football Concussion data as SPSS .sav file\n\n\n\nexport_football_sav(path = \"football_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -412,7 +412,7 @@
     "href": "man/get_variable_metadata.html",
     "title": "psych350data",
     "section": "",
-    "text": "Calls the dataset’s labelling function (via apply_spss_metadata) to get variable labels and value labels, without modifying the actual data.\n\n\n\nget_variable_metadata(data, dataset_name, vars)\n\n\n\n\n\n\n\ndata\n\n\nA data frame from psych350data (pre-prep_data).\n\n\n\n\ndataset_name\n\n\nThe dataset name string passed to apply_spss_metadata, e.g. \"superman\", \"hotones\".\n\n\n\n\nvars\n\n\nCharacter vector of variable names to extract metadata for.\n\n\n\n\n\n\nA named list, one element per variable, each containing:\n\n\nname\n\n\nVariable name\n\n\nlabel\n\n\nVariable label string\n\n\nvalue_labels\n\n\nNamed numeric vector of value labels, or NULL\n\n\nmissing\n\n\nLogical, whether any values were NA in the original data",
+    "text": "Calls the dataset’s labeling function (via apply_spss_metadata) to get variable labels and value labels, without modifying the actual data.\n\n\n\nget_variable_metadata(data, dataset_name, vars)\n\n\n\n\n\n\n\ndata\n\n\nA data frame from psych350data (pre-prep_data).\n\n\n\n\ndataset_name\n\n\nThe dataset name string passed to apply_spss_metadata, e.g. \"superman\", \"hotones\".\n\n\n\n\nvars\n\n\nCharacter vector of variable names to extract metadata for.\n\n\n\n\n\n\nA named list, one element per variable, each containing:\n\n\nname\n\n\nVariable name\n\n\nlabel\n\n\nVariable label string\n\n\nvalue_labels\n\n\nNamed numeric vector of value labels, or NULL\n\n\nmissing\n\n\nLogical, whether any values were NA in the original data",
     "crumbs": [
       "Functions",
       "Helpers",
@@ -424,7 +424,7 @@
     "href": "man/get_variable_metadata.html#extract-variable-metadata-from-a-psych350data-dataset",
     "title": "psych350data",
     "section": "",
-    "text": "Calls the dataset’s labelling function (via apply_spss_metadata) to get variable labels and value labels, without modifying the actual data.\n\n\n\nget_variable_metadata(data, dataset_name, vars)\n\n\n\n\n\n\n\ndata\n\n\nA data frame from psych350data (pre-prep_data).\n\n\n\n\ndataset_name\n\n\nThe dataset name string passed to apply_spss_metadata, e.g. \"superman\", \"hotones\".\n\n\n\n\nvars\n\n\nCharacter vector of variable names to extract metadata for.\n\n\n\n\n\n\nA named list, one element per variable, each containing:\n\n\nname\n\n\nVariable name\n\n\nlabel\n\n\nVariable label string\n\n\nvalue_labels\n\n\nNamed numeric vector of value labels, or NULL\n\n\nmissing\n\n\nLogical, whether any values were NA in the original data",
+    "text": "Calls the dataset’s labeling function (via apply_spss_metadata) to get variable labels and value labels, without modifying the actual data.\n\n\n\nget_variable_metadata(data, dataset_name, vars)\n\n\n\n\n\n\n\ndata\n\n\nA data frame from psych350data (pre-prep_data).\n\n\n\n\ndataset_name\n\n\nThe dataset name string passed to apply_spss_metadata, e.g. \"superman\", \"hotones\".\n\n\n\n\nvars\n\n\nCharacter vector of variable names to extract metadata for.\n\n\n\n\n\n\nA named list, one element per variable, each containing:\n\n\nname\n\n\nVariable name\n\n\nlabel\n\n\nVariable label string\n\n\nvalue_labels\n\n\nNamed numeric vector of value labels, or NULL\n\n\nmissing\n\n\nLogical, whether any values were NA in the original data",
     "crumbs": [
       "Functions",
       "Helpers",
@@ -436,7 +436,7 @@
     "href": "man/export_hindsight_mg_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hindsight Bias between-groups data as SPSS .sav file\n\n\n\nexport_hindsight_mg_sav(path = \"hindsight_mg_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hindsight Bias between-groups data as SPSS .sav file\n\n\n\nexport_hindsight_mg_sav(path = \"hindsight_mg_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -448,7 +448,7 @@
     "href": "man/export_hindsight_mg_sav.html#export-hindsight-bias-between-groups-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hindsight Bias between-groups data as SPSS .sav file\n\n\n\nexport_hindsight_mg_sav(path = \"hindsight_mg_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hindsight Bias between-groups data as SPSS .sav file\n\n\n\nexport_hindsight_mg_sav(path = \"hindsight_mg_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -460,7 +460,7 @@
     "href": "man/export_cheese_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Cheese data as SPSS .sav file\n\n\n\nexport_cheese_sav(path = \"cheese_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Cheese data as SPSS .sav file\n\n\n\nexport_cheese_sav(path = \"cheese_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -472,7 +472,7 @@
     "href": "man/export_cheese_sav.html#export-cheese-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Cheese data as SPSS .sav file\n\n\n\nexport_cheese_sav(path = \"cheese_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Cheese data as SPSS .sav file\n\n\n\nexport_cheese_sav(path = \"cheese_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -484,7 +484,7 @@
     "href": "man/export_huskers_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Nebraska Football data as SPSS .sav file\n\n\n\nexport_huskers_sav(path = \"huskers_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Nebraska Football data as SPSS .sav file\n\n\n\nexport_huskers_sav(path = \"huskers_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -496,7 +496,7 @@
     "href": "man/export_huskers_sav.html#export-nebraska-football-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Nebraska Football data as SPSS .sav file\n\n\n\nexport_huskers_sav(path = \"huskers_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Nebraska Football data as SPSS .sav file\n\n\n\nexport_huskers_sav(path = \"huskers_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -508,7 +508,7 @@
     "href": "man/export_hotones_episodes_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hot Ones Episodes data as SPSS .sav file\n\n\n\nexport_hotones_episodes_sav(\n  path = \"hotones_episodes_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hot Ones Episodes data as SPSS .sav file\n\n\n\nexport_hotones_episodes_sav(\n  path = \"hotones_episodes_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -520,7 +520,7 @@
     "href": "man/export_hotones_episodes_sav.html#export-hot-ones-episodes-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hot Ones Episodes data as SPSS .sav file\n\n\n\nexport_hotones_episodes_sav(\n  path = \"hotones_episodes_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hot Ones Episodes data as SPSS .sav file\n\n\n\nexport_hotones_episodes_sav(\n  path = \"hotones_episodes_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -556,7 +556,7 @@
     "href": "man/export_lpd_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Lincoln Police Department traffic stops data as SPSS .sav file\n\n\n\nexport_lpd_sav(path = \"lpd_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Lincoln Police Department traffic stops data as SPSS .sav file\n\n\n\nexport_lpd_sav(path = \"lpd_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -568,7 +568,7 @@
     "href": "man/export_lpd_sav.html#export-lincoln-police-department-traffic-stops-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Lincoln Police Department traffic stops data as SPSS .sav file\n\n\n\nexport_lpd_sav(path = \"lpd_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Lincoln Police Department traffic stops data as SPSS .sav file\n\n\n\nexport_lpd_sav(path = \"lpd_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -604,7 +604,7 @@
     "href": "man/export_hotones_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hot Ones data as SPSS .sav file\n\n\n\nexport_hotones_sav(path = \"hotones_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hot Ones data as SPSS .sav file\n\n\n\nexport_hotones_sav(path = \"hotones_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -616,7 +616,7 @@
     "href": "man/export_hotones_sav.html#export-hot-ones-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hot Ones data as SPSS .sav file\n\n\n\nexport_hotones_sav(path = \"hotones_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hot Ones data as SPSS .sav file\n\n\n\nexport_hotones_sav(path = \"hotones_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -666,7 +666,7 @@
     "href": "man/export_candy_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Candy data (full) as SPSS .sav file\n\n\n\nexport_candy_sav(path = \"candy_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Candy data (full) as SPSS .sav file\n\n\n\nexport_candy_sav(path = \"candy_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -678,7 +678,7 @@
     "href": "man/export_candy_sav.html#export-candy-data-full-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Candy data (full) as SPSS .sav file\n\n\n\nexport_candy_sav(path = \"candy_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Candy data (full) as SPSS .sav file\n\n\n\nexport_candy_sav(path = \"candy_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -738,7 +738,7 @@
     "href": "man/export_superman_combined_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Exports the joined Superman movies + actor dataset with full SPSS labels. This combines data from superman_movies and superman datasets.\n\nexport_superman_combined_sav(\n  path = \"superman_combined_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\nInvisibly returns the labelled data frame.\n\n\nlibrary(\"psych350data\")\n\nexport_superman_combined_sav(\"superman_combined.sav\")",
+    "text": "Exports the joined Superman movies + actor dataset with full SPSS labels. This combines data from superman_movies and superman datasets.\n\nexport_superman_combined_sav(\n  path = \"superman_combined_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\nInvisibly returns the labeled data frame.\n\n\nlibrary(\"psych350data\")\n\nexport_superman_combined_sav(\"superman_combined.sav\")",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -750,7 +750,7 @@
     "href": "man/export_superman_combined_sav.html#export-combined-superman-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Exports the joined Superman movies + actor dataset with full SPSS labels. This combines data from superman_movies and superman datasets.\n\nexport_superman_combined_sav(\n  path = \"superman_combined_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\nInvisibly returns the labelled data frame.\n\n\nlibrary(\"psych350data\")\n\nexport_superman_combined_sav(\"superman_combined.sav\")",
+    "text": "Exports the joined Superman movies + actor dataset with full SPSS labels. This combines data from superman_movies and superman datasets.\n\nexport_superman_combined_sav(\n  path = \"superman_combined_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\nInvisibly returns the labeled data frame.\n\n\nlibrary(\"psych350data\")\n\nexport_superman_combined_sav(\"superman_combined.sav\")",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -786,7 +786,7 @@
     "href": "man/export_candy_simple_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Candy data (simplified) as SPSS .sav file\n\n\n\nexport_candy_simple_sav(path = \"candy_simple_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Candy data (simplified) as SPSS .sav file\n\n\n\nexport_candy_simple_sav(path = \"candy_simple_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -798,7 +798,7 @@
     "href": "man/export_candy_simple_sav.html#export-candy-data-simplified-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Candy data (simplified) as SPSS .sav file\n\n\n\nexport_candy_simple_sav(path = \"candy_simple_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Candy data (simplified) as SPSS .sav file\n\n\n\nexport_candy_simple_sav(path = \"candy_simple_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -810,7 +810,7 @@
     "href": "man/export_superman_movies_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Superman Movies data as SPSS .sav file\n\n\n\nexport_superman_movies_sav(\n  path = \"superman_movies_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Superman Movies data as SPSS .sav file\n\n\n\nexport_superman_movies_sav(\n  path = \"superman_movies_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -822,7 +822,7 @@
     "href": "man/export_superman_movies_sav.html#export-superman-movies-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Superman Movies data as SPSS .sav file\n\n\n\nexport_superman_movies_sav(\n  path = \"superman_movies_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Superman Movies data as SPSS .sav file\n\n\n\nexport_superman_movies_sav(\n  path = \"superman_movies_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -834,7 +834,7 @@
     "href": "man/export_parent_child_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Parent Child data as SPSS .sav file\nExport Parent Child data as SPSS .sav file\n\n\n\nexport_parent_child_sav(path = \"parent_child_data.sav\", use_sentinel = TRUE)\n\nexport_parent_child_sav(path = \"parent_child_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.\nInvisibly returns the labelled data frame.",
+    "text": "Export Parent Child data as SPSS .sav file\nExport Parent Child data as SPSS .sav file\n\n\n\nexport_parent_child_sav(path = \"parent_child_data.sav\", use_sentinel = TRUE)\n\nexport_parent_child_sav(path = \"parent_child_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -846,7 +846,7 @@
     "href": "man/export_parent_child_sav.html#export-parent-child-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Parent Child data as SPSS .sav file\nExport Parent Child data as SPSS .sav file\n\n\n\nexport_parent_child_sav(path = \"parent_child_data.sav\", use_sentinel = TRUE)\n\nexport_parent_child_sav(path = \"parent_child_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.\nInvisibly returns the labelled data frame.",
+    "text": "Export Parent Child data as SPSS .sav file\nExport Parent Child data as SPSS .sav file\n\n\n\nexport_parent_child_sav(path = \"parent_child_data.sav\", use_sentinel = TRUE)\n\nexport_parent_child_sav(path = \"parent_child_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -858,7 +858,7 @@
     "href": "man/export_tip_jokes_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Tip-Jokes data as SPSS .sav file\n\n\n\nexport_tip_jokes_sav(path = \"tip_jokes_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Tip-Jokes data as SPSS .sav file\n\n\n\nexport_tip_jokes_sav(path = \"tip_jokes_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -870,7 +870,7 @@
     "href": "man/export_tip_jokes_sav.html#export-tip-jokes-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Tip-Jokes data as SPSS .sav file\n\n\n\nexport_tip_jokes_sav(path = \"tip_jokes_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Tip-Jokes data as SPSS .sav file\n\n\n\nexport_tip_jokes_sav(path = \"tip_jokes_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -906,7 +906,7 @@
     "href": "man/export_hindsight_wg_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hindsight Bias within-groups data as SPSS .sav file\n\n\n\nexport_hindsight_wg_sav(path = \"hindsight_wg_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hindsight Bias within-groups data as SPSS .sav file\n\n\n\nexport_hindsight_wg_sav(path = \"hindsight_wg_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -918,7 +918,7 @@
     "href": "man/export_hindsight_wg_sav.html#export-hindsight-bias-within-groups-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hindsight Bias within-groups data as SPSS .sav file\n\n\n\nexport_hindsight_wg_sav(path = \"hindsight_wg_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hindsight Bias within-groups data as SPSS .sav file\n\n\n\nexport_hindsight_wg_sav(path = \"hindsight_wg_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -930,7 +930,7 @@
     "href": "man/export_selfdescriptive_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Self-Descriptive data as SPSS .sav file\n\n\n\nexport_selfdescriptive_sav(\n  path = \"selfdescriptive_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Self-Descriptive data as SPSS .sav file\n\n\n\nexport_selfdescriptive_sav(\n  path = \"selfdescriptive_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -942,7 +942,7 @@
     "href": "man/export_selfdescriptive_sav.html#export-self-descriptive-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Self-Descriptive data as SPSS .sav file\n\n\n\nexport_selfdescriptive_sav(\n  path = \"selfdescriptive_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Self-Descriptive data as SPSS .sav file\n\n\n\nexport_selfdescriptive_sav(\n  path = \"selfdescriptive_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -954,7 +954,7 @@
     "href": "man/export_hotones_sauces_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hot Ones Sauces data as SPSS .sav file\n\n\n\nexport_hotones_sauces_sav(\n  path = \"hotones_sauces_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hot Ones Sauces data as SPSS .sav file\n\n\n\nexport_hotones_sauces_sav(\n  path = \"hotones_sauces_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -966,7 +966,7 @@
     "href": "man/export_hotones_sauces_sav.html#export-hot-ones-sauces-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Hot Ones Sauces data as SPSS .sav file\n\n\n\nexport_hotones_sauces_sav(\n  path = \"hotones_sauces_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Hot Ones Sauces data as SPSS .sav file\n\n\n\nexport_hotones_sauces_sav(\n  path = \"hotones_sauces_data.sav\",\n  use_sentinel = TRUE\n)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -1098,7 +1098,7 @@
     "href": "man/export_mcu_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export MCU Films data as SPSS .sav file\n\n\n\nexport_mcu_sav(path = \"mcu_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export MCU Films data as SPSS .sav file\n\n\n\nexport_mcu_sav(path = \"mcu_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -1110,7 +1110,7 @@
     "href": "man/export_mcu_sav.html#export-mcu-films-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export MCU Films data as SPSS .sav file\n\n\n\nexport_mcu_sav(path = \"mcu_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export MCU Films data as SPSS .sav file\n\n\n\nexport_mcu_sav(path = \"mcu_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -1146,7 +1146,7 @@
     "href": "man/parent_child_data.html",
     "title": "psych350data",
     "section": "",
-    "text": "Simulated parent-child observational data from a study examining the effects of a remediation treatment on parenting behaviours. Maternal and child demographics are included alongside coded behavioural counts from structured observations.\n\n\n\nparent_child_data\n\n\n\n\nA tibble with 100 rows and 11 variables:\n\n\ncasenum\n\n\nUnique case number\n\n\nmage\n\n\nMother’s age in years\n\n\nmagegroup\n\n\nMother’s age group: 18-27 (1), 28-35 (2)\n\n\ncage\n\n\nChild’s age in years\n\n\ncagegroup\n\n\nChild’s age group: 2-3 years (1), 4-5 years (2)\n\n\nfamtype\n\n\nFamily type: 2-parent (1), mother-only (2)\n\n\nCLINREM\n\n\nClinical remediation status: suggested (0), not suggested (1)\n\n\ntx\n\n\nTreatment condition: control (0), remediation (1)\n\n\npraise\n\n\nCount of praise behaviours observed\n\n\ndirect\n\n\nCount of directive behaviours observed\n\n\nnegat\n\n\nCount of negative behaviours observed\n\n\n\n\n\nSimulated data generated to resemble a plausible parent-child observational study sample.",
+    "text": "Simulated parent-child observational data from a study examining the effects of a remediation treatment on parenting behaviors. Maternal and child demographics are included alongside coded behavioral counts from structured observations.\n\n\n\nparent_child_data\n\n\n\n\nA tibble with 100 rows and 11 variables:\n\n\ncasenum\n\n\nUnique case number\n\n\nmage\n\n\nMother’s age in years\n\n\nmagegroup\n\n\nMother’s age group: 18-27 (1), 28-35 (2)\n\n\ncage\n\n\nChild’s age in years\n\n\ncagegroup\n\n\nChild’s age group: 2-3 years (1), 4-5 years (2)\n\n\nfamtype\n\n\nFamily type: 2-parent (1), mother-only (2)\n\n\nCLINREM\n\n\nClinical remediation status: suggested (0), not suggested (1)\n\n\ntx\n\n\nTreatment condition: control (0), remediation (1)\n\n\npraise\n\n\nCount of praise behaviors observed\n\n\ndirect\n\n\nCount of directive behaviors observed\n\n\nnegat\n\n\nCount of negative behaviors observed\n\n\n\n\n\nSimulated data generated to resemble a plausible parent-child observational study sample.",
     "crumbs": [
       "Functions",
       "Datasets",
@@ -1158,7 +1158,7 @@
     "href": "man/parent_child_data.html#parent-child-observation-data",
     "title": "psych350data",
     "section": "",
-    "text": "Simulated parent-child observational data from a study examining the effects of a remediation treatment on parenting behaviours. Maternal and child demographics are included alongside coded behavioural counts from structured observations.\n\n\n\nparent_child_data\n\n\n\n\nA tibble with 100 rows and 11 variables:\n\n\ncasenum\n\n\nUnique case number\n\n\nmage\n\n\nMother’s age in years\n\n\nmagegroup\n\n\nMother’s age group: 18-27 (1), 28-35 (2)\n\n\ncage\n\n\nChild’s age in years\n\n\ncagegroup\n\n\nChild’s age group: 2-3 years (1), 4-5 years (2)\n\n\nfamtype\n\n\nFamily type: 2-parent (1), mother-only (2)\n\n\nCLINREM\n\n\nClinical remediation status: suggested (0), not suggested (1)\n\n\ntx\n\n\nTreatment condition: control (0), remediation (1)\n\n\npraise\n\n\nCount of praise behaviours observed\n\n\ndirect\n\n\nCount of directive behaviours observed\n\n\nnegat\n\n\nCount of negative behaviours observed\n\n\n\n\n\nSimulated data generated to resemble a plausible parent-child observational study sample.",
+    "text": "Simulated parent-child observational data from a study examining the effects of a remediation treatment on parenting behaviors. Maternal and child demographics are included alongside coded behavioral counts from structured observations.\n\n\n\nparent_child_data\n\n\n\n\nA tibble with 100 rows and 11 variables:\n\n\ncasenum\n\n\nUnique case number\n\n\nmage\n\n\nMother’s age in years\n\n\nmagegroup\n\n\nMother’s age group: 18-27 (1), 28-35 (2)\n\n\ncage\n\n\nChild’s age in years\n\n\ncagegroup\n\n\nChild’s age group: 2-3 years (1), 4-5 years (2)\n\n\nfamtype\n\n\nFamily type: 2-parent (1), mother-only (2)\n\n\nCLINREM\n\n\nClinical remediation status: suggested (0), not suggested (1)\n\n\ntx\n\n\nTreatment condition: control (0), remediation (1)\n\n\npraise\n\n\nCount of praise behaviors observed\n\n\ndirect\n\n\nCount of directive behaviors observed\n\n\nnegat\n\n\nCount of negative behaviors observed\n\n\n\n\n\nSimulated data generated to resemble a plausible parent-child observational study sample.",
     "crumbs": [
       "Functions",
       "Datasets",
@@ -1218,7 +1218,7 @@
     "href": "man/export_superman_smes_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Superman SMES data as SPSS .sav file\n\n\n\nexport_superman_smes_sav(path = \"superman_smes_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Superman SMES data as SPSS .sav file\n\n\n\nexport_superman_smes_sav(path = \"superman_smes_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -1230,7 +1230,7 @@
     "href": "man/export_superman_smes_sav.html#export-superman-smes-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Superman SMES data as SPSS .sav file\n\n\n\nexport_superman_smes_sav(path = \"superman_smes_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Superman SMES data as SPSS .sav file\n\n\n\nexport_superman_smes_sav(path = \"superman_smes_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -1242,7 +1242,7 @@
     "href": "man/export_interpersonal_sav.html",
     "title": "psych350data",
     "section": "",
-    "text": "Export Interpersonal Relationships data as SPSS .sav file\n\n\n\nexport_interpersonal_sav(path = \"interpersonal_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Interpersonal Relationships data as SPSS .sav file\n\n\n\nexport_interpersonal_sav(path = \"interpersonal_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -1254,7 +1254,7 @@
     "href": "man/export_interpersonal_sav.html#export-interpersonal-relationships-data-as-spss-.sav-file",
     "title": "psych350data",
     "section": "",
-    "text": "Export Interpersonal Relationships data as SPSS .sav file\n\n\n\nexport_interpersonal_sav(path = \"interpersonal_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labelled data frame.",
+    "text": "Export Interpersonal Relationships data as SPSS .sav file\n\n\n\nexport_interpersonal_sav(path = \"interpersonal_data.sav\", use_sentinel = TRUE)\n\n\n\n\n\n\n\npath\n\n\nFile path. Defaults to \"superman_data.sav\".\n\n\n\n\nuse_sentinel\n\n\nIf TRUE (default), NA becomes -99 with SPSS missing codes.\n\n\n\n\n\n\nInvisibly returns the labeled data frame.",
     "crumbs": [
       "Functions",
       "SPSS Export",
@@ -1349,7 +1349,7 @@
     "href": "vignettes/dataset-reference.html#quick-reference",
     "title": "Dataset Reference",
     "section": "Quick Reference",
-    "text": "Quick Reference\n\n\n\n\n\n\n\nDataset\nRelated Functions\nSource\n\n\n\nsuperman\n\nprep_superman()\nlabel_superman()\nexport_superman_sav()\n\nRotten Tomatoes, Letterboxd, IMDb\n\n\nsuperman_smes\n\nprep_superman_smes()\nlabel_superman_smes()\nexport_superman_smes_sav()\n\nSimulated\n\n\nsuperman_movies\n\nprep_superman_movies()\nlabel_superman_movies\nexport_superman_movies_sav()\n\nIMDb Box Office Mojo\n\n\nhotones\n\nprep_hotones()\nlabel_hotones()\nexport_hotones_sav()\n\nHot Ones / First We Feast (YouTube)\n\n\nhotones_sauces\n\nprep_hotones_sauces()\nlabel_hotones_sauces()\nexport_hotones_sauces_sav()\n\nHot Ones / First We Feast (YouTube)\n\n\nhotones_episodes\n\nprep_hotones_episodes()\nlabel_hotones_episodes()\nexport_hotones_episodes_sav()\n\nHot Ones / First We Feast (YouTube)\n\n\ntip_jokes\n\nprep_tip_jokes()\nlabel_tip_jokes()\nexport_tip_jokes_sav()\n\nGueguen (2002)\n\n\nmcu\n\nprep_mcu()\nlabel_mcu()\nexport_mcu_sav()\n\nIMDb via openintro package\n\n\nmock_jury\n\nprep_mock_jury()\nlabel_mock_jury()\nexport_mock_jury_sav()\n\nPlaster (1989)\n\n\ncandy\n\nprep_candy()\nlabel_candy()\nexport_candy_sav()\n\nFiveThirtyEight\n\n\ncandy_simple\n\nprep_candy_simple()\nlabel_candy_simple()\nexport_candy_simple_sav()\n\nFiveThirtyEight\n\n\nfootball\n\nprep_football()\nlabel_football()\nexport_football_sav()\n\nSingh et al. (2014), JAMA\n\n\nhuskers\n\nprep_huskers()\nlabel_huskers()\nexport_huskers_sav()\n\nHistorical records\n\n\ncheese_data\n\nprep_cheese()\nlabel_cheese()\nexport_cheese_sav()\n\ncheese.com via TidyTuesday\n\n\nlpd_data\n\nprep_lpd()\nlabel_lpd()\nexport_lpd_sav()\n\nLincoln Police Dept. Open Data\n\n\nparent_child_data\n\nprep_parent_child()\nlabel_parent_child()\nexport_parent_child_sav()\n\nSimulated\n\n\nhindsight_mg_data\n\nprep_hindsight_bg()1\nlabel_hindsight_mg()\nexport_hindsight_mg_sav()\n\nSimulated\n\n\nhindsight_wg_data\n\nprep_hindsight_wg()\nlabel_hindsight_wg()\nexport_hindsight_wg_sav()\n\nSimulated\n\n\ninterpersonal_data\n\nprep_interpersonal()\nlabel_interpersonal()\nexport_interpersonal_sav()\n\nSimulated\n\n\nself_descriptive_data\n\nprep_self_descriptive()\nlabel_self_descriptive()\nexport_selfdescriptive_sav()\n\nSimulated\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nA combined Superman dataset (superman_combined) can be exported with export_superman_combined_sav(). It joins superman_movies with superman actor data using join_superman_data().\n\n\nUse list_datasets() to see all available dataset names from the R console.",
+    "text": "Quick Reference\n\n\n\n\n\n\n\nDataset\nRelated Functions\nSource\n\n\n\nsuperman\n\nprep_superman()\nlabel_superman()\nexport_superman_sav()\n\nRotten Tomatoes, Letterboxd, IMDb\n\n\nsuperman_smes\n\nprep_superman_smes()\nlabel_superman_smes()\nexport_superman_smes_sav()\n\nSimulated\n\n\nsuperman_movies\n\nprep_superman_movies()\nlabel_superman_movies\nexport_superman_movies_sav()\n\nIMDb Box Office Mojo\n\n\nhotones\n\nprep_hotones()\nlabel_hotones()\nexport_hotones_sav()\n\nHot Ones / First We Feast (YouTube)\n\n\nhotones_sauces\n\nprep_hotones_sauces()\nlabel_hotones_sauces()\nexport_hotones_sauces_sav()\n\nHot Ones / First We Feast (YouTube)\n\n\nhotones_episodes\n\nprep_hotones_episodes()\nlabel_hotones_episodes()\nexport_hotones_episodes_sav()\n\nHot Ones / First We Feast (YouTube)\n\n\ntip_jokes\n\nprep_tip_jokes()\nlabel_tip_jokes()\nexport_tip_jokes_sav()\n\nGueguen (2002)\n\n\nmcu\n\nprep_mcu()\nlabel_mcu()\nexport_mcu_sav()\n\nIMDb, through the openintro package\n\n\nmock_jury\n\nprep_mock_jury()\nlabel_mock_jury()\nexport_mock_jury_sav()\n\nPlaster (1989)\n\n\ncandy\n\nprep_candy()\nlabel_candy()\nexport_candy_sav()\n\nFiveThirtyEight\n\n\ncandy_simple\n\nprep_candy_simple()\nlabel_candy_simple()\nexport_candy_simple_sav()\n\nFiveThirtyEight\n\n\nfootball\n\nprep_football()\nlabel_football()\nexport_football_sav()\n\nSingh et al. (2014), JAMA\n\n\nhuskers\n\nprep_huskers()\nlabel_huskers()\nexport_huskers_sav()\n\nHistorical records\n\n\ncheese_data\n\nprep_cheese()\nlabel_cheese()\nexport_cheese_sav()\n\ncheese.com, through TidyTuesday\n\n\nlpd_data\n\nprep_lpd()\nlabel_lpd()\nexport_lpd_sav()\n\nLincoln Police Dept. Open Data\n\n\nparent_child_data\n\nprep_parent_child()\nlabel_parent_child()\nexport_parent_child_sav()\n\nSimulated\n\n\nhindsight_mg_data\n\nprep_hindsight_bg()1\nlabel_hindsight_mg()\nexport_hindsight_mg_sav()\n\nSimulated\n\n\nhindsight_wg_data\n\nprep_hindsight_wg()\nlabel_hindsight_wg()\nexport_hindsight_wg_sav()\n\nSimulated\n\n\ninterpersonal_data\n\nprep_interpersonal()\nlabel_interpersonal()\nexport_interpersonal_sav()\n\nSimulated\n\n\nself_descriptive_data\n\nprep_self_descriptive()\nlabel_self_descriptive()\nexport_selfdescriptive_sav()\n\nSimulated\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nA combined Superman dataset (superman_combined) can be exported with export_superman_combined_sav(). It joins superman_movies with superman actor data using join_superman_data().\n\n\nUse list_datasets() to see all available dataset names from the R console.",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1360,7 +1360,7 @@
     "href": "vignettes/dataset-reference.html#how-categorical-variables-work",
     "title": "Dataset Reference",
     "section": "How Categorical Variables Work",
-    "text": "How Categorical Variables Work\nIn R (raw): Categorical variables use human-readable character values like \"Film\", \"Control\", or \"Minimal\". These are ideal for plotting and exploration.\nAfter prep_*(): Character categories are replaced with numeric codes that match SPSS. Use this when your R output needs to match SPSS output or when working with psych350lab functions.\nIn SPSS exports: Numeric codes are stored with value labels, so SPSS displays both the number and the category name.\n\n# Raw R data: human-readable categories\nsuperman |&gt;\n  select(num, media, type, age_grp) |&gt;\n  head(4)\n#&gt; # A tibble: 4 × 4\n#&gt;     num media               type    age_grp\n#&gt;   &lt;int&gt; &lt;chr&gt;               &lt;chr&gt;   &lt;chr&gt;  \n#&gt; 1     1 Superman            Film    Average\n#&gt; 2     2 Superman: The Movie Film    Average\n#&gt; 3     3 Smallville          TV Show Minimal\n#&gt; 4     4 Superman Returns    Film    Average\n\n\n# After prep: numeric codes matching SPSS\nprep_superman(superman) |&gt;\n  select(num, media, type, age_grp) |&gt;\n  head(4)\n#&gt; # A tibble: 4 × 4\n#&gt;     num media                type age_grp\n#&gt;   &lt;int&gt; &lt;chr&gt;               &lt;dbl&gt;   &lt;dbl&gt;\n#&gt; 1     1 Superman                1       2\n#&gt; 2     2 Superman: The Movie     1       2\n#&gt; 3     3 Smallville              2       1\n#&gt; 4     4 Superman Returns        1       2",
+    "text": "How Categorical Variables Work\nIn R (raw): Categorical variables use human-readable character values like \"Film\", \"Control\", or \"Minimal\". These work well for plotting and exploration.\nAfter prep_*(): Character categories are replaced with numeric codes that match SPSS. Use this when your R output needs to match SPSS output or when working with psych350lab functions.\nIn SPSS exports: Numeric codes are stored with value labels, so SPSS displays both the number and the category name.\n\n# Raw R data: human-readable categories\nsuperman |&gt;\n  select(num, media, type, age_grp) |&gt;\n  head(4)\n#&gt; # A tibble: 4 × 4\n#&gt;     num media               type    age_grp\n#&gt;   &lt;int&gt; &lt;chr&gt;               &lt;chr&gt;   &lt;chr&gt;  \n#&gt; 1     1 Superman            Film    Average\n#&gt; 2     2 Superman: The Movie Film    Average\n#&gt; 3     3 Smallville          TV Show Minimal\n#&gt; 4     4 Superman Returns    Film    Average\n\n\n# After prep: numeric codes matching SPSS\nprep_superman(superman) |&gt;\n  select(num, media, type, age_grp) |&gt;\n  head(4)\n#&gt; # A tibble: 4 × 4\n#&gt;     num media                type age_grp\n#&gt;   &lt;int&gt; &lt;chr&gt;               &lt;dbl&gt;   &lt;dbl&gt;\n#&gt; 1     1 Superman                1       2\n#&gt; 2     2 Superman: The Movie     1       2\n#&gt; 3     3 Smallville              2       1\n#&gt; 4     4 Superman Returns        1       2",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1415,7 +1415,7 @@
     "href": "vignettes/dataset-reference.html#sec-hotones-sauces",
     "title": "Dataset Reference",
     "section": "Hot Ones Sauces Data",
-    "text": "Hot Ones Sauces Data\nDataset: hotones_sauces | Export: export_hotones_sauces_sav()\nData on the hot sauces used in each season and position of Hot Ones, including Scoville Heat Unit (SHU) ratings. All variables are numeric — no categorical conversion needed.\nSource: Hot Ones / First We Feast (YouTube).\n\nglimpse(hotones_sauces)\n#&gt; Rows: 250\n#&gt; Columns: 4\n#&gt; $ season     &lt;dbl&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2,…\n#&gt; $ order      &lt;dbl&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1…\n#&gt; $ sauce_name &lt;chr&gt; \"Texas Pete Original Hot Sauce\", \"Cholula Original Hot Sauc…\n#&gt; $ SHU        &lt;dbl&gt; 747, 3600, 5790, 15000, 13000, 40600, 30000, 57000, 180000,…",
+    "text": "Hot Ones Sauces Data\nDataset: hotones_sauces | Export: export_hotones_sauces_sav()\nData on the hot sauces used in each season and position of Hot Ones, including Scoville Heat Unit (SHU) ratings. All variables are numeric, so no categorical conversion is needed.\nSource: Hot Ones / First We Feast (YouTube).\n\nglimpse(hotones_sauces)\n#&gt; Rows: 250\n#&gt; Columns: 4\n#&gt; $ season     &lt;dbl&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2,…\n#&gt; $ order      &lt;dbl&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1…\n#&gt; $ sauce_name &lt;chr&gt; \"Texas Pete Original Hot Sauce\", \"Cholula Original Hot Sauc…\n#&gt; $ SHU        &lt;dbl&gt; 747, 3600, 5790, 15000, 13000, 40600, 30000, 57000, 180000,…",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1426,7 +1426,7 @@
     "href": "vignettes/dataset-reference.html#sec-hotones-episodes",
     "title": "Dataset Reference",
     "section": "Hot Ones Episodes Data",
-    "text": "Hot Ones Episodes Data\nDataset: hotones_episodes | Export: export_hotones_episodes_sav()\nEpisode-level data from Hot Ones including guest names, episode titles, and YouTube engagement metrics (views, likes, comments). All variables are numeric or character — no categorical conversion needed.\nSource: Hot Ones / First We Feast (YouTube).\n\nglimpse(hotones_episodes)\n#&gt; Rows: 345\n#&gt; Columns: 11\n#&gt; $ season            &lt;dbl&gt; 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2…\n#&gt; $ order             &lt;dbl&gt; 1, 2, 3, 4, 5, 6, 7, 8, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1…\n#&gt; $ guest             &lt;chr&gt; \"Tony Yayo\", \"Anthony Rizzo\", \"Machine Gun Kelly\", \"…\n#&gt; $ episode_title     &lt;chr&gt; \"Tony Yayo Talks Shmoney Dance & Eminem's Taco Habit…\n#&gt; $ publish_date      &lt;dbl&gt; 42075, 42136, 42166, 42178, 42227, 42242, 42284, 422…\n#&gt; $ views             &lt;dbl&gt; 1.371525, 0.825218, 3.164341, 1.164724, 1.143213, 0.…\n#&gt; $ likes             &lt;dbl&gt; 18108, 11301, 49026, 15473, 13761, 9627, 7572, 79735…\n#&gt; $ comments          &lt;dbl&gt; 1011, 1041, 3609, 1226, 1148, 681, 595, 24666, 740, …\n#&gt; $ short_description &lt;chr&gt; \"First We Feast videos offer an iconoclastic view in…\n#&gt; $ img               &lt;chr&gt; \"https://i.ytimg.com/vi/aGhqumcE6_w/hqdefault.jpg\", …\n#&gt; $ video_id          &lt;chr&gt; \"aGhqumcE6_w\", \"4iSCOtYs_6Q\", \"H7pSH4YL-T4\", \"e5Ipfn…",
+    "text": "Hot Ones Episodes Data\nDataset: hotones_episodes | Export: export_hotones_episodes_sav()\nEpisode-level data from Hot Ones including guest names, episode titles, and YouTube engagement metrics (views, likes, comments). All variables are numeric or character, so no categorical conversion is needed.\nSource: Hot Ones / First We Feast (YouTube).\n\nglimpse(hotones_episodes)\n#&gt; Rows: 345\n#&gt; Columns: 11\n#&gt; $ season            &lt;dbl&gt; 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2…\n#&gt; $ order             &lt;dbl&gt; 1, 2, 3, 4, 5, 6, 7, 8, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1…\n#&gt; $ guest             &lt;chr&gt; \"Tony Yayo\", \"Anthony Rizzo\", \"Machine Gun Kelly\", \"…\n#&gt; $ episode_title     &lt;chr&gt; \"Tony Yayo Talks Shmoney Dance & Eminem's Taco Habit…\n#&gt; $ publish_date      &lt;dbl&gt; 42075, 42136, 42166, 42178, 42227, 42242, 42284, 422…\n#&gt; $ views             &lt;dbl&gt; 1.371525, 0.825218, 3.164341, 1.164724, 1.143213, 0.…\n#&gt; $ likes             &lt;dbl&gt; 18108, 11301, 49026, 15473, 13761, 9627, 7572, 79735…\n#&gt; $ comments          &lt;dbl&gt; 1011, 1041, 3609, 1226, 1148, 681, 595, 24666, 740, …\n#&gt; $ short_description &lt;chr&gt; \"First We Feast videos offer an iconoclastic view in…\n#&gt; $ img               &lt;chr&gt; \"https://i.ytimg.com/vi/aGhqumcE6_w/hqdefault.jpg\", …\n#&gt; $ video_id          &lt;chr&gt; \"aGhqumcE6_w\", \"4iSCOtYs_6Q\", \"H7pSH4YL-T4\", \"e5Ipfn…",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1448,7 +1448,7 @@
     "href": "vignettes/dataset-reference.html#sec-mcu",
     "title": "Dataset Reference",
     "section": "MCU Films Data",
-    "text": "MCU Films Data\nDataset: mcu | 23 rows, 11 columns\nBox office performance and Rotten Tomatoes scores for Marvel Cinematic Universe films through the Infinity Saga (Phases 1–3).\nSource: Internet Movie Database (IMDb), via the openintro package.\n\nglimpse(mcu)\n#&gt; Rows: 23\n#&gt; Columns: 11\n#&gt; $ movie              &lt;chr&gt; \"Iron Man\", \"The Incredible Hulk\", \"Iron Man 2\", \"T…\n#&gt; $ length_hrs         &lt;dbl&gt; 2, 1, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 1, 2, 2, 2, …\n#&gt; $ length_min         &lt;dbl&gt; 6, 52, 4, 55, 4, 23, 10, 52, 16, 1, 21, 57, 27, 55,…\n#&gt; $ release_date       &lt;dttm&gt; 2008-05-02, 2008-06-12, 2010-05-07, 2011-05-06, 20…\n#&gt; $ opening_weekend_us &lt;dbl&gt; 98618668, 55414050, 128122480, 65723338, 65058524, …\n#&gt; $ gross_us           &lt;dbl&gt; 319034126, 134806913, 312433331, 181030624, 1766545…\n#&gt; $ gross_world        &lt;dbl&gt; 585796247, 264770996, 623933331, 449326618, 3705697…\n#&gt; $ phase              &lt;chr&gt; \"Phase 1\", \"Phase 1\", \"Phase 1\", \"Phase 1\", \"Phase …\n#&gt; $ critics            &lt;dbl&gt; 94, 68, 72, 77, 80, 91, 79, 67, 90, 91, 75, 83, 90,…\n#&gt; $ audience           &lt;dbl&gt; 91, 69, 71, 76, 75, 91, 78, 74, 92, 92, 82, 85, 89,…\n#&gt; $ favor              &lt;chr&gt; \"Critics\", \"Audience\", \"Critics\", \"Critics\", \"Criti…\n\nCategorical Variables (SPSS codes)\n\n\nVariable\nValues\n\n\n\nphase\n1 = Phase 1, 2 = Phase 2, 3 = Phase 3\n\n\nfavor\n1 = Critics, 2 = Audience",
+    "text": "MCU Films Data\nDataset: mcu | 23 rows, 11 columns\nBox office performance and Rotten Tomatoes scores for Marvel Cinematic Universe films through the Infinity Saga (Phases 1–3).\nSource: Internet Movie Database (IMDb), through the openintro package.\n\nglimpse(mcu)\n#&gt; Rows: 23\n#&gt; Columns: 11\n#&gt; $ movie              &lt;chr&gt; \"Iron Man\", \"The Incredible Hulk\", \"Iron Man 2\", \"T…\n#&gt; $ length_hrs         &lt;dbl&gt; 2, 1, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 1, 2, 2, 2, …\n#&gt; $ length_min         &lt;dbl&gt; 6, 52, 4, 55, 4, 23, 10, 52, 16, 1, 21, 57, 27, 55,…\n#&gt; $ release_date       &lt;dttm&gt; 2008-05-02, 2008-06-12, 2010-05-07, 2011-05-06, 20…\n#&gt; $ opening_weekend_us &lt;dbl&gt; 98618668, 55414050, 128122480, 65723338, 65058524, …\n#&gt; $ gross_us           &lt;dbl&gt; 319034126, 134806913, 312433331, 181030624, 1766545…\n#&gt; $ gross_world        &lt;dbl&gt; 585796247, 264770996, 623933331, 449326618, 3705697…\n#&gt; $ phase              &lt;chr&gt; \"Phase 1\", \"Phase 1\", \"Phase 1\", \"Phase 1\", \"Phase …\n#&gt; $ critics            &lt;dbl&gt; 94, 68, 72, 77, 80, 91, 79, 67, 90, 91, 75, 83, 90,…\n#&gt; $ audience           &lt;dbl&gt; 91, 69, 71, 76, 75, 91, 78, 74, 92, 92, 82, 85, 89,…\n#&gt; $ favor              &lt;chr&gt; \"Critics\", \"Audience\", \"Critics\", \"Critics\", \"Criti…\n\nCategorical Variables (SPSS codes)\n\n\nVariable\nValues\n\n\n\nphase\n1 = Phase 1, 2 = Phase 2, 3 = Phase 3\n\n\nfavor\n1 = Critics, 2 = Audience",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1503,7 +1503,7 @@
     "href": "vignettes/dataset-reference.html#sec-cheese",
     "title": "Dataset Reference",
     "section": "Cheese Characteristics Data",
-    "text": "Cheese Characteristics Data\nDataset: cheese_data | Export: export_cheese_sav()\nCleaned subset of the cheese.com dataset originally featured in TidyTuesday (June 2024). Contains cheeses with known calcium content, with fat content and milk source cleaned and recoded for teaching data entry and transformation.\nSource: cheese.com via TidyTuesday 2024-06-04.\n\nglimpse(cheese_data)\n#&gt; Rows: 25\n#&gt; Columns: 12\n#&gt; $ id              &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,…\n#&gt; $ cheese          &lt;chr&gt; \"Affidelice au Chablis\", \"Amul Emmental\", \"Amul Gouda\"…\n#&gt; $ url             &lt;chr&gt; \"https://www.cheese.com/affidelice-au-chablis/\", \"http…\n#&gt; $ milk            &lt;chr&gt; \"cow\", \"cow\", \"cow\", \"cow\", \"cow, water buffalo\", \"goa…\n#&gt; $ milk_source     &lt;int&gt; 1, 1, 1, 1, 5, 5, 1, 1, 1, 1, 1, 3, 5, 5, 1, 5, 1, 1, …\n#&gt; $ country         &lt;chr&gt; \"France\", \"India\", \"India\", \"India\", \"India\", \"Greece\"…\n#&gt; $ family          &lt;chr&gt; NA, \"Swiss Cheese\", \"Gouda\", \"Mozzarella\", \"Cheddar\", …\n#&gt; $ type            &lt;chr&gt; \"soft\", \"semi-hard\", \"semi-hard\", \"semi-soft, processe…\n#&gt; $ vegetarian      &lt;int&gt; 0, 1, 1, 1, 1, NA, 0, 0, 0, 0, 1, 0, NA, 0, 0, 1, 1, N…\n#&gt; $ color           &lt;chr&gt; \"orange\", \"yellow\", \"yellow\", \"yellow\", \"yellow\", \"whi…\n#&gt; $ fat_content     &lt;dbl&gt; 55.0, 46.0, 46.0, NA, 26.0, 30.0, 25.5, NA, NA, NA, NA…\n#&gt; $ calcium_content &lt;dbl&gt; 26, 488, 492, 492, 343, 318, 700, 450, 725, 430, 90, 1…\n\nCategorical Variables (SPSS codes)\n\n\n\n\n\n\nVariable\nValues\n\n\n\nmilk_source\n1 = Cow, 2 = Goat, 3 = Sheep, 4 = Buffalo, 5 = Multiple, 6 = Other\n\n\nvegetarian\n0 = No, 1 = Yes",
+    "text": "Cheese Characteristics Data\nDataset: cheese_data | Export: export_cheese_sav()\nCleaned subset of the cheese.com dataset originally featured in TidyTuesday (June 2024). Contains cheeses with known calcium content, with fat content and milk source cleaned and recoded for teaching data entry and transformation.\nSource: cheese.com, through TidyTuesday 2024-06-04.\n\nglimpse(cheese_data)\n#&gt; Rows: 25\n#&gt; Columns: 12\n#&gt; $ id              &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,…\n#&gt; $ cheese          &lt;chr&gt; \"Affidelice au Chablis\", \"Amul Emmental\", \"Amul Gouda\"…\n#&gt; $ url             &lt;chr&gt; \"https://www.cheese.com/affidelice-au-chablis/\", \"http…\n#&gt; $ milk            &lt;chr&gt; \"cow\", \"cow\", \"cow\", \"cow\", \"cow, water buffalo\", \"goa…\n#&gt; $ milk_source     &lt;int&gt; 1, 1, 1, 1, 5, 5, 1, 1, 1, 1, 1, 3, 5, 5, 1, 5, 1, 1, …\n#&gt; $ country         &lt;chr&gt; \"France\", \"India\", \"India\", \"India\", \"India\", \"Greece\"…\n#&gt; $ family          &lt;chr&gt; NA, \"Swiss Cheese\", \"Gouda\", \"Mozzarella\", \"Cheddar\", …\n#&gt; $ type            &lt;chr&gt; \"soft\", \"semi-hard\", \"semi-hard\", \"semi-soft, processe…\n#&gt; $ vegetarian      &lt;int&gt; 0, 1, 1, 1, 1, NA, 0, 0, 0, 0, 1, 0, NA, 0, 0, 1, 1, N…\n#&gt; $ color           &lt;chr&gt; \"orange\", \"yellow\", \"yellow\", \"yellow\", \"yellow\", \"whi…\n#&gt; $ fat_content     &lt;dbl&gt; 55.0, 46.0, 46.0, NA, 26.0, 30.0, 25.5, NA, NA, NA, NA…\n#&gt; $ calcium_content &lt;dbl&gt; 26, 488, 492, 492, 343, 318, 700, 450, 725, 430, 90, 1…\n\nCategorical Variables (SPSS codes)\n\n\n\n\n\n\nVariable\nValues\n\n\n\nmilk_source\n1 = Cow, 2 = Goat, 3 = Sheep, 4 = Buffalo, 5 = Multiple, 6 = Other\n\n\nvegetarian\n0 = No, 1 = Yes",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1514,7 +1514,7 @@
     "href": "vignettes/dataset-reference.html#sec-lpd",
     "title": "Dataset Reference",
     "section": "Lincoln Police Department Traffic Stops",
-    "text": "Lincoln Police Department Traffic Stops\nDataset: lpd_data | Export: export_lpd_sav()\nTraffic and pedestrian stop records from the Lincoln Police Department, built from the yearly CSV files on the Lincoln Open Data Portal. The data cover 2014 to 2026, and outcome is missing for every 2022 record. No variable says whether a record is a traffic or a pedestrian stop. Times written 13:33 and 13:33:XX are read the same way. Times that the raw files do not state completely are missing. time_of_day is missing for those stops too, except 359 where the raw file gives a complete hour. Categorical variables are stored as integer codes; export_lpd_sav() adds the value labels.\nSource: Lincoln Police Department Open Data Portal.\n\nglimpse(lpd_data)\n#&gt; Rows: 507,401\n#&gt; Columns: 12\n#&gt; $ year        &lt;int&gt; 2014, 2014, 2014, 2014, 2014, 2014, 2014, 2014, 2014, 2014…\n#&gt; $ race        &lt;int&gt; 1, 1, 1, 1, 1, 2, 1, 1, 1, 4, 3, 1, 1, 1, 1, 3, 1, 1, 4, 1…\n#&gt; $ sex         &lt;int&gt; 1, 1, 2, 1, 1, 1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 1…\n#&gt; $ reason      &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ outcome     &lt;int&gt; 2, 2, 2, 5, 5, 3, 2, 2, 2, 1, 1, 2, 5, 1, 1, 3, 2, 1, 2, 3…\n#&gt; $ search      &lt;int&gt; 1, 1, 1, 1, 1, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ fid         &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,…\n#&gt; $ date        &lt;date&gt; 2014-01-02, 2014-01-02, 2014-01-03, 2014-01-02, 2014-01-0…\n#&gt; $ month       &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ time_of_day &lt;int&gt; 2, 2, 1, 2, 1, 3, 1, 3, 1, 1, 3, 3, 1, 4, 4, 1, 3, 2, 3, 4…\n#&gt; $ time        &lt;chr&gt; \"16:32\", \"16:45\", \"08:20\", \"16:50\", \"08:26\", \"17:06\", \"08:…\n#&gt; $ time_format &lt;chr&gt; \"timestamp\", \"timestamp\", \"timestamp\", \"timestamp\", \"times…\n\nCategorical Variables (SPSS codes)\n\n\n\n\n\n\nVariable\nValues\n\n\n\ntime_of_day\n1 = Morning (5am–noon), 2 = Afternoon (noon–5pm), 3 = Evening (5pm–9pm), 4 = Night (9pm–5am)\n\n\nrace\n1 = White, 2 = Black, 3 = Hispanic, 4 = Asian, 5 = American Indian, 6 = Other\n\n\nsex\n1 = Male, 2 = Female\n\n\nreason\n1 = Traffic probable cause, 2 = Criminal probable cause, 3 = Other\n\n\noutcome\n1 = Traffic warning, 2 = Traffic official, 3 = Criminal cite & release, 4 = Lodged in jail, 5 = None\n\n\nsearch\n1 = None, 2 = Incident to arrest, 3 = Inventory, 4 = Consent, 5 = Probable cause\n\n\ntime_format\nHow the raw file wrote the time: timestamp (2014 and 2015), clock (13:33), masked (13:33:XX)",
+    "text": "Lincoln Police Department Traffic Stops\nDataset: lpd_data | Export: export_lpd_sav()\nTraffic and pedestrian stop records from the Lincoln Police Department, built from the yearly CSV files on the Lincoln Open Data Portal. The data cover 2014 to 2026. outcome is missing for every 2022 record, and no variable indicates whether a record is a traffic or a pedestrian stop. Times written as 13:33 and 13:33:XX are read the same way, and times that the raw files do not state completely are missing. time_of_day is also missing for those stops, except for 359 in which the raw file gives a complete hour. Categorical variables are stored as integer codes, and export_lpd_sav() adds the value labels.\nSource: Lincoln Police Department Open Data Portal.\n\nglimpse(lpd_data)\n#&gt; Rows: 507,401\n#&gt; Columns: 12\n#&gt; $ year        &lt;int&gt; 2014, 2014, 2014, 2014, 2014, 2014, 2014, 2014, 2014, 2014…\n#&gt; $ race        &lt;int&gt; 1, 1, 1, 1, 1, 2, 1, 1, 1, 4, 3, 1, 1, 1, 1, 3, 1, 1, 4, 1…\n#&gt; $ sex         &lt;int&gt; 1, 1, 2, 1, 1, 1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 1…\n#&gt; $ reason      &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ outcome     &lt;int&gt; 2, 2, 2, 5, 5, 3, 2, 2, 2, 1, 1, 2, 5, 1, 1, 3, 2, 1, 2, 3…\n#&gt; $ search      &lt;int&gt; 1, 1, 1, 1, 1, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ fid         &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,…\n#&gt; $ date        &lt;date&gt; 2014-01-02, 2014-01-02, 2014-01-03, 2014-01-02, 2014-01-0…\n#&gt; $ month       &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ time_of_day &lt;int&gt; 2, 2, 1, 2, 1, 3, 1, 3, 1, 1, 3, 3, 1, 4, 4, 1, 3, 2, 3, 4…\n#&gt; $ time        &lt;chr&gt; \"16:32\", \"16:45\", \"08:20\", \"16:50\", \"08:26\", \"17:06\", \"08:…\n#&gt; $ time_format &lt;chr&gt; \"timestamp\", \"timestamp\", \"timestamp\", \"timestamp\", \"times…\n\nCategorical Variables (SPSS codes)\n\n\n\n\n\n\nVariable\nValues\n\n\n\ntime_of_day\n1 = Morning (5am–noon), 2 = Afternoon (noon–5pm), 3 = Evening (5pm–9pm), 4 = Night (9pm–5am)\n\n\nrace\n1 = White, 2 = Black, 3 = Hispanic, 4 = Asian, 5 = American Indian, 6 = Other\n\n\nsex\n1 = Male, 2 = Female\n\n\nreason\n1 = Traffic probable cause, 2 = Criminal probable cause, 3 = Other\n\n\noutcome\n1 = Traffic warning, 2 = Traffic official, 3 = Criminal cite & release, 4 = Lodged in jail, 5 = None\n\n\nsearch\n1 = None, 2 = Incident to arrest, 3 = Inventory, 4 = Consent, 5 = Probable cause\n\n\ntime_format\nHow the raw file wrote the time: timestamp (2014 and 2015), clock (13:33), masked (13:33:XX)",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1525,7 +1525,7 @@
     "href": "vignettes/dataset-reference.html#sec-parent-child",
     "title": "Dataset Reference",
     "section": "Parent-Child Observation Data",
-    "text": "Parent-Child Observation Data\nDataset: parent_child_data | 100 rows, 11 columns\nSimulated observational data from a study examining the effects of a remediation treatment on parenting behaviours. Includes maternal and child demographics alongside coded behavioural counts (praise, directives, and negative behaviours) from structured observations. All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to resemble a plausible parent-child observational study.\n\nglimpse(parent_child_data)\n#&gt; Rows: 147\n#&gt; Columns: 11\n#&gt; $ casenum   &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 1…\n#&gt; $ mage      &lt;dbl&gt; 19, 30, 31, 22, 29, 28, 24, 34, 29, 18, 34, 24, 32, 24, 22, …\n#&gt; $ magegroup &lt;int&gt; 1, 2, 2, 1, 2, 2, 1, 2, 2, 1, 2, 1, 2, 1, 1, 1, 1, 2, 1, 2, …\n#&gt; $ cage      &lt;dbl&gt; 3.000000, 2.000000, 2.166667, 2.000000, 4.750000, 2.750000, …\n#&gt; $ cagegroup &lt;int&gt; 1, 1, 1, 1, 2, 1, 1, 2, 2, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 1, …\n#&gt; $ famtype   &lt;int&gt; 1, 1, 2, 1, 1, 2, 2, 2, 2, 1, 1, 1, 2, 1, 1, 2, 1, 2, 2, 1, …\n#&gt; $ CLINREM   &lt;int&gt; 1, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, …\n#&gt; $ tx        &lt;int&gt; 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1, …\n#&gt; $ praise    &lt;dbl&gt; 10, 1, 3, 10, 11, 4, 3, 6, 5, 7, 7, 6, 7, 11, 12, 5, 7, 7, 9…\n#&gt; $ direct    &lt;dbl&gt; 4, 6, 3, 6, 7, 5, 3, 6, 4, 6, 0, 6, 4, 4, 3, 4, 9, 4, 2, 5, …\n#&gt; $ negat     &lt;dbl&gt; 9, 7, 7, 8, 3, 7, 6, 2, 5, 5, 9, 3, 4, 3, 2, 7, 8, 8, 6, 5, …\n\nCategorical Variables (SPSS codes)\n\n\nVariable\nValues\n\n\n\nmagegroup\n1 = 18–27, 2 = 28–35\n\n\ncagegroup\n1 = 2–3 years, 2 = 4–5 years\n\n\nfamtype\n1 = 2-parent family, 2 = Mother-only\n\n\nCLINREM\n0 = Remediation suggested, 1 = Not suggested\n\n\ntx\n0 = Control, 1 = Remediation",
+    "text": "Parent-Child Observation Data\nDataset: parent_child_data | 100 rows, 11 columns\nSimulated observational data from a study examining the effects of a remediation treatment on parenting behaviors. Includes maternal and child demographics alongside coded behavioral counts (praise, directives, and negative behaviors) from structured observations. All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to resemble a plausible parent-child observational study.\n\nglimpse(parent_child_data)\n#&gt; Rows: 147\n#&gt; Columns: 11\n#&gt; $ casenum   &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 1…\n#&gt; $ mage      &lt;dbl&gt; 19, 30, 31, 22, 29, 28, 24, 34, 29, 18, 34, 24, 32, 24, 22, …\n#&gt; $ magegroup &lt;int&gt; 1, 2, 2, 1, 2, 2, 1, 2, 2, 1, 2, 1, 2, 1, 1, 1, 1, 2, 1, 2, …\n#&gt; $ cage      &lt;dbl&gt; 3.000000, 2.000000, 2.166667, 2.000000, 4.750000, 2.750000, …\n#&gt; $ cagegroup &lt;int&gt; 1, 1, 1, 1, 2, 1, 1, 2, 2, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 1, …\n#&gt; $ famtype   &lt;int&gt; 1, 1, 2, 1, 1, 2, 2, 2, 2, 1, 1, 1, 2, 1, 1, 2, 1, 2, 2, 1, …\n#&gt; $ CLINREM   &lt;int&gt; 1, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, …\n#&gt; $ tx        &lt;int&gt; 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1, …\n#&gt; $ praise    &lt;dbl&gt; 10, 1, 3, 10, 11, 4, 3, 6, 5, 7, 7, 6, 7, 11, 12, 5, 7, 7, 9…\n#&gt; $ direct    &lt;dbl&gt; 4, 6, 3, 6, 7, 5, 3, 6, 4, 6, 0, 6, 4, 4, 3, 4, 9, 4, 2, 5, …\n#&gt; $ negat     &lt;dbl&gt; 9, 7, 7, 8, 3, 7, 6, 2, 5, 5, 9, 3, 4, 3, 2, 7, 8, 8, 6, 5, …\n\nCategorical Variables (SPSS codes)\n\n\nVariable\nValues\n\n\n\nmagegroup\n1 = 18–27, 2 = 28–35\n\n\ncagegroup\n1 = 2–3 years, 2 = 4–5 years\n\n\nfamtype\n1 = 2-parent family, 2 = Mother-only\n\n\nCLINREM\n0 = Remediation suggested, 1 = Not suggested\n\n\ntx\n0 = Control, 1 = Remediation",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1535,8 +1535,8 @@
     "objectID": "vignettes/dataset-reference.html#sec-hindsight-mg",
     "href": "vignettes/dataset-reference.html#sec-hindsight-mg",
     "title": "Dataset Reference",
-    "section": "Hindsight Bias Data — Between-Groups",
-    "text": "Hindsight Bias Data — Between-Groups\nDataset: hindsight_mg_data | 600 rows, 7 columns\nSimulated data from a hindsight bias study in which participants viewed celebrity faces and estimated recognition time at baseline and again after receiving an outcome cue. The between-groups factor is whether participants saw old or new faces in the hindsight phase. Each row represents one participant-face trial (60 participants × 10 faces). All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to illustrate hindsight bias in a between-groups design.\n\nglimpse(hindsight_mg_data)\n#&gt; Rows: 600\n#&gt; Columns: 7\n#&gt; $ participant_id &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2…\n#&gt; $ face_id        &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1, 2, 3, 4, 5, 6, 7, 8, …\n#&gt; $ condition      &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ fame_level     &lt;int&gt; 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2, 2…\n#&gt; $ score_1        &lt;dbl&gt; 6.280091, 7.756997, 7.826435, 10.903807, 9.235433, 32.1…\n#&gt; $ score_2        &lt;dbl&gt; 5.933358, 2.283858, 5.795783, 5.056316, 2.311482, 26.41…\n#&gt; $ correct        &lt;int&gt; 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0…\n\nCategorical Variables (SPSS codes)\n\n\nVariable\nValues\n\n\n\ncondition\n1 = Old, 2 = New\n\n\nfame_level\n1 = Extremely Famous, 2 = Moderately Famous\n\n\ncorrect\n0 = Incorrect, 1 = Correct",
+    "section": "Hindsight Bias Data: Between-Groups",
+    "text": "Hindsight Bias Data: Between-Groups\nDataset: hindsight_mg_data | 600 rows, 7 columns\nSimulated data from a hindsight bias study in which participants viewed celebrity faces and estimated recognition time at baseline and again after receiving an outcome cue. The between-groups factor is whether participants saw old or new faces in the hindsight phase. Each row represents one trial, in which one participant viewed one face (60 participants × 10 faces). All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to illustrate hindsight bias in a between-groups design.\n\nglimpse(hindsight_mg_data)\n#&gt; Rows: 600\n#&gt; Columns: 7\n#&gt; $ participant_id &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2…\n#&gt; $ face_id        &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1, 2, 3, 4, 5, 6, 7, 8, …\n#&gt; $ condition      &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ fame_level     &lt;int&gt; 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2, 2…\n#&gt; $ score_1        &lt;dbl&gt; 6.280091, 7.756997, 7.826435, 10.903807, 9.235433, 32.1…\n#&gt; $ score_2        &lt;dbl&gt; 5.933358, 2.283858, 5.795783, 5.056316, 2.311482, 26.41…\n#&gt; $ correct        &lt;int&gt; 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0…\n\nCategorical Variables (SPSS codes)\n\n\nVariable\nValues\n\n\n\ncondition\n1 = Old, 2 = New\n\n\nfame_level\n1 = Extremely Famous, 2 = Moderately Famous\n\n\ncorrect\n0 = Incorrect, 1 = Correct",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1546,8 +1546,8 @@
     "objectID": "vignettes/dataset-reference.html#sec-hindsight-wg",
     "href": "vignettes/dataset-reference.html#sec-hindsight-wg",
     "title": "Dataset Reference",
-    "section": "Hindsight Bias Data — Within-Groups",
-    "text": "Hindsight Bias Data — Within-Groups\nDataset: hindsight_wg_data | 60 rows, 6 columns\nParticipant-level summary of the hindsight bias study, averaged across faces within each fame level. Each row is one participant with separate columns for extremely and moderately famous faces at baseline and hindsight phases. Suitable for a 2×2 repeated-measures or mixed ANOVA. All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to illustrate hindsight bias in a within-groups design.\n\nglimpse(hindsight_wg_data)\n#&gt; Rows: 60\n#&gt; Columns: 6\n#&gt; $ participant_id &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, …\n#&gt; $ condition      &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ EXTREMEavg_1   &lt;dbl&gt; 8.400553, 7.868591, 7.324184, 7.676370, 7.051691, 8.242…\n#&gt; $ MODERATEavg_1  &lt;dbl&gt; 31.20088, 30.01027, 30.89756, 29.80273, 31.88939, 30.84…\n#&gt; $ EXTREMEavg_2   &lt;dbl&gt; 4.276159, 5.562062, 2.631611, 5.132468, 4.899965, 3.488…\n#&gt; $ MODERATEavg_2  &lt;dbl&gt; 27.32385, 23.89094, 25.56715, 27.47061, 26.04688, 24.42…\n\nCategorical Variables (SPSS codes)\n\n\nVariable\nValues\n\n\ncondition\n1 = Old, 2 = New",
+    "section": "Hindsight Bias Data: Within-Groups",
+    "text": "Hindsight Bias Data: Within-Groups\nDataset: hindsight_wg_data | 60 rows, 6 columns\nParticipant-level summary of the hindsight bias study, averaged across faces within each fame level. Each row is one participant with separate columns for extremely and moderately famous faces at baseline and hindsight phases. Suitable for a 2×2 repeated-measures or mixed ANOVA. All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to illustrate hindsight bias in a within-groups design.\n\nglimpse(hindsight_wg_data)\n#&gt; Rows: 60\n#&gt; Columns: 6\n#&gt; $ participant_id &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, …\n#&gt; $ condition      &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…\n#&gt; $ EXTREMEavg_1   &lt;dbl&gt; 8.400553, 7.868591, 7.324184, 7.676370, 7.051691, 8.242…\n#&gt; $ MODERATEavg_1  &lt;dbl&gt; 31.20088, 30.01027, 30.89756, 29.80273, 31.88939, 30.84…\n#&gt; $ EXTREMEavg_2   &lt;dbl&gt; 4.276159, 5.562062, 2.631611, 5.132468, 4.899965, 3.488…\n#&gt; $ MODERATEavg_2  &lt;dbl&gt; 27.32385, 23.89094, 25.56715, 27.47061, 26.04688, 24.42…\n\nCategorical Variables (SPSS codes)\n\n\nVariable\nValues\n\n\ncondition\n1 = Old, 2 = New",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1558,7 +1558,7 @@
     "href": "vignettes/dataset-reference.html#sec-interpersonal",
     "title": "Dataset Reference",
     "section": "Interpersonal Relationships Survey Data",
-    "text": "Interpersonal Relationships Survey Data\nDataset: interpersonal_data | 574 rows, 33 columns\nSimulated survey data from college students at a predominantly white rural state university. Contains demographics, relationship variables, and scores on several interpersonal and psychological scales. All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to resemble plausible survey responses from undergraduate psychology students.\n\nglimpse(interpersonal_data)\n#&gt; Rows: 574\n#&gt; Columns: 33\n#&gt; $ age       &lt;int&gt; 19, 19, 19, 19, 21, 19, 21, 21, 19, 23, 19, 21, 19, 19, 20, …\n#&gt; $ gender    &lt;chr&gt; \"Female\", \"Female\", \"Female\", \"Female\", \"Male\", \"Female\", \"F…\n#&gt; $ sexorient &lt;chr&gt; \"Straight or heterosexual\", \"Straight or heterosexual\", \"Str…\n#&gt; $ race      &lt;chr&gt; \"White\", \"White\", \"White\", \"Other\", \"White\", \"White\", \"Indig…\n#&gt; $ hand      &lt;chr&gt; \"Right\", \"Right\", \"Right\", \"Right\", \"Right\", \"Right\", \"Right…\n#&gt; $ community &lt;chr&gt; \"Rural\", \"Rural\", \"Urban\", \"Rural\", \"Suburban\", \"Suburban\", …\n#&gt; $ parentedu &lt;chr&gt; \"Yes\", \"Yes\", \"No\", \"Yes\", \"Yes\", \"No\", \"Yes\", \"Yes\", \"Yes\",…\n#&gt; $ famclass  &lt;chr&gt; \"Upper middle class\", \"Lower middle class\", \"Working class\",…\n#&gt; $ faminc    &lt;int&gt; 84923, 60859, 36202, 114697, 90626, 74183, 35218, 103487, 34…\n#&gt; $ numsib    &lt;int&gt; 3, 0, 5, 2, 3, 6, 2, 2, 2, 4, 1, 0, 1, 3, 2, 1, 1, 2, 0, 1, …\n#&gt; $ move      &lt;int&gt; 0, 4, 1, 4, 2, 1, 3, 0, 2, 3, 1, 1, 4, 2, 2, 5, 4, 2, 4, 1, …\n#&gt; $ clsfrn    &lt;int&gt; 12, 8, 4, 7, 6, 3, 5, 5, 8, 3, 5, 7, 2, 4, 6, 5, 8, 13, 5, 4…\n#&gt; $ clsfrlst  &lt;int&gt; 11, 12, 3, 6, 5, 1, 6, 4, 9, 1, 3, 8, 0, 7, 3, 1, 11, 16, 6,…\n#&gt; $ greek_in  &lt;chr&gt; \"Greek\", \"Independent\", \"Independent\", \"Independent\", \"Greek…\n#&gt; $ campus    &lt;chr&gt; \"Yes\", \"No\", \"No\", \"Yes\", \"No\", \"No\", \"No\", \"Yes\", \"No\", \"No…\n#&gt; $ relsp     &lt;chr&gt; \"Not in a relationship\", \"Not in a relationship\", \"In a mono…\n#&gt; $ rlength   &lt;int&gt; 11, 1, 7, 3, 5, 1, 4, 1, 6, 1, 7, 12, 9, 6, 4, 3, 1, 2, 1, 3…\n#&gt; $ serious   &lt;int&gt; NA, NA, 3, NA, 6, 5, 3, 6, 5, NA, NA, 7, 4, 2, NA, 3, NA, NA…\n#&gt; $ numrels   &lt;int&gt; 0, 0, 5, 0, 3, 3, 6, 6, 2, 0, 0, 4, 2, 5, 0, 2, 0, 4, 1, 0, …\n#&gt; $ gcb       &lt;dbl&gt; 2.36, 1.00, 2.75, 2.20, 2.01, NA, 2.10, 1.00, NA, 2.73, 3.47…\n#&gt; $ datdaq    &lt;int&gt; 59, 53, 51, 40, 37, NA, 34, 44, 56, 35, 38, 52, 43, 61, 61, …\n#&gt; $ assrtdaq  &lt;int&gt; 56, 33, 58, NA, 65, 57, 61, 46, 34, 57, 55, 54, 38, 37, 38, …\n#&gt; $ emorel    &lt;int&gt; 41, 42, 41, 40, 34, 33, 32, 44, 29, 43, 45, 37, 35, 34, 40, …\n#&gt; $ lacksc    &lt;int&gt; 30, 29, 34, 35, 38, 28, 37, 35, 29, 34, 35, 29, 30, 26, 33, …\n#&gt; $ auto      &lt;int&gt; 33, 37, 35, 27, 39, 42, 34, 37, 43, 24, 36, 41, 33, 22, 49, …\n#&gt; $ perspec   &lt;int&gt; 13, 20, NA, 20, 16, 17, 13, 25, 18, 18, 18, 8, 9, 22, 19, 9,…\n#&gt; $ fantasy   &lt;int&gt; 20, 19, 15, 17, 12, 8, 24, 15, 17, 8, 13, 14, 10, 18, 13, 22…\n#&gt; $ empath    &lt;int&gt; 15, 26, 16, 12, 17, 26, 15, 16, 20, 17, 21, 14, NA, 24, 20, …\n#&gt; $ distress  &lt;int&gt; 13, 16, 17, 13, 13, 14, 18, 9, 18, 9, 21, 6, 11, 14, 11, 21,…\n#&gt; $ polsoc    &lt;int&gt; 17, 16, 10, 17, 12, 11, 17, 19, 21, 18, 16, 21, 11, 15, 19, …\n#&gt; $ npolsoc   &lt;int&gt; 20, 22, 15, 18, 17, 20, 18, 27, 21, 21, 19, 22, 17, 17, 19, …\n#&gt; $ risc      &lt;dbl&gt; 4.19, 5.16, 4.68, 5.83, 3.64, 4.94, 5.50, 4.25, 4.95, 4.80, …\n#&gt; $ lsas      &lt;int&gt; 59, 27, 27, 59, 24, 27, 62, 41, 24, 39, 59, 57, 58, 59, 42, …\n\nCategorical Variables (SPSS codes)\n\n\n\n\n\n\nVariable\nValues\n\n\n\ngender\n1 = Male, 2 = Female, 3 = Another\n\n\nrace\n1 = Asian, 2 = Black, 3 = Indigenous, 4 = Latino/Hispanic, 5 = Middle Eastern, 6 = White, 7 = Other\n\n\nhand\n1 = Right, 2 = Left, 3 = Both\n\n\ncommunity\n1 = Rural, 2 = Small town, 3 = Suburban, 4 = Urban\n\n\nfamclass\n1 = Working, 2 = Lower, 3 = Lower middle, 4 = Upper middle, 5 = Upper\n\n\ngreek_in\n1 = Independent, 2 = Greek\n\n\nScale Variables\nThe following composite scale scores are included: DAQ (Dating and Assertion Questionnaire) subscales, IDI (Interpersonal Dependency Inventory) subscales, IRI (Interpersonal Reactivity Index) subscales, Sociability subscales, RISC (Relational-Interdependent Self-Construal), GCB (Generic Conspiracist Beliefs), and LSAS-SR (Liebowitz Social Anxiety Scale — Self Report).",
+    "text": "Interpersonal Relationships Survey Data\nDataset: interpersonal_data | 574 rows, 33 columns\nSimulated survey data from college students at a predominantly White rural state university. Contains demographics, relationship variables, and scores on several interpersonal and psychological scales. All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to resemble plausible survey responses from undergraduate psychology students.\n\nglimpse(interpersonal_data)\n#&gt; Rows: 574\n#&gt; Columns: 33\n#&gt; $ age       &lt;int&gt; 19, 19, 19, 19, 21, 19, 21, 21, 19, 23, 19, 21, 19, 19, 20, …\n#&gt; $ gender    &lt;chr&gt; \"Female\", \"Female\", \"Female\", \"Female\", \"Male\", \"Female\", \"F…\n#&gt; $ sexorient &lt;chr&gt; \"Straight or heterosexual\", \"Straight or heterosexual\", \"Str…\n#&gt; $ race      &lt;chr&gt; \"White\", \"White\", \"White\", \"Other\", \"White\", \"White\", \"Indig…\n#&gt; $ hand      &lt;chr&gt; \"Right\", \"Right\", \"Right\", \"Right\", \"Right\", \"Right\", \"Right…\n#&gt; $ community &lt;chr&gt; \"Rural\", \"Rural\", \"Urban\", \"Rural\", \"Suburban\", \"Suburban\", …\n#&gt; $ parentedu &lt;chr&gt; \"Yes\", \"Yes\", \"No\", \"Yes\", \"Yes\", \"No\", \"Yes\", \"Yes\", \"Yes\",…\n#&gt; $ famclass  &lt;chr&gt; \"Upper middle class\", \"Lower middle class\", \"Working class\",…\n#&gt; $ faminc    &lt;int&gt; 84923, 60859, 36202, 114697, 90626, 74183, 35218, 103487, 34…\n#&gt; $ numsib    &lt;int&gt; 3, 0, 5, 2, 3, 6, 2, 2, 2, 4, 1, 0, 1, 3, 2, 1, 1, 2, 0, 1, …\n#&gt; $ move      &lt;int&gt; 0, 4, 1, 4, 2, 1, 3, 0, 2, 3, 1, 1, 4, 2, 2, 5, 4, 2, 4, 1, …\n#&gt; $ clsfrn    &lt;int&gt; 12, 8, 4, 7, 6, 3, 5, 5, 8, 3, 5, 7, 2, 4, 6, 5, 8, 13, 5, 4…\n#&gt; $ clsfrlst  &lt;int&gt; 11, 12, 3, 6, 5, 1, 6, 4, 9, 1, 3, 8, 0, 7, 3, 1, 11, 16, 6,…\n#&gt; $ greek_in  &lt;chr&gt; \"Greek\", \"Independent\", \"Independent\", \"Independent\", \"Greek…\n#&gt; $ campus    &lt;chr&gt; \"Yes\", \"No\", \"No\", \"Yes\", \"No\", \"No\", \"No\", \"Yes\", \"No\", \"No…\n#&gt; $ relsp     &lt;chr&gt; \"Not in a relationship\", \"Not in a relationship\", \"In a mono…\n#&gt; $ rlength   &lt;int&gt; 11, 1, 7, 3, 5, 1, 4, 1, 6, 1, 7, 12, 9, 6, 4, 3, 1, 2, 1, 3…\n#&gt; $ serious   &lt;int&gt; NA, NA, 3, NA, 6, 5, 3, 6, 5, NA, NA, 7, 4, 2, NA, 3, NA, NA…\n#&gt; $ numrels   &lt;int&gt; 0, 0, 5, 0, 3, 3, 6, 6, 2, 0, 0, 4, 2, 5, 0, 2, 0, 4, 1, 0, …\n#&gt; $ gcb       &lt;dbl&gt; 2.36, 1.00, 2.75, 2.20, 2.01, NA, 2.10, 1.00, NA, 2.73, 3.47…\n#&gt; $ datdaq    &lt;int&gt; 59, 53, 51, 40, 37, NA, 34, 44, 56, 35, 38, 52, 43, 61, 61, …\n#&gt; $ assrtdaq  &lt;int&gt; 56, 33, 58, NA, 65, 57, 61, 46, 34, 57, 55, 54, 38, 37, 38, …\n#&gt; $ emorel    &lt;int&gt; 41, 42, 41, 40, 34, 33, 32, 44, 29, 43, 45, 37, 35, 34, 40, …\n#&gt; $ lacksc    &lt;int&gt; 30, 29, 34, 35, 38, 28, 37, 35, 29, 34, 35, 29, 30, 26, 33, …\n#&gt; $ auto      &lt;int&gt; 33, 37, 35, 27, 39, 42, 34, 37, 43, 24, 36, 41, 33, 22, 49, …\n#&gt; $ perspec   &lt;int&gt; 13, 20, NA, 20, 16, 17, 13, 25, 18, 18, 18, 8, 9, 22, 19, 9,…\n#&gt; $ fantasy   &lt;int&gt; 20, 19, 15, 17, 12, 8, 24, 15, 17, 8, 13, 14, 10, 18, 13, 22…\n#&gt; $ empath    &lt;int&gt; 15, 26, 16, 12, 17, 26, 15, 16, 20, 17, 21, 14, NA, 24, 20, …\n#&gt; $ distress  &lt;int&gt; 13, 16, 17, 13, 13, 14, 18, 9, 18, 9, 21, 6, 11, 14, 11, 21,…\n#&gt; $ polsoc    &lt;int&gt; 17, 16, 10, 17, 12, 11, 17, 19, 21, 18, 16, 21, 11, 15, 19, …\n#&gt; $ npolsoc   &lt;int&gt; 20, 22, 15, 18, 17, 20, 18, 27, 21, 21, 19, 22, 17, 17, 19, …\n#&gt; $ risc      &lt;dbl&gt; 4.19, 5.16, 4.68, 5.83, 3.64, 4.94, 5.50, 4.25, 4.95, 4.80, …\n#&gt; $ lsas      &lt;int&gt; 59, 27, 27, 59, 24, 27, 62, 41, 24, 39, 59, 57, 58, 59, 42, …\n\nCategorical Variables (SPSS codes)\n\n\n\n\n\n\nVariable\nValues\n\n\n\ngender\n1 = Male, 2 = Female, 3 = Another\n\n\nrace\n1 = Asian, 2 = Black, 3 = Indigenous, 4 = Latino/Hispanic, 5 = Middle Eastern, 6 = White, 7 = Other\n\n\nhand\n1 = Right, 2 = Left, 3 = Both\n\n\ncommunity\n1 = Rural, 2 = Small town, 3 = Suburban, 4 = Urban\n\n\nfamclass\n1 = Working, 2 = Lower, 3 = Lower middle, 4 = Upper middle, 5 = Upper\n\n\ngreek_in\n1 = Independent, 2 = Greek\n\n\nScale Variables\nThe following composite scale scores are included: DAQ (Dating and Assertion Questionnaire) subscales, IDI (Interpersonal Dependency Inventory) subscales, IRI (Interpersonal Reactivity Index) subscales, Sociability subscales, RISC (Relational-Interdependent Self-Construal), GCB (Generic Conspiracist Beliefs), and LSAS-SR (Liebowitz Social Anxiety Scale, Self-Report).",
     "crumbs": [
       "Articles",
       "Dataset Reference"
@@ -1569,7 +1569,7 @@
     "href": "vignettes/dataset-reference.html#sec-self-descriptive",
     "title": "Dataset Reference",
     "section": "Self-Descriptive Survey Data",
-    "text": "Self-Descriptive Survey Data\nDataset: self_descriptive_data | 547 rows, 37 columns\nSimulated survey data from college students at a predominantly white rural state university. Contains demographics, relationship variables, and scores on personality and self-concept measures. All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to resemble plausible survey responses from undergraduate psychology students.\n\nglimpse(self_descriptive_data)\n#&gt; Rows: 547\n#&gt; Columns: 37\n#&gt; $ age               &lt;int&gt; 20, 21, 23, 20, 22, 19, 22, 20, 20, 19, 19, 19, 19, …\n#&gt; $ gender            &lt;chr&gt; \"Female\", \"Male\", \"Male\", \"Female\", \"Male\", \"Male\", …\n#&gt; $ sexorient         &lt;chr&gt; \"Straight or heterosexual\", \"Straight or heterosexua…\n#&gt; $ race              &lt;chr&gt; \"White\", \"Latino/Hispanic\", \"White\", \"Black\", \"Indig…\n#&gt; $ hand              &lt;chr&gt; \"Right\", \"Left\", \"Right\", \"Right\", \"Right\", \"Right\",…\n#&gt; $ community         &lt;chr&gt; \"Small town\", \"Rural\", \"Small town\", \"Suburban\", \"Ur…\n#&gt; $ parentedu         &lt;chr&gt; \"Yes\", \"Yes\", \"No\", \"No\", \"No\", \"Yes\", \"Yes\", \"No\", …\n#&gt; $ famclass          &lt;chr&gt; \"Working class\", \"Upper middle class\", \"Upper middle…\n#&gt; $ faminc            &lt;int&gt; 29034, 72518, 105693, 32123, 23907, 158842, 26565, 6…\n#&gt; $ numsib            &lt;int&gt; 1, 0, 3, 2, 0, 2, 4, 2, 2, 4, 4, 3, 2, 3, 1, 1, 2, 1…\n#&gt; $ move              &lt;int&gt; 3, 0, 5, 1, 4, 2, 2, 2, 2, 2, 1, 3, 1, 4, 2, 2, 4, 2…\n#&gt; $ clsfrn            &lt;int&gt; 5, 6, 7, 6, 3, 8, 8, 4, 10, 3, 5, 2, 6, 4, 8, 4, 6, …\n#&gt; $ clsfrlst          &lt;int&gt; 1, 5, 6, NA, 0, 5, 9, 4, 8, 1, 6, 1, 5, 3, 14, 5, 8,…\n#&gt; $ greek_in          &lt;chr&gt; \"Independent\", \"Independent\", \"Greek\", \"Independent\"…\n#&gt; $ campus            &lt;chr&gt; \"No\", \"Yes\", \"No\", \"No\", \"No\", \"No\", \"Yes\", \"No\", \"Y…\n#&gt; $ relsp             &lt;chr&gt; \"Not in a relationship\", \"Not in a relationship\", \"I…\n#&gt; $ rlength           &lt;int&gt; 10, 4, 11, 1, 9, 8, 13, 5, 1, 8, 1, 1, 1, 8, 2, 10, …\n#&gt; $ serious           &lt;int&gt; NA, NA, 7, NA, 6, 5, 4, NA, 7, 5, NA, NA, NA, 3, NA,…\n#&gt; $ numrels           &lt;int&gt; 0, 4, 4, 3, 5, 5, 1, 0, 1, 2, 4, 0, 0, 4, 0, 3, 0, 6…\n#&gt; $ extraversion      &lt;dbl&gt; 6.0, 4.5, 6.0, 4.0, 4.5, 3.5, 2.0, 5.0, 5.0, NA, 2.5…\n#&gt; $ agreeableness     &lt;dbl&gt; 5.5, 4.0, 3.5, 4.0, NA, 7.0, 4.0, 4.5, 7.0, 4.0, 5.5…\n#&gt; $ conscientiousness &lt;dbl&gt; 7.0, 4.0, 5.5, 5.5, 5.5, 6.0, 3.5, 5.5, 6.5, 5.0, 5.…\n#&gt; $ emot_stability    &lt;dbl&gt; 5.5, 3.0, 5.0, 4.5, 4.0, 4.5, 5.0, 5.0, 4.0, 6.5, 6.…\n#&gt; $ openness          &lt;dbl&gt; 5.5, 6.5, 5.5, 4.0, 4.5, 5.0, 3.5, 4.5, 6.0, 4.5, 6.…\n#&gt; $ disc              &lt;dbl&gt; 5.98, 3.36, 2.45, 5.45, 2.21, 3.45, 4.87, 3.53, 4.64…\n#&gt; $ moral             &lt;dbl&gt; 4.15, 2.16, 4.66, 4.73, 3.81, 1.49, 3.99, 1.50, 3.74…\n#&gt; $ comp              &lt;dbl&gt; 5.73, 6.40, 6.05, 5.40, 2.53, 5.75, 4.53, 5.91, 4.22…\n#&gt; $ maas              &lt;dbl&gt; 5.29, 3.97, 4.39, 5.19, 2.85, 3.56, 4.46, 3.65, 4.20…\n#&gt; $ rse               &lt;dbl&gt; 36.81, 36.19, 30.39, 30.31, 37.52, 19.39, 28.22, 27.…\n#&gt; $ promote           &lt;dbl&gt; 2.53, 3.13, 3.31, 2.96, 3.92, 4.24, 2.02, 3.77, 2.44…\n#&gt; $ prevent           &lt;dbl&gt; 5.00, 3.03, 2.51, 4.24, 3.39, 2.76, 2.78, 2.02, 3.69…\n#&gt; $ atq               &lt;int&gt; 64, 59, 70, 41, 64, 63, 46, 55, 71, 39, 78, 69, 62, …\n#&gt; $ pmdc              &lt;dbl&gt; 2.62, 2.15, 2.49, 1.55, 2.53, 2.62, 1.94, 1.89, 2.46…\n#&gt; $ nsne              &lt;dbl&gt; 1.66, 2.03, 2.23, 1.35, 2.04, 1.91, 1.00, 1.83, NA, …\n#&gt; $ lse               &lt;dbl&gt; 1.48, 1.65, 2.17, 1.00, NA, 2.37, 1.04, 1.00, 1.80, …\n#&gt; $ help              &lt;dbl&gt; 2.51, 1.87, 2.40, 1.35, 2.01, 1.56, 1.90, NA, 2.55, …\n#&gt; $ ngse              &lt;dbl&gt; 32.66, 29.14, 25.78, 37.73, 29.66, 29.22, 36.58, 35.…\n\nCategorical Variables\nSame demographic coding as interpersonal_data (see above).\nScale Variables\nThe following composite scale scores are included: TIPI (Ten-Item Personality Inventory) Big Five subscales, MAAS (Mindful Attention Awareness Scale) subscales, RFQ (Regulatory Focus Questionnaire) subscales, ATQ-30 (Automatic Thoughts Questionnaire) subscales, RSE (Rosenberg Self-Esteem), and NGSE (New General Self-Efficacy).",
+    "text": "Self-Descriptive Survey Data\nDataset: self_descriptive_data | 547 rows, 37 columns\nSimulated survey data from college students at a predominantly White rural state university. Contains demographics, relationship variables, and scores on personality and self-concept measures. All categorical variables are already stored as numeric codes.\nSource: Simulated data generated to resemble plausible survey responses from undergraduate psychology students.\n\nglimpse(self_descriptive_data)\n#&gt; Rows: 547\n#&gt; Columns: 37\n#&gt; $ age               &lt;int&gt; 20, 21, 23, 20, 22, 19, 22, 20, 20, 19, 19, 19, 19, …\n#&gt; $ gender            &lt;chr&gt; \"Female\", \"Male\", \"Male\", \"Female\", \"Male\", \"Male\", …\n#&gt; $ sexorient         &lt;chr&gt; \"Straight or heterosexual\", \"Straight or heterosexua…\n#&gt; $ race              &lt;chr&gt; \"White\", \"Latino/Hispanic\", \"White\", \"Black\", \"Indig…\n#&gt; $ hand              &lt;chr&gt; \"Right\", \"Left\", \"Right\", \"Right\", \"Right\", \"Right\",…\n#&gt; $ community         &lt;chr&gt; \"Small town\", \"Rural\", \"Small town\", \"Suburban\", \"Ur…\n#&gt; $ parentedu         &lt;chr&gt; \"Yes\", \"Yes\", \"No\", \"No\", \"No\", \"Yes\", \"Yes\", \"No\", …\n#&gt; $ famclass          &lt;chr&gt; \"Working class\", \"Upper middle class\", \"Upper middle…\n#&gt; $ faminc            &lt;int&gt; 29034, 72518, 105693, 32123, 23907, 158842, 26565, 6…\n#&gt; $ numsib            &lt;int&gt; 1, 0, 3, 2, 0, 2, 4, 2, 2, 4, 4, 3, 2, 3, 1, 1, 2, 1…\n#&gt; $ move              &lt;int&gt; 3, 0, 5, 1, 4, 2, 2, 2, 2, 2, 1, 3, 1, 4, 2, 2, 4, 2…\n#&gt; $ clsfrn            &lt;int&gt; 5, 6, 7, 6, 3, 8, 8, 4, 10, 3, 5, 2, 6, 4, 8, 4, 6, …\n#&gt; $ clsfrlst          &lt;int&gt; 1, 5, 6, NA, 0, 5, 9, 4, 8, 1, 6, 1, 5, 3, 14, 5, 8,…\n#&gt; $ greek_in          &lt;chr&gt; \"Independent\", \"Independent\", \"Greek\", \"Independent\"…\n#&gt; $ campus            &lt;chr&gt; \"No\", \"Yes\", \"No\", \"No\", \"No\", \"No\", \"Yes\", \"No\", \"Y…\n#&gt; $ relsp             &lt;chr&gt; \"Not in a relationship\", \"Not in a relationship\", \"I…\n#&gt; $ rlength           &lt;int&gt; 10, 4, 11, 1, 9, 8, 13, 5, 1, 8, 1, 1, 1, 8, 2, 10, …\n#&gt; $ serious           &lt;int&gt; NA, NA, 7, NA, 6, 5, 4, NA, 7, 5, NA, NA, NA, 3, NA,…\n#&gt; $ numrels           &lt;int&gt; 0, 4, 4, 3, 5, 5, 1, 0, 1, 2, 4, 0, 0, 4, 0, 3, 0, 6…\n#&gt; $ extraversion      &lt;dbl&gt; 6.0, 4.5, 6.0, 4.0, 4.5, 3.5, 2.0, 5.0, 5.0, NA, 2.5…\n#&gt; $ agreeableness     &lt;dbl&gt; 5.5, 4.0, 3.5, 4.0, NA, 7.0, 4.0, 4.5, 7.0, 4.0, 5.5…\n#&gt; $ conscientiousness &lt;dbl&gt; 7.0, 4.0, 5.5, 5.5, 5.5, 6.0, 3.5, 5.5, 6.5, 5.0, 5.…\n#&gt; $ emot_stability    &lt;dbl&gt; 5.5, 3.0, 5.0, 4.5, 4.0, 4.5, 5.0, 5.0, 4.0, 6.5, 6.…\n#&gt; $ openness          &lt;dbl&gt; 5.5, 6.5, 5.5, 4.0, 4.5, 5.0, 3.5, 4.5, 6.0, 4.5, 6.…\n#&gt; $ disc              &lt;dbl&gt; 5.98, 3.36, 2.45, 5.45, 2.21, 3.45, 4.87, 3.53, 4.64…\n#&gt; $ moral             &lt;dbl&gt; 4.15, 2.16, 4.66, 4.73, 3.81, 1.49, 3.99, 1.50, 3.74…\n#&gt; $ comp              &lt;dbl&gt; 5.73, 6.40, 6.05, 5.40, 2.53, 5.75, 4.53, 5.91, 4.22…\n#&gt; $ maas              &lt;dbl&gt; 5.29, 3.97, 4.39, 5.19, 2.85, 3.56, 4.46, 3.65, 4.20…\n#&gt; $ rse               &lt;dbl&gt; 36.81, 36.19, 30.39, 30.31, 37.52, 19.39, 28.22, 27.…\n#&gt; $ promote           &lt;dbl&gt; 2.53, 3.13, 3.31, 2.96, 3.92, 4.24, 2.02, 3.77, 2.44…\n#&gt; $ prevent           &lt;dbl&gt; 5.00, 3.03, 2.51, 4.24, 3.39, 2.76, 2.78, 2.02, 3.69…\n#&gt; $ atq               &lt;int&gt; 64, 59, 70, 41, 64, 63, 46, 55, 71, 39, 78, 69, 62, …\n#&gt; $ pmdc              &lt;dbl&gt; 2.62, 2.15, 2.49, 1.55, 2.53, 2.62, 1.94, 1.89, 2.46…\n#&gt; $ nsne              &lt;dbl&gt; 1.66, 2.03, 2.23, 1.35, 2.04, 1.91, 1.00, 1.83, NA, …\n#&gt; $ lse               &lt;dbl&gt; 1.48, 1.65, 2.17, 1.00, NA, 2.37, 1.04, 1.00, 1.80, …\n#&gt; $ help              &lt;dbl&gt; 2.51, 1.87, 2.40, 1.35, 2.01, 1.56, 1.90, NA, 2.55, …\n#&gt; $ ngse              &lt;dbl&gt; 32.66, 29.14, 25.78, 37.73, 29.66, 29.22, 36.58, 35.…\n\nCategorical Variables\nSame demographic coding as interpersonal_data (see above).\nScale Variables\nThe following composite scale scores are included: TIPI (Ten-Item Personality Inventory) Big Five subscales, MAAS (Mindful Attention Awareness Scale) subscales, RFQ (Regulatory Focus Questionnaire) subscales, ATQ-30 (Automatic Thoughts Questionnaire) subscales, RSE (Rosenberg Self-Esteem), and NGSE (New General Self-Efficacy).",
     "crumbs": [
       "Articles",
       "Dataset Reference"

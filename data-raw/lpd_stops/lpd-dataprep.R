@@ -423,7 +423,7 @@ file_info <- tibble(
 # 6a. Source checks: is each raw file what its spec says it is? ----
 
 ids_per_file <- all_rows |>
-  summarise(
+  summarize(
     whole_numbers = all(str_detect(id, "^[0-9]+$")),
     unique_ids = n_distinct(id) == n(),
     .by = file
@@ -446,7 +446,7 @@ expected_years <- min(spec_years):max(spec_years)
 years_without_file <- setdiff(expected_years, spec_years)
 
 outcome_by_year <- lpd_data |>
-  summarise(recorded = mean(!is.na(outcome)), .by = year)
+  summarize(recorded = mean(!is.na(outcome)), .by = year)
 years_without_outcome <- outcome_by_year$year[outcome_by_year$recorded < 0.99]
 
 source_checks <- bind_rows(
@@ -907,7 +907,7 @@ checks <- bind_rows(
 )
 
 by_year <- lpd_data |>
-  summarise(
+  summarize(
     records = n(),
     first_date = min(date, na.rm = TRUE),
     last_date = max(date, na.rm = TRUE),

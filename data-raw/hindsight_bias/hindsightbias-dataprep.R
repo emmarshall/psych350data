@@ -75,7 +75,7 @@ all_data <- all_data |>
   mutate(correct = correct_1) |>
   select(-correct_1, -correct_2)
 
-# ── BG dataset: numeric codes ready for labelling ────────────────────────────
+# ── BG dataset: numeric codes ready for labeling ────────────────────────────
 
 hindsight_mg_data <- all_data |>
   mutate(
@@ -91,7 +91,7 @@ hindsight_mg_data <- all_data |>
 # ── WG dataset: one row per participant, averaged by fame level ───────────────
 
 hindsight_wg_data <- all_data |>
-  summarise(
+  summarize(
     avg_score_1 = mean(score_1),
     avg_score_2 = mean(score_2),
     .by = c(participant_id, condition, fame_level)

@@ -69,7 +69,7 @@ replace_sentinel_na <- function(x, sentinel = -99) {
 
 #' Extract variable metadata from a psych350data dataset
 #'
-#' Calls the dataset's labelling function (via apply_spss_metadata) to get
+#' Calls the dataset's labeling function (via apply_spss_metadata) to get
 #' variable labels and value labels, without modifying the actual data.
 #'
 #' @importFrom purrr map set_names

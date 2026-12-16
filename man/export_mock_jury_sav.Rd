@@ -12,7 +12,7 @@ export_mock_jury_sav(path = "mock_jury_data.sav", use_sentinel = TRUE)
 \item{use_sentinel}{If TRUE (default), NA becomes -99 with SPSS missing codes.}
 }
 \value{
-Invisibly returns the labelled data frame.
+Invisibly returns the labeled data frame.
 }
 \description{
 Export Mock Jury data as SPSS .sav file

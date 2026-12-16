@@ -15,9 +15,9 @@ A tibble with 100 rows and 11 variables:
 \item{famtype}{Family type: 2-parent (1), mother-only (2)}
 \item{CLINREM}{Clinical remediation status: suggested (0), not suggested (1)}
 \item{tx}{Treatment condition: control (0), remediation (1)}
-\item{praise}{Count of praise behaviours observed}
-\item{direct}{Count of directive behaviours observed}
-\item{negat}{Count of negative behaviours observed}
+\item{praise}{Count of praise behaviors observed}
+\item{direct}{Count of directive behaviors observed}
+\item{negat}{Count of negative behaviors observed}
 }
 }
 \source{
@@ -29,8 +29,8 @@ parent_child_data
 }
 \description{
 Simulated parent-child observational data from a study examining
-the effects of a remediation treatment on parenting behaviours.
+the effects of a remediation treatment on parenting behaviors.
 Maternal and child demographics are included alongside coded
-behavioural counts from structured observations.
+behavioral counts from structured observations.
 }
 \keyword{datasets}

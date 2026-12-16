@@ -787,13 +787,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </ul>
 </li>
   <li>
-<a href="#sec-hindsight-mg" id="toc-sec-hindsight-mg" class="nav-link" data-scroll-target="#sec-hindsight-mg">Hindsight Bias Data — Between-Groups</a>
+<a href="#sec-hindsight-mg" id="toc-sec-hindsight-mg" class="nav-link" data-scroll-target="#sec-hindsight-mg">Hindsight Bias Data: Between-Groups</a>
   <ul class="collapse">
 <li><a href="#categorical-variables-spss-codes-11" id="toc-categorical-variables-spss-codes-11" class="nav-link" data-scroll-target="#categorical-variables-spss-codes-11">Categorical Variables (SPSS codes)</a></li>
   </ul>
 </li>
   <li>
-<a href="#sec-hindsight-wg" id="toc-sec-hindsight-wg" class="nav-link" data-scroll-target="#sec-hindsight-wg">Hindsight Bias Data — Within-Groups</a>
+<a href="#sec-hindsight-wg" id="toc-sec-hindsight-wg" class="nav-link" data-scroll-target="#sec-hindsight-wg">Hindsight Bias Data: Within-Groups</a>
   <ul class="collapse">
 <li><a href="#categorical-variables-spss-codes-12" id="toc-categorical-variables-spss-codes-12" class="nav-link" data-scroll-target="#categorical-variables-spss-codes-12">Categorical Variables (SPSS codes)</a></li>
   </ul>
@@ -915,7 +915,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><code>label_mcu()</code></p>
 <p><code>export_mcu_sav()</code></p>
 </td>
-<td>IMDb via openintro package</td>
+<td>IMDb, through the openintro package</td>
 </tr>
 <tr class="odd">
 <td><code>mock_jury</code></td>
@@ -969,7 +969,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><code>label_cheese()</code></p>
 <p><code>export_cheese_sav()</code></p>
 </td>
-<td>cheese.com via TidyTuesday</td>
+<td>cheese.com, through TidyTuesday</td>
 </tr>
 <tr class="odd">
 <td><code>lpd_data</code></td>
@@ -1042,7 +1042,7 @@ Note
 </div>
 <p>Use <code>list_datasets()</code> to see all available dataset names from the R console.</p>
 </section><section id="how-categorical-variables-work" class="level2"><h2 class="anchored" data-anchor-id="how-categorical-variables-work">How Categorical Variables Work</h2>
-<p><strong>In R (raw):</strong> Categorical variables use human-readable character values like <code>"Film"</code>, <code>"Control"</code>, or <code>"Minimal"</code>. These are ideal for plotting and exploration.</p>
+<p><strong>In R (raw):</strong> Categorical variables use human-readable character values like <code>"Film"</code>, <code>"Control"</code>, or <code>"Minimal"</code>. These work well for plotting and exploration.</p>
 <p><strong>After <code>prep_*()</code>:</strong> Character categories are replaced with numeric codes that match SPSS. Use this when your R output needs to match SPSS output or when working with psych350lab functions.</p>
 <p><strong>In SPSS exports:</strong> Numeric codes are stored with value labels, so SPSS displays both the number and the category name.</p>
 <div class="cell">
@@ -1313,7 +1313,7 @@ Note
 </table>
 <hr></section></section><section id="sec-hotones-sauces" class="level2"><h2 class="anchored" data-anchor-id="sec-hotones-sauces">Hot Ones Sauces Data</h2>
 <p><strong>Dataset:</strong> <code>hotones_sauces</code> | <strong>Export:</strong> <code>export_hotones_sauces_sav()</code></p>
-<p>Data on the hot sauces used in each season and position of Hot Ones, including Scoville Heat Unit (SHU) ratings. All variables are numeric — no categorical conversion needed.</p>
+<p>Data on the hot sauces used in each season and position of Hot Ones, including Scoville Heat Unit (SHU) ratings. All variables are numeric, so no categorical conversion is needed.</p>
 <p><strong>Source:</strong> <a href="https://www.youtube.com/firstwefeast">Hot Ones / First We Feast</a> (YouTube).</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">hotones_sauces</span><span class="op">)</span></span>
@@ -1326,7 +1326,7 @@ Note
 </div>
 <hr></section><section id="sec-hotones-episodes" class="level2"><h2 class="anchored" data-anchor-id="sec-hotones-episodes">Hot Ones Episodes Data</h2>
 <p><strong>Dataset:</strong> <code>hotones_episodes</code> | <strong>Export:</strong> <code>export_hotones_episodes_sav()</code></p>
-<p>Episode-level data from Hot Ones including guest names, episode titles, and YouTube engagement metrics (views, likes, comments). All variables are numeric or character — no categorical conversion needed.</p>
+<p>Episode-level data from Hot Ones including guest names, episode titles, and YouTube engagement metrics (views, likes, comments). All variables are numeric or character, so no categorical conversion is needed.</p>
 <p><strong>Source:</strong> <a href="https://www.youtube.com/firstwefeast">Hot Ones / First We Feast</a> (YouTube).</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">hotones_episodes</span><span class="op">)</span></span>
@@ -1390,7 +1390,7 @@ Note
 <hr></section></section><section id="sec-mcu" class="level2"><h2 class="anchored" data-anchor-id="sec-mcu">MCU Films Data</h2>
 <p><strong>Dataset:</strong> <code>mcu</code> | <strong>23 rows, 11 columns</strong></p>
 <p>Box office performance and Rotten Tomatoes scores for Marvel Cinematic Universe films through the Infinity Saga (Phases 1–3).</p>
-<p><strong>Source:</strong> Internet Movie Database (IMDb), via the <a href="https://github.com/OpenIntroStat/openintro-statistics">openintro</a> package.</p>
+<p><strong>Source:</strong> Internet Movie Database (IMDb), through the <a href="https://github.com/OpenIntroStat/openintro-statistics">openintro</a> package.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">mcu</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Rows: 23</span></span>
@@ -1616,7 +1616,7 @@ Note
 <hr></section></section><section id="sec-cheese" class="level2"><h2 class="anchored" data-anchor-id="sec-cheese">Cheese Characteristics Data</h2>
 <p><strong>Dataset:</strong> <code>cheese_data</code> | <strong>Export:</strong> <code>export_cheese_sav()</code></p>
 <p>Cleaned subset of the cheese.com dataset originally featured in TidyTuesday (June 2024). Contains cheeses with known calcium content, with fat content and milk source cleaned and recoded for teaching data entry and transformation.</p>
-<p><strong>Source:</strong> <a href="https://www.cheese.com/">cheese.com</a> via <a href="https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-06-04/readme.md">TidyTuesday 2024-06-04</a>.</p>
+<p><strong>Source:</strong> <a href="https://www.cheese.com/">cheese.com</a>, through <a href="https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-06-04/readme.md">TidyTuesday 2024-06-04</a>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">cheese_data</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Rows: 25</span></span>
@@ -1657,7 +1657,7 @@ Note
 </table>
 <hr></section></section><section id="sec-lpd" class="level2"><h2 class="anchored" data-anchor-id="sec-lpd">Lincoln Police Department Traffic Stops</h2>
 <p><strong>Dataset:</strong> <code>lpd_data</code> | <strong>Export:</strong> <code>export_lpd_sav()</code></p>
-<p>Traffic and pedestrian stop records from the Lincoln Police Department, built from the yearly CSV files on the Lincoln Open Data Portal. The data cover 2014 to 2026, and <code>outcome</code> is missing for every 2022 record. No variable says whether a record is a traffic or a pedestrian stop. Times written <code>13:33</code> and <code>13:33:XX</code> are read the same way. Times that the raw files do not state completely are missing. <code>time_of_day</code> is missing for those stops too, except 359 where the raw file gives a complete hour. Categorical variables are stored as integer codes; <code>export_lpd_sav()</code> adds the value labels.</p>
+<p>Traffic and pedestrian stop records from the Lincoln Police Department, built from the yearly CSV files on the Lincoln Open Data Portal. The data cover 2014 to 2026. <code>outcome</code> is missing for every 2022 record, and no variable indicates whether a record is a traffic or a pedestrian stop. Times written as <code>13:33</code> and <code>13:33:XX</code> are read the same way, and times that the raw files do not state completely are missing. <code>time_of_day</code> is also missing for those stops, except for 359 in which the raw file gives a complete hour. Categorical variables are stored as integer codes, and <code>export_lpd_sav()</code> adds the value labels.</p>
 <p><strong>Source:</strong> <a href="https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about">Lincoln Police Department Open Data Portal</a>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">lpd_data</span><span class="op">)</span></span>
@@ -1719,7 +1719,7 @@ Note
 </table>
 <hr></section></section><section id="sec-parent-child" class="level2"><h2 class="anchored" data-anchor-id="sec-parent-child">Parent-Child Observation Data</h2>
 <p><strong>Dataset:</strong> <code>parent_child_data</code> | <strong>100 rows, 11 columns</strong></p>
-<p>Simulated observational data from a study examining the effects of a remediation treatment on parenting behaviours. Includes maternal and child demographics alongside coded behavioural counts (praise, directives, and negative behaviours) from structured observations. All categorical variables are already stored as numeric codes.</p>
+<p>Simulated observational data from a study examining the effects of a remediation treatment on parenting behaviors. Includes maternal and child demographics alongside coded behavioral counts (praise, directives, and negative behaviors) from structured observations. All categorical variables are already stored as numeric codes.</p>
 <p><strong>Source:</strong> Simulated data generated to resemble a plausible parent-child observational study.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">parent_child_data</span><span class="op">)</span></span>
@@ -1766,9 +1766,9 @@ Note
 </tr>
 </tbody>
 </table>
-<hr></section></section><section id="sec-hindsight-mg" class="level2"><h2 class="anchored" data-anchor-id="sec-hindsight-mg">Hindsight Bias Data — Between-Groups</h2>
+<hr></section></section><section id="sec-hindsight-mg" class="level2"><h2 class="anchored" data-anchor-id="sec-hindsight-mg">Hindsight Bias Data: Between-Groups</h2>
 <p><strong>Dataset:</strong> <code>hindsight_mg_data</code> | <strong>600 rows, 7 columns</strong></p>
-<p>Simulated data from a hindsight bias study in which participants viewed celebrity faces and estimated recognition time at baseline and again after receiving an outcome cue. The between-groups factor is whether participants saw old or new faces in the hindsight phase. Each row represents one participant-face trial (60 participants × 10 faces). All categorical variables are already stored as numeric codes.</p>
+<p>Simulated data from a hindsight bias study in which participants viewed celebrity faces and estimated recognition time at baseline and again after receiving an outcome cue. The between-groups factor is whether participants saw old or new faces in the hindsight phase. Each row represents one trial, in which one participant viewed one face (60 participants × 10 faces). All categorical variables are already stored as numeric codes.</p>
 <p><strong>Source:</strong> Simulated data generated to illustrate hindsight bias in a between-groups design.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">hindsight_mg_data</span><span class="op">)</span></span>
@@ -1803,7 +1803,7 @@ Note
 </tr>
 </tbody>
 </table>
-<hr></section></section><section id="sec-hindsight-wg" class="level2"><h2 class="anchored" data-anchor-id="sec-hindsight-wg">Hindsight Bias Data — Within-Groups</h2>
+<hr></section></section><section id="sec-hindsight-wg" class="level2"><h2 class="anchored" data-anchor-id="sec-hindsight-wg">Hindsight Bias Data: Within-Groups</h2>
 <p><strong>Dataset:</strong> <code>hindsight_wg_data</code> | <strong>60 rows, 6 columns</strong></p>
 <p>Participant-level summary of the hindsight bias study, averaged across faces within each fame level. Each row is one participant with separate columns for extremely and moderately famous faces at baseline and hindsight phases. Suitable for a 2×2 repeated-measures or mixed ANOVA. All categorical variables are already stored as numeric codes.</p>
 <p><strong>Source:</strong> Simulated data generated to illustrate hindsight bias in a within-groups design.</p>
@@ -1831,7 +1831,7 @@ Note
 </table>
 <hr></section></section><section id="sec-interpersonal" class="level2"><h2 class="anchored" data-anchor-id="sec-interpersonal">Interpersonal Relationships Survey Data</h2>
 <p><strong>Dataset:</strong> <code>interpersonal_data</code> | <strong>574 rows, 33 columns</strong></p>
-<p>Simulated survey data from college students at a predominantly white rural state university. Contains demographics, relationship variables, and scores on several interpersonal and psychological scales. All categorical variables are already stored as numeric codes.</p>
+<p>Simulated survey data from college students at a predominantly White rural state university. Contains demographics, relationship variables, and scores on several interpersonal and psychological scales. All categorical variables are already stored as numeric codes.</p>
 <p><strong>Source:</strong> Simulated data generated to resemble plausible survey responses from undergraduate psychology students.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">interpersonal_data</span><span class="op">)</span></span>
@@ -1908,10 +1908,10 @@ Note
 </tr>
 </tbody>
 </table></section><section id="scale-variables" class="level3"><h3 class="anchored" data-anchor-id="scale-variables">Scale Variables</h3>
-<p>The following composite scale scores are included: DAQ (Dating and Assertion Questionnaire) subscales, IDI (Interpersonal Dependency Inventory) subscales, IRI (Interpersonal Reactivity Index) subscales, Sociability subscales, RISC (Relational-Interdependent Self-Construal), GCB (Generic Conspiracist Beliefs), and LSAS-SR (Liebowitz Social Anxiety Scale — Self Report).</p>
+<p>The following composite scale scores are included: DAQ (Dating and Assertion Questionnaire) subscales, IDI (Interpersonal Dependency Inventory) subscales, IRI (Interpersonal Reactivity Index) subscales, Sociability subscales, RISC (Relational-Interdependent Self-Construal), GCB (Generic Conspiracist Beliefs), and LSAS-SR (Liebowitz Social Anxiety Scale, Self-Report).</p>
 <hr></section></section><section id="sec-self-descriptive" class="level2"><h2 class="anchored" data-anchor-id="sec-self-descriptive">Self-Descriptive Survey Data</h2>
 <p><strong>Dataset:</strong> <code>self_descriptive_data</code> | <strong>547 rows, 37 columns</strong></p>
-<p>Simulated survey data from college students at a predominantly white rural state university. Contains demographics, relationship variables, and scores on personality and self-concept measures. All categorical variables are already stored as numeric codes.</p>
+<p>Simulated survey data from college students at a predominantly White rural state university. Contains demographics, relationship variables, and scores on personality and self-concept measures. All categorical variables are already stored as numeric codes.</p>
 <p><strong>Source:</strong> Simulated data generated to resemble plausible survey responses from undergraduate psychology students.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">self_descriptive_data</span><span class="op">)</span></span>

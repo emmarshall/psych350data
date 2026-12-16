@@ -30,7 +30,7 @@ utils::globalVariables(c(
   "ldb_likes", "ldb_scores", "popular",
   # superman_movies labels
   "mpaa", "budget_cat", "box_office_cat", "budget2", "boxoffice2",
-  # labelling function reference
+  # labeling function reference
   "label_superman_smes", "label_hindsight_mg", "prep_hindsight_mg",
 "label_hotones", "label_hotones_episodes", "label_hotones_sauces"
 ))

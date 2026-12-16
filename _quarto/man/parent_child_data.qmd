@@ -4,9 +4,9 @@
 ### Description
 
 Simulated parent-child observational data from a study examining
-the effects of a remediation treatment on parenting behaviours.
+the effects of a remediation treatment on parenting behaviors.
 Maternal and child demographics are included alongside coded
-behavioural counts from structured observations.
+behavioral counts from structured observations.
 
 
 
@@ -38,11 +38,11 @@ A tibble with 100 rows and 11 variables:
 </dd>
 <dt>tx</dt><dd>Treatment condition: control (0), remediation (1)
 </dd>
-<dt>praise</dt><dd>Count of praise behaviours observed
+<dt>praise</dt><dd>Count of praise behaviors observed
 </dd>
-<dt>direct</dt><dd>Count of directive behaviours observed
+<dt>direct</dt><dd>Count of directive behaviors observed
 </dd>
-<dt>negat</dt><dd>Count of negative behaviours observed
+<dt>negat</dt><dd>Count of negative behaviors observed
 </dd>
 </dl>
 

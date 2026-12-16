@@ -674,7 +674,7 @@ join_superman_data <- function(movies = NULL, actors = NULL,
 #' @param df The combined data frame from join_superman_data()
 #' @param use_sentinel If TRUE, replace NA with -99 and set as SPSS missing.
 #'
-#' @return A labelled data frame ready for haven::write_sav()
+#' @return A labeled data frame ready for haven::write_sav()
 #' @noRd
 label_superman_combined <- function(df, use_sentinel = TRUE) {
   # Apply movie labels first

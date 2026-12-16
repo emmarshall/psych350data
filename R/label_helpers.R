@@ -1,6 +1,6 @@
 # ============================================================================
 # Unique SPSS labeling functions exist for each dataset
-# Each takes a clean R data frame (with NAs) and returns a labelled version
+# Each takes a clean R data frame (with NAs) and returns a labeled version
 # matching the original SPSS data prep scripts, ready for haven::write_sav()
 #
 # When use_sentinel = TRUE:
@@ -93,7 +93,7 @@ apply_spss_metadata <- function(df, dataset_name, use_sentinel = TRUE) {
          "hindsight_wg_data"          = label_hindsight_wg(df, use_sentinel),
          "cheese_data"                = label_cheese(df, use_sentinel),
          "lpd_data"                   = label_lpd(df, use_sentinel),
-         stop("No labelling function for dataset: ", dataset_name, call. = FALSE)
+         stop("No labeling function for dataset: ", dataset_name, call. = FALSE)
   )
 }
 

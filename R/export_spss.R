@@ -1,6 +1,6 @@
 #' Export a dataset as an SPSS .sav file
 #'
-#' Converts a psych350data dataset to a labelled SPSS file with variable labels,
+#' Converts a psych350data dataset to a labeled SPSS file with variable labels,
 #' value labels, and defined missing values (-99).
 #'
 #' @param dataset Character string naming the dataset, or the dataset object itself.
@@ -16,7 +16,7 @@
 #'   -99 and marked as SPSS user-defined missing. If FALSE, NAs are written
 #'   as system-missing.
 #'
-#' @return Invisibly returns the labelled data frame that was written.
+#' @return Invisibly returns the labeled data frame that was written.
 #' @export
 #'
 #' @examples
@@ -109,7 +109,7 @@ export_all_sav <- function(dir = ".", use_sentinel = TRUE) {
 #' Export Superman data as SPSS .sav file
 #' @param path File path. Defaults to "superman_data.sav".
 #' @param use_sentinel If TRUE (default), NA becomes -99 with SPSS missing codes.
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_superman_sav <- function(path = "superman_data.sav", use_sentinel = TRUE) {
   export_sav("superman", path = path, use_sentinel = use_sentinel)
@@ -117,7 +117,7 @@ export_superman_sav <- function(path = "superman_data.sav", use_sentinel = TRUE)
 
 #' Export Superman SMES data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_superman_smes_sav <- function(path = "superman_smes_data.sav", use_sentinel = TRUE) {
   export_sav("superman_smes", path = path, use_sentinel = use_sentinel)
@@ -125,7 +125,7 @@ export_superman_smes_sav <- function(path = "superman_smes_data.sav", use_sentin
 
 #' Export Superman Movies data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_superman_movies_sav <- function(path = "superman_movies_data.sav", use_sentinel = TRUE) {
   export_sav("superman_movies", path = path, use_sentinel = use_sentinel)
@@ -137,7 +137,7 @@ export_superman_movies_sav <- function(path = "superman_movies_data.sav", use_se
 #' This combines data from superman_movies and superman datasets.
 #'
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 #'
 #' @examples
@@ -150,7 +150,7 @@ export_superman_combined_sav <- function(path = "superman_combined_data.sav", us
 
 #' Export Hot Ones data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_hotones_sav <- function(path = "hotones_data.sav", use_sentinel = TRUE) {
   export_sav("hotones", path = path, use_sentinel = use_sentinel)
@@ -158,7 +158,7 @@ export_hotones_sav <- function(path = "hotones_data.sav", use_sentinel = TRUE) {
 
 #' Export Hot Ones Sauces data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_hotones_sauces_sav <- function(path = "hotones_sauces_data.sav", use_sentinel = TRUE) {
   export_sav("hotones_sauces", path = path, use_sentinel = use_sentinel)
@@ -166,7 +166,7 @@ export_hotones_sauces_sav <- function(path = "hotones_sauces_data.sav", use_sent
 
 #' Export Hot Ones Episodes data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_hotones_episodes_sav <- function(path = "hotones_episodes_data.sav", use_sentinel = TRUE) {
   export_sav("hotones_episodes", path = path, use_sentinel = use_sentinel)
@@ -174,7 +174,7 @@ export_hotones_episodes_sav <- function(path = "hotones_episodes_data.sav", use_
 
 #' Export Tip-Jokes data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_tip_jokes_sav <- function(path = "tip_jokes_data.sav", use_sentinel = TRUE) {
   export_sav("tip_jokes", path = path, use_sentinel = use_sentinel)
@@ -182,7 +182,7 @@ export_tip_jokes_sav <- function(path = "tip_jokes_data.sav", use_sentinel = TRU
 
 #' Export MCU Films data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_mcu_sav <- function(path = "mcu_data.sav", use_sentinel = TRUE) {
   export_sav("mcu", path = path, use_sentinel = use_sentinel)
@@ -190,7 +190,7 @@ export_mcu_sav <- function(path = "mcu_data.sav", use_sentinel = TRUE) {
 
 #' Export Mock Jury data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_mock_jury_sav <- function(path = "mock_jury_data.sav", use_sentinel = TRUE) {
   export_sav("mock_jury", path = path, use_sentinel = use_sentinel)
@@ -198,7 +198,7 @@ export_mock_jury_sav <- function(path = "mock_jury_data.sav", use_sentinel = TRU
 
 #' Export Candy data (full) as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_candy_sav <- function(path = "candy_data.sav", use_sentinel = TRUE) {
   export_sav("candy", path = path, use_sentinel = use_sentinel)
@@ -206,7 +206,7 @@ export_candy_sav <- function(path = "candy_data.sav", use_sentinel = TRUE) {
 
 #' Export Candy data (simplified) as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_candy_simple_sav <- function(path = "candy_simple_data.sav", use_sentinel = TRUE) {
   export_sav("candy_simple", path = path, use_sentinel = use_sentinel)
@@ -215,7 +215,7 @@ export_candy_simple_sav <- function(path = "candy_simple_data.sav", use_sentinel
 
 #' Export Football Concussion data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_football_sav <- function(path = "football_data.sav", use_sentinel = TRUE) {
   export_sav("football", path = path, use_sentinel = use_sentinel)
@@ -223,7 +223,7 @@ export_football_sav <- function(path = "football_data.sav", use_sentinel = TRUE)
 
 #' Export Interpersonal Relationships data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_interpersonal_sav <- function(path = "interpersonal_data.sav", use_sentinel = TRUE) {
   export_sav("interpersonal_data", path = path, use_sentinel = use_sentinel)
@@ -231,7 +231,7 @@ export_interpersonal_sav <- function(path = "interpersonal_data.sav", use_sentin
 
 #' Export Self-Descriptive data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_selfdescriptive_sav <- function(path = "selfdescriptive_data.sav", use_sentinel = TRUE) {
   export_sav("selfdescriptive_data", path = path, use_sentinel = use_sentinel)
@@ -239,7 +239,7 @@ export_selfdescriptive_sav <- function(path = "selfdescriptive_data.sav", use_se
 
 #' Export Nebraska Football data as SPSS .sav file
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_huskers_sav <- function(path = "huskers_data.sav", use_sentinel = TRUE) {
   export_sav("huskers", path = path, use_sentinel = use_sentinel)
@@ -248,7 +248,7 @@ export_huskers_sav <- function(path = "huskers_data.sav", use_sentinel = TRUE) {
 #' Export Hindsight Bias between-groups data as SPSS .sav file
 #'
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_hindsight_mg_sav <- function(
     path = "hindsight_mg_data.sav",
@@ -260,7 +260,7 @@ export_hindsight_mg_sav <- function(
 #' Export Hindsight Bias within-groups data as SPSS .sav file
 #'
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_hindsight_wg_sav <- function(
     path = "hindsight_wg_data.sav",
@@ -272,7 +272,7 @@ export_hindsight_wg_sav <- function(
 #' Export Parent Child data as SPSS .sav file
 #'
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_parent_child_sav <- function(
     path = "parent_child_data.sav",
@@ -286,7 +286,7 @@ export_parent_child_sav <- function(
 #' Export Cheese data as SPSS .sav file
 #'
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_cheese_sav <- function(path = "cheese_data.sav", use_sentinel = TRUE) {
   export_sav("cheese_data", path = path, use_sentinel = use_sentinel)
@@ -295,7 +295,7 @@ export_cheese_sav <- function(path = "cheese_data.sav", use_sentinel = TRUE) {
 #' Export Lincoln Police Department traffic stops data as SPSS .sav file
 #'
 #' @inheritParams export_superman_sav
-#' @return Invisibly returns the labelled data frame.
+#' @return Invisibly returns the labeled data frame.
 #' @export
 export_lpd_sav <- function(path = "lpd_data.sav", use_sentinel = TRUE) {
   export_sav("lpd_data", path = path, use_sentinel = use_sentinel)

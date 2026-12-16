@@ -23,10 +23,10 @@ working directory with a default name.}
 as system-missing.}
 }
 \value{
-Invisibly returns the labelled data frame that was written.
+Invisibly returns the labeled data frame that was written.
 }
 \description{
-Converts a psych350data dataset to a labelled SPSS file with variable labels,
+Converts a psych350data dataset to a labeled SPSS file with variable labels,
 value labels, and defined missing values (-99).
 }
 \examples{

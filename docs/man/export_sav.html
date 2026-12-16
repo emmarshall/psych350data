@@ -718,7 +718,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- main -->
 <main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Functions</li><li class="breadcrumb-item"><a href="../man/export_sav.html">SPSS Export</a></li><li class="breadcrumb-item"><a href="../man/export_sav.html">export_sav</a></li></ol></nav></header><section id="export-a-dataset-as-an-spss-.sav-file" class="level2 unnumbered"><h2 class="unnumbered anchored" data-anchor-id="export-a-dataset-as-an-spss-.sav-file">Export a dataset as an SPSS .sav file</h2>
 <section id="description" class="level3"><h3 class="anchored" data-anchor-id="description">Description</h3>
-<p>Converts a psych350data dataset to a labelled SPSS file with variable labels, value labels, and defined missing values (-99).</p>
+<p>Converts a psych350data dataset to a labeled SPSS file with variable labels, value labels, and defined missing values (-99).</p>
 </section><section id="usage" class="level3"><h3 class="anchored" data-anchor-id="usage">Usage</h3>
 <pre><code class="language-R">export_sav(dataset, path = NULL, use_sentinel = TRUE)
 </code></pre>
@@ -749,7 +749,7 @@ Logical. If TRUE (default), NA values are replaced with -99 and marked as SPSS u
 </td>
 </tr>
 </tbody></table></section><section id="value" class="level3"><h3 class="anchored" data-anchor-id="value">Value</h3>
-<p>Invisibly returns the labelled data frame that was written.</p>
+<p>Invisibly returns the labeled data frame that was written.</p>
 </section><section id="examples" class="level3"><h3 class="anchored" data-anchor-id="examples">Examples</h3>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html">library</a></span><span class="op">(</span><span class="st"><a href="https://emmarshall.github.io/psych350data/">"psych350data"</a></span><span class="op">)</span></span>
