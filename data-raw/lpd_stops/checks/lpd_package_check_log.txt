@@ -1,32 +1,16 @@
-[1] TRUE TRUE TRUE TRUE TRUE
-ℹ Setting Config/roxygen2/version to "8.0.0"
-ℹ Loading psych350data
-✖ export_helpers.R:50: @importFrom must be only 1 line long, not 2.
-ℹ The first line is "haven read_sav zap_missing zap_labels zap_label
-  is.labelled"
-Writing 'candy.Rd'
-Writing 'candy_simple.Rd'
-Writing 'cheese_data.Rd'
-Writing 'interpersonal_data.Rd'
-Writing 'self_descriptive_data.Rd'
-Writing 'football.Rd'
-Writing 'hindsight_mg_data.Rd'
-Writing 'hindsight_wg_data.Rd'
-Writing 'hotones.Rd'
-Writing 'hotones_sauces.Rd'
-Writing 'hotones_episodes.Rd'
-Writing 'huskers.Rd'
-Writing 'lpd_data.Rd'
-Writing 'mcu.Rd'
-Writing 'mock_jury.Rd'
-Writing 'parent_child_data.Rd'
-Writing 'superman.Rd'
-Writing 'superman_smes.Rd'
-Writing 'superman_movies.Rd'
-Writing 'tip_jokes.Rd'
-Writing 'psych350data-package.Rd'
-copied: TRUE 
-rows 507401 years 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 
-Saved: /var/folders/sh/jqx4668538x6gxwzqysc9hmc0000gn/T//Rtmpf2BG1x/file4b8a103a970e.sav
-sav rows 507401 cols 12 outcome NA 25014 time_of_day NA 1455 consent 4860 
-prep cols 18 
+== help page
+help pages roxygen would change: 21 
+checkRd: (-1) lpd_data.Rd:18: Non-ASCII contents without declared encoding:
+  ‘Month of the stop (1–12)’
+checkRd: (-1) lpd_data.Rd:19: Non-ASCII contents without declared encoding:
+  ‘Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4). Taken from’
+lpd_data.Rd mentions 1,391: TRUE 
+
+== package loads
+rows: 507401  cols: 12 
+time missing: 1391  time of day missing: 1032  time of day without time: 359 
+consent searches by time of day: 665 597 597 2998 
+Saved: /var/folders/sh/jqx4668538x6gxwzqysc9hmc0000gn/T//Rtmpgh5HDk/file103c21aa57d98.sav
+export_lpd_sav wrote TRUE 
+pkg build done
+job status: ok 20:41:20 

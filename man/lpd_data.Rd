@@ -16,8 +16,8 @@ A tibble with the following variables:
 \item{fid}{Record ID from the raw file. \code{year} and \code{fid} together identify a record}
 \item{date}{Date of the stop}
 \item{month}{Month of the stop (1–12)}
-\item{time_of_day}{Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4)}
-\item{time}{Time of the stop (HH:MM, 24-hour format)}
+\item{time_of_day}{Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4). Taken from \code{time}, or from the hour alone when the raw file gives a complete hour but no usable minute}
+\item{time}{Time of the stop (HH:MM, 24-hour format). \code{NA} when the raw file does not give a complete time}
 \item{time_format}{How the raw file wrote the time: \code{"timestamp"} (2014 and 2015), \code{"clock"} (13:33) or \code{"masked"} (13:33:XX). The 2018 file and the files from 2020 on hold both forms, and outcomes differ sharply between them}
 }
 }
@@ -40,12 +40,17 @@ The data cover 2014 to 2026, and the 2026 file ends on 11 August 2026.
 \code{outcome} is missing for every 2022 record because the portal's 2022 file
 leaves it blank.
 
-A value is kept only if the raw file states it completely. Times that are
-blank, incomplete, out of range or unreadable are \code{NA}, and so are codes
-that are not in the LPD code tables. \code{time_of_day} is \code{NA} whenever \code{time}
-is. Records with no usable field were dropped. Every rejected value and
-dropped record is listed with its raw text in
-\code{data-raw/lpd_stops/checks/lpd_data_issues.csv}.
+A value is kept only if the raw file states it completely. Codes that are
+not in the LPD code tables are \code{NA}. Records with no usable field were
+dropped. Every rejected value and dropped record is listed with its raw
+text in \code{data-raw/lpd_stops/checks/lpd_data_issues.csv}.
+
+Times written \code{13:33} and \code{13:33:XX} are read the same way: the \code{XX} stands
+in for the seconds. \code{time} is \code{NA} for 1,391 stops whose time is blank,
+incomplete, out of range or unreadable in the raw file. For 359 of them the
+raw file gives a complete hour but no usable minute, as in \verb{11: :XX}, and
+\code{time_of_day} is taken from the hour. \code{time_of_day} is \code{NA} for the other
+1,032.
 
 Categorical variables are stored as integer codes. \code{\link[=export_lpd_sav]{export_lpd_sav()}} adds
 the value labels.

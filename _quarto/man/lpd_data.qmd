@@ -1,19 +1,18 @@
-## Lincoln Police Department Traffic Stops Data {.unnumbered}
+## Lincoln Police Department Traffic and Pedestrian Stops {.unnumbered}
 
 
 ### Description
 
-Traffic stop records from the Lincoln Police Department Open Data Portal,
-compiled from a multi-sheet Excel file with one sheet per year and stacked
-into a single data frame. Date and time variables have been parsed and
-a time-of-day category added. All categorical variables are stored as
-integers with SPSS-style value labels.
+Stop records from the Lincoln Police Department, built from the yearly CSV
+files posted on the Lincoln Open Data Portal. The portal describes them as
+traffic and pedestrian stop records collected to comply with Nebraska
+Revised Statute 20-504. No variable says which kind of stop a record is.
 
 
 
 ### Usage
 
-<pre><code class='language-R'>lpd_data
+<pre><code class='language-R'>data(lpd_data)
 </code></pre>
 
 
@@ -23,43 +22,70 @@ A tibble with the following variables:
 
 
 <dl>
-<dt>year</dt><dd>Year of the traffic stop (from Excel sheet name)
+<dt>year</dt><dd>Year of the stop
 </dd>
-<dt>fid</dt><dd>Feature ID — unique stop identifier
+<dt>race</dt><dd>Race/ethnicity of the person stopped: White (1), Black (2), Hispanic (3), Asian (4), American Indian (5), Other (6)
 </dd>
-<dt>date</dt><dd>Date of the traffic stop
-</dd>
-<dt>month</dt><dd>Month of the traffic stop (1–12)
-</dd>
-<dt>time</dt><dd>Time of the traffic stop (HH:MM, 24-hour format)
-</dd>
-<dt>time_of_day</dt><dd>Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4)
-</dd>
-<dt>race</dt><dd>Driver race/ethnicity: White (1), Black (2), Hispanic (3), Asian (4), American Indian (5), Other (6)
-</dd>
-<dt>sex</dt><dd>Driver sex: Male (1), Female (2)
+<dt>sex</dt><dd>Sex of the person stopped: Male (1), Female (2)
 </dd>
 <dt>reason</dt><dd>Reason for stop: Traffic probable cause (1), Criminal probable cause (2), Other (3)
 </dd>
-<dt>outcome</dt><dd>Stop outcome: Traffic warning (1), Traffic official (2), Criminal cite and release (3), Lodged in jail (4), None (5)
+<dt>outcome</dt><dd>Outcome of stop: Traffic warning (1), Traffic official (2), Criminal cite and release (3), Lodged in jail (4), None (5)
 </dd>
 <dt>search</dt><dd>Search conducted: None (1), Incident to arrest (2), Inventory (3), Consent (4), Probable cause (5)
+</dd>
+<dt>fid</dt><dd>Record ID from the raw file. <code>year</code> and <code>fid</code> together identify a record
+</dd>
+<dt>date</dt><dd>Date of the stop
+</dd>
+<dt>month</dt><dd>Month of the stop (1–12)
+</dd>
+<dt>time_of_day</dt><dd>Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4). Taken from <code>time</code>, or from the hour alone when the raw file gives a complete hour but no usable minute
+</dd>
+<dt>time</dt><dd>Time of the stop (HH:MM, 24-hour format). <code>NA</code> when the raw file does not give a complete time
+</dd>
+<dt>time_format</dt><dd>How the raw file wrote the time: <code>"timestamp"</code> (2014 and 2015), <code>"clock"</code> (13:33) or <code>"masked"</code> (13:33:XX). The 2018 file and the files from 2020 on hold both forms, and outcomes differ sharply between them
 </dd>
 </dl>
 
 
 
+### Details
+
+The data cover 2014 to 2026, and the 2026 file ends on 11 August 2026.
+<code>outcome</code> is missing for every 2022 record because the portal's 2022 file
+leaves it blank.
+
+A value is kept only if the raw file states it completely. Codes that are
+not in the LPD code tables are <code>NA</code>. Records with no usable field were
+dropped. Every rejected value and dropped record is listed with its raw
+text in <code>data-raw/lpd_stops/checks/lpd_data_issues.csv</code>.
+
+Times written <code>13:33</code> and <code>13:33:XX</code> are read the same way: the <code>XX</code> stands
+in for the seconds. <code>time</code> is <code>NA</code> for 1,391 stops whose time is blank,
+incomplete, out of range or unreadable in the raw file. For 359 of them the
+raw file gives a complete hour but no usable minute, as in <code style="white-space: pre;">11: :XX</code>, and
+<code>time_of_day</code> is taken from the hour. <code>time_of_day</code> is <code>NA</code> for the other
+1,032.
+
+Categorical variables are stored as integer codes. <code>export_lpd_sav()</code> adds
+the value labels.
+
+
+
 ### Note
 
-Column names and categorical values reflect the LPD data dictionary.
-Check <code>data-raw/lpd_stops_data.R</code> if the portal changes its export
-format.
+Codes and labels are from &quot;Police stops field values&quot; in the LPD code
+tables, which do not define &quot;Traffic official&quot;. The data are built by
+<code>data-raw/lpd_stops/lpd-dataprep.R</code>, which stops if a raw file no longer
+matches its recorded format or the build no longer matches its baseline.
 
 
 
 ### Source
 
-Lincoln Police Department Open Data Portal.
-<a href="https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about">https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about</a>
+Lincoln Police Department, Lincoln Open Data Portal,
+<a href="https://opendata.lincoln.ne.gov">https://opendata.lincoln.ne.gov</a>. One dataset per year, for example
+<a href="https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about">https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about</a>.
 
 

@@ -463,7 +463,7 @@ glimpse(cheese_data)
 
 **Dataset:** `lpd_data` \| **Export:** `export_lpd_sav()`
 
-Traffic and pedestrian stop records from the Lincoln Police Department, built from the yearly CSV files on the Lincoln Open Data Portal. The data cover 2014 to 2026, and `outcome` is missing for every 2022 record. No variable says whether a record is a traffic or a pedestrian stop. Times that the raw files do not state completely are missing, and `time_of_day` is missing whenever `time` is. Categorical variables are stored as integer codes; `export_lpd_sav()` adds the value labels.
+Traffic and pedestrian stop records from the Lincoln Police Department, built from the yearly CSV files on the Lincoln Open Data Portal. The data cover 2014 to 2026, and `outcome` is missing for every 2022 record. No variable says whether a record is a traffic or a pedestrian stop. Times written `13:33` and `13:33:XX` are read the same way. Times that the raw files do not state completely are missing. `time_of_day` is missing for those stops too, except 359 where the raw file gives a complete hour. Categorical variables are stored as integer codes; `export_lpd_sav()` adds the value labels.
 
 **Source:** [Lincoln Police Department Open Data Portal](https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about).
 

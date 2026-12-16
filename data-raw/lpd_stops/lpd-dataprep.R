@@ -9,6 +9,9 @@
 # Rules
 #   1. A value is kept only if the raw file states it completely. Nothing is
 #      repaired, guessed or given a default. Everything else is NA.
+#      One exception, for time of day only: when a time has a complete hour
+#      (00 to 23) but no usable minute, as in `11: :XX` or `23:0:XX`, `time`
+#      stays NA and `time_of_day` is taken from the hour.
 #   2. Each file is read against its own spec (section 2): header, date style
 #      and time style. A file that does not match its spec stops the build.
 #   3. Every raw value that is not blank and still becomes NA is written, with
@@ -30,7 +33,9 @@
 #   `time_format` is new. It records how the raw file wrote the time:
 #   "timestamp" (2014-2015), "clock" (13:33) or "masked" (13:33:XX). The 2018
 #   file and the files from 2020 on hold both forms, and stops written in the
-#   two forms differ sharply in outcome, so the form is kept.
+#   two forms differ sharply in outcome, so the form is kept. Clock and masked
+#   times are read the same way: the XX stands in for the seconds, which are
+#   never used.
 #
 # When the raw files change (a new year, a fresh download)
 #   Add or edit the file's row in `specs`, run the script, and read the
@@ -125,12 +130,20 @@ date_styles <- list(
 #   timestamp  2017/03/30 16:32:00+00 (the date part is a filler, not the
 #              date of the stop)
 #   clock      0:47 or 13:33
-#   masked     13:33:XX (seconds hidden by the source)
+#   masked     13:33:XX (seconds hidden by the source). A few records have
+#              other capital letters in the seconds place, as in 15:14:EC.
+#              The seconds place is never used, so they are read the same way.
 time_patterns <- c(
   timestamp = "^2017/03/30 ([0-9]{2}):([0-9]{2}):00\\+00$",
   clock = "^([0-9]{1,2}):([0-9]{2})$",
-  masked = "^([0-9]{2}):([0-9]{2}):XX$"
+  masked = "^([0-9]{2}):([0-9]{2}):[A-Z]{2}$"
 )
+
+# A masked time with a complete two-digit hour and no usable minute, such as
+# `11: :XX`, `23:0:XX` or `00:92:XX`. The hour alone places the stop in a time
+# of day, because every time-of-day boundary falls on the hour. A one-digit
+# hour, as in `1: :XX`, is not used: it could be 01 or the start of 10 to 19.
+hour_only_pattern <- "^([0-9]{2}):[^:]*:[A-Z]{2}$"
 
 time_styles <- list(
   "timestamp" = "timestamp",
@@ -202,17 +215,25 @@ clean_time <- function(x, styles) {
   }
   shaped <- !is.na(hour)
   in_range <- shaped & hour <= 23L & minute <= 59L
+  lone_hour <- as.integer(str_match(x, hour_only_pattern)[, 2])
+  hour_usable <- "masked" %in% styles & !is.na(lone_hour) & lone_hour <= 23L
   status <- case_when(
     x == "" ~ "blank",
     x == ": :XX" ~ "no time recorded",
     startsWith(x, "#") ~ "spreadsheet error",
     in_range ~ "ok",
+    hour_usable ~ "hour only",
     shaped ~ "out of range",
     str_detect(x, "^[ 0-9]{0,2}:[ 0-9]{0,2}:XX$") ~ "incomplete",
     .default = "unreadable"
   )
   ok <- status == "ok"
-  kept_hour <- if_else(ok, hour, NA_integer_)
+  # The hour feeds time of day. It is kept for a complete time and for an
+  # "hour only" time, and for nothing else.
+  kept_hour <- case_when(
+    ok ~ hour,
+    status == "hour only" ~ lone_hour
+  )
   kept_time <- if_else(ok, sprintf("%02d:%02d", hour, minute), NA_character_)
   tibble(hour = kept_hour, time = kept_time, time_status = status)
 }
@@ -232,7 +253,7 @@ time_format_of <- function(x) {
   stamp <- "^[0-9]{4}/[0-9]{2}/[0-9]{2} [0-9]{2}:[0-9]{2}:[0-9]{2}\\+00$"
   case_when(
     str_detect(x, stamp) ~ "timestamp",
-    endsWith(x, ":XX") ~ "masked",
+    str_detect(x, ":[A-Z]{2}$") ~ "masked",
     str_detect(x, "^[0-9]{1,2}:[0-9]{2}$") ~ "clock"
   )
 }
@@ -509,16 +530,24 @@ time_kept <- all_rows$time[has_time]
 time_raw <- all_rows$raw_time[has_time]
 time_echoes <- time_raw == time_kept |
   time_raw == str_remove(time_kept, "^0") |
-  time_raw == paste0(time_kept, ":XX") |
+  (str_detect(time_raw, "^[0-9]{2}:[0-9]{2}:[A-Z]{2}$") &
+    str_sub(time_raw, 1, 5) == time_kept) |
   time_raw == paste0("2017/03/30 ", time_kept, ":00+00")
 
-midnight_texts <- c("0:00", "00:00", "00:00:XX", "2017/03/30 00:00:00+00")
+midnight_text <- "^(0?0:00|00:00:[A-Z]{2}|2017/03/30 00:00:00\\+00)$"
 
 # Second, separate route from hour to time of day: a lookup, hour 0 to 23.
 time_of_day_lookup <- c(
   rep(4L, 5), rep(1L, 7), rep(2L, 5), rep(3L, 4), rep(4L, 3)
 )
 hour_kept <- as.integer(str_sub(time_kept, 1, 2))
+
+# Stops with a time of day but no time: the hour is read a second time,
+# straight from the first two characters of the raw text.
+hour_only <- all_rows$time_status == "hour only"
+hour_from_raw <- suppressWarnings(
+  as.integer(str_sub(all_rows$raw_time[hour_only], 1, 2))
+)
 
 value_from_blank <- map_int(fields, \(field) {
   sum(!is.na(all_rows[[field]]) & all_rows[[paste0("raw_", field)]] == "")
@@ -573,17 +602,24 @@ fabrication_checks <- bind_rows(
   check_row(
     "F6", "Fabrication",
     "Midnight (00:00) appears only where the raw file says midnight",
-    sum(time_kept == "00:00") == sum(all_rows$raw_time %in% midnight_texts),
+    sum(time_kept == "00:00") ==
+      sum(str_detect(all_rows$raw_time, midnight_text)),
     detail = paste(sum(time_kept == "00:00"), "midnight stops")
   ),
   check_row(
     "F7", "Fabrication",
-    "Time of day matches a lookup by hour and is missing when time is",
+    "Time of day matches a lookup by hour and needs a time or a readable hour",
     all_true(
       time_of_day_lookup[hour_kept + 1L] == all_rows$time_of_day[has_time]
     ) &&
-      all_true(is.na(all_rows$time_of_day) == !has_time) &&
-      all_true(!is.na(all_rows$time_format[has_time]))
+      all_true(
+        time_of_day_lookup[hour_from_raw + 1L] ==
+          all_rows$time_of_day[hour_only]
+      ) &&
+      all_true(!is.na(all_rows$time_of_day) == (has_time | hour_only)) &&
+      all_true(!(has_time & hour_only)) &&
+      all_true(!is.na(all_rows$time_format[has_time])),
+    detail = paste(sum(hour_only), "stops with time of day from the hour alone")
   ),
   check_row(
     "F8", "Fabrication",
@@ -876,6 +912,7 @@ by_year <- lpd_data |>
     first_date = min(date, na.rm = TRUE),
     last_date = max(date, na.rm = TRUE),
     time_missing = sum(is.na(time)),
+    time_of_day_missing = sum(is.na(time_of_day)),
     outcome_missing = sum(is.na(outcome)),
     .by = year
   ) |>
@@ -889,7 +926,7 @@ if (baseline_exists && nrow(drift) > 0) {
 }
 
 cat("\nRecords by year\n")
-print(by_year, n = Inf)
+print(by_year, n = Inf, width = Inf)
 cat("\nRejected raw values and dropped records\n")
 print(count(issues, field, problem), n = Inf)
 cat("\nChecks\n")

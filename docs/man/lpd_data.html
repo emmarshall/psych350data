@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.35">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,14 +42,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-d7cc8b63efb29e8e42412eadb9bca2de.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b9ea414fb9105837b798b68e84c777ff.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-d7cc8b63efb29e8e42412eadb9bca2de.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-de1215aa7a72655401e1ea8563358ae8.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f90b9a2f02bdf50f5114de277d3ddac9.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-de1215aa7a72655401e1ea8563358ae8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b8b0b2f497e4e71c797edeee4addc2ab.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-3a9d1ea3d10c55c3916b03283ef15849.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-b8b0b2f497e4e71c797edeee4addc2ab.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8cb35d3a35438922159bbea72178cf3f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-5c07880b75780b7fb4dc739bda24b7c8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-8cb35d3a35438922159bbea72178cf3f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -685,11 +688,12 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#lincoln-police-department-traffic-stops-data" id="toc-lincoln-police-department-traffic-stops-data" class="nav-link active" data-scroll-target="#lincoln-police-department-traffic-stops-data">Lincoln Police Department Traffic Stops Data</a>
+  <li><a href="#lincoln-police-department-traffic-and-pedestrian-stops" id="toc-lincoln-police-department-traffic-and-pedestrian-stops" class="nav-link active" data-scroll-target="#lincoln-police-department-traffic-and-pedestrian-stops">Lincoln Police Department Traffic and Pedestrian Stops</a>
   <ul class="collapse">
   <li><a href="#description" id="toc-description" class="nav-link" data-scroll-target="#description">Description</a></li>
   <li><a href="#usage" id="toc-usage" class="nav-link" data-scroll-target="#usage">Usage</a></li>
   <li><a href="#format" id="toc-format" class="nav-link" data-scroll-target="#format">Format</a></li>
+  <li><a href="#details" id="toc-details" class="nav-link" data-scroll-target="#details">Details</a></li>
   <li><a href="#note" id="toc-note" class="nav-link" data-scroll-target="#note">Note</a></li>
   <li><a href="#source" id="toc-source" class="nav-link" data-scroll-target="#source">Source</a></li>
   </ul></li>
@@ -703,15 +707,15 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<section id="lincoln-police-department-traffic-stops-data" class="level2 unnumbered">
-<h2 class="unnumbered anchored" data-anchor-id="lincoln-police-department-traffic-stops-data">Lincoln Police Department Traffic Stops Data</h2>
+<section id="lincoln-police-department-traffic-and-pedestrian-stops" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="lincoln-police-department-traffic-and-pedestrian-stops">Lincoln Police Department Traffic and Pedestrian Stops</h2>
 <section id="description" class="level3">
 <h3 class="anchored" data-anchor-id="description">Description</h3>
-<p>Traffic stop records from the Lincoln Police Department Open Data Portal, compiled from a multi-sheet Excel file with one sheet per year and stacked into a single data frame. Date and time variables have been parsed and a time-of-day category added. All categorical variables are stored as integers with SPSS-style value labels.</p>
+<p>Stop records from the Lincoln Police Department, built from the yearly CSV files posted on the Lincoln Open Data Portal. The portal describes them as traffic and pedestrian stop records collected to comply with Nebraska Revised Statute 20-504. No variable says which kind of stop a record is.</p>
 </section>
 <section id="usage" class="level3">
 <h3 class="anchored" data-anchor-id="usage">Usage</h3>
-<pre><code class="language-R">lpd_data
+<pre><code class="language-R">data(lpd_data)
 </code></pre>
 </section>
 <section id="format" class="level3">
@@ -722,49 +726,19 @@ ul.task-list li input[type="checkbox"] {
 year
 </dt>
 <dd>
-Year of the traffic stop (from Excel sheet name)
-</dd>
-<dt>
-fid
-</dt>
-<dd>
-Feature ID — unique stop identifier
-</dd>
-<dt>
-date
-</dt>
-<dd>
-Date of the traffic stop
-</dd>
-<dt>
-month
-</dt>
-<dd>
-Month of the traffic stop (1–12)
-</dd>
-<dt>
-time
-</dt>
-<dd>
-Time of the traffic stop (HH:MM, 24-hour format)
-</dd>
-<dt>
-time_of_day
-</dt>
-<dd>
-Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4)
+Year of the stop
 </dd>
 <dt>
 race
 </dt>
 <dd>
-Driver race/ethnicity: White (1), Black (2), Hispanic (3), Asian (4), American Indian (5), Other (6)
+Race/ethnicity of the person stopped: White (1), Black (2), Hispanic (3), Asian (4), American Indian (5), Other (6)
 </dd>
 <dt>
 sex
 </dt>
 <dd>
-Driver sex: Male (1), Female (2)
+Sex of the person stopped: Male (1), Female (2)
 </dd>
 <dt>
 reason
@@ -776,7 +750,7 @@ Reason for stop: Traffic probable cause (1), Criminal probable cause (2), Other 
 outcome
 </dt>
 <dd>
-Stop outcome: Traffic warning (1), Traffic official (2), Criminal cite and release (3), Lodged in jail (4), None (5)
+Outcome of stop: Traffic warning (1), Traffic official (2), Criminal cite and release (3), Lodged in jail (4), None (5)
 </dd>
 <dt>
 search
@@ -784,15 +758,58 @@ search
 <dd>
 Search conducted: None (1), Incident to arrest (2), Inventory (3), Consent (4), Probable cause (5)
 </dd>
+<dt>
+fid
+</dt>
+<dd>
+Record ID from the raw file. <code>year</code> and <code>fid</code> together identify a record
+</dd>
+<dt>
+date
+</dt>
+<dd>
+Date of the stop
+</dd>
+<dt>
+month
+</dt>
+<dd>
+Month of the stop (1–12)
+</dd>
+<dt>
+time_of_day
+</dt>
+<dd>
+Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4). Taken from <code>time</code>, or from the hour alone when the raw file gives a complete hour but no usable minute
+</dd>
+<dt>
+time
+</dt>
+<dd>
+Time of the stop (HH:MM, 24-hour format). <code>NA</code> when the raw file does not give a complete time
+</dd>
+<dt>
+time_format
+</dt>
+<dd>
+How the raw file wrote the time: <code>“timestamp”</code> (2014 and 2015), <code>“clock”</code> (13:33) or <code>“masked”</code> (13:33:XX). The 2018 file and the files from 2020 on hold both forms, and outcomes differ sharply between them
+</dd>
 </dl>
+</section>
+<section id="details" class="level3">
+<h3 class="anchored" data-anchor-id="details">Details</h3>
+<p>The data cover 2014 to 2026, and the 2026 file ends on 11 August 2026. <code>outcome</code> is missing for every 2022 record because the portal’s 2022 file leaves it blank.</p>
+<p>A value is kept only if the raw file states it completely. Codes that are not in the LPD code tables are <code>NA</code>. Records with no usable field were dropped. Every rejected value and dropped record is listed with its raw text in <code>data-raw/lpd_stops/checks/lpd_data_issues.csv</code>.</p>
+<p>Times written <code>13:33</code> and <code>13:33:XX</code> are read the same way: the <code>XX</code> stands in for the seconds. <code>time</code> is <code>NA</code> for 1,391 stops whose time is blank, incomplete, out of range or unreadable in the raw file. For 359 of them the raw file gives a complete hour but no usable minute, as in <code style="white-space: pre;">11: :XX</code>, and <code>time_of_day</code> is taken from the hour. <code>time_of_day</code> is <code>NA</code> for the other 1,032.</p>
+<p>Categorical variables are stored as integer codes. <code>export_lpd_sav()</code> adds the value labels.</p>
 </section>
 <section id="note" class="level3">
 <h3 class="anchored" data-anchor-id="note">Note</h3>
-<p>Column names and categorical values reflect the LPD data dictionary. Check <code>data-raw/lpd_stops_data.R</code> if the portal changes its export format.</p>
+<p>Codes and labels are from "Police stops field values" in the LPD code tables, which do not define "Traffic official". The data are built by <code>data-raw/lpd_stops/lpd-dataprep.R</code>, which stops if a raw file no longer matches its recorded format or the build no longer matches its baseline.</p>
 </section>
 <section id="source" class="level3">
 <h3 class="anchored" data-anchor-id="source">Source</h3>
-<p>Lincoln Police Department Open Data Portal. <a href="https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about">https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about</a></p>
+<p>Lincoln Police Department, Lincoln Open Data Portal, <a href="https://opendata.lincoln.ne.gov">https://opendata.lincoln.ne.gov</a>. One dataset per year, for example <a href="https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about">https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about</a>.</p>
 
 
 </section>

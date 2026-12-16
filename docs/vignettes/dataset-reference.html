@@ -2,17 +2,20 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.35">
+<meta name="generator" content="quarto-1.10.18">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <title>Dataset Reference – psych350data</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -70,14 +73,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-d7cc8b63efb29e8e42412eadb9bca2de.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b9ea414fb9105837b798b68e84c777ff.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-d7cc8b63efb29e8e42412eadb9bca2de.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-de1215aa7a72655401e1ea8563358ae8.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f90b9a2f02bdf50f5114de277d3ddac9.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-de1215aa7a72655401e1ea8563358ae8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b8b0b2f497e4e71c797edeee4addc2ab.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-3a9d1ea3d10c55c3916b03283ef15849.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-b8b0b2f497e4e71c797edeee4addc2ab.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+<link href="../site_libs/bootstrap/bootstrap-8cb35d3a35438922159bbea72178cf3f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-5c07880b75780b7fb4dc739bda24b7c8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-8cb35d3a35438922159bbea72178cf3f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
@@ -1565,7 +1568,7 @@ Note
 <span><span class="co">#&gt; $ opp_pen_num          &lt;dbl&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, N…</span></span>
 <span><span class="co">#&gt; $ opp_pen_yards        &lt;dbl&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, N…</span></span>
 <span><span class="co">#&gt; $ ne_pen_num           &lt;dbl&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, N…</span></span>
-<span><span class="co">#&gt; $ ne_pen_yards         &lt;chr&gt; "65", "65", "55", "43", "45", "68", "15", "15", "…</span></span>
+<span><span class="co">#&gt; $ ne_pen_yards         &lt;dbl&gt; 65, 65, 55, 43, 45, 68, 15, 15, 38, 19, 69, 105, …</span></span>
 <span><span class="co">#&gt; $ opp_possession       &lt;dttm&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, …</span></span>
 <span><span class="co">#&gt; $ ne_possession        &lt;dttm&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, …</span></span>
 <span><span class="co">#&gt; $ spread               &lt;dbl&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, 0, NA, NA…</span></span>
@@ -1654,23 +1657,24 @@ Note
 </table>
 <hr></section></section><section id="sec-lpd" class="level2"><h2 class="anchored" data-anchor-id="sec-lpd">Lincoln Police Department Traffic Stops</h2>
 <p><strong>Dataset:</strong> <code>lpd_data</code> | <strong>Export:</strong> <code>export_lpd_sav()</code></p>
-<p>Traffic stop records from the Lincoln Police Department, compiled from a multi-sheet Excel file with one sheet per year and stacked into a single data frame. Date and time variables have been parsed and a time-of-day category added. All categorical variables are stored as integers with SPSS-style value labels.</p>
+<p>Traffic and pedestrian stop records from the Lincoln Police Department, built from the yearly CSV files on the Lincoln Open Data Portal. The data cover 2014 to 2026, and <code>outcome</code> is missing for every 2022 record. No variable says whether a record is a traffic or a pedestrian stop. Times written <code>13:33</code> and <code>13:33:XX</code> are read the same way. Times that the raw files do not state completely are missing. <code>time_of_day</code> is missing for those stops too, except 359 where the raw file gives a complete hour. Categorical variables are stored as integer codes; <code>export_lpd_sav()</code> adds the value labels.</p>
 <p><strong>Source:</strong> <a href="https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about">Lincoln Police Department Open Data Portal</a>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">glimpse</span><span class="op">(</span><span class="va">lpd_data</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Rows: 408,288</span></span>
-<span><span class="co">#&gt; Columns: 11</span></span>
-<span><span class="co">#&gt; $ year        &lt;int&gt; 2023, 2023, 2023, 2023, 2023, 2023, 2023, 2023, 2023, 2023…</span></span>
-<span><span class="co">#&gt; $ race        &lt;dbl&gt; 1, 1, 1, 1, 1, 1, 4, 1, 2, 2, 1, 1, 1, 2, 1, 2, 1, 2, 3, 1…</span></span>
-<span><span class="co">#&gt; $ sex         &lt;dbl&gt; 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 2, 2, 1, 1…</span></span>
-<span><span class="co">#&gt; $ reason      &lt;dbl&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…</span></span>
-<span><span class="co">#&gt; $ outcome     &lt;dbl&gt; 1, 1, 1, 2, 1, 1, 3, 5, 2, 2, 2, 2, 4, 2, 2, 2, 2, 1, 2, 2…</span></span>
-<span><span class="co">#&gt; $ search      &lt;dbl&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 1, 1, 5, 1, 1, 1, 2, 1, 1, 1…</span></span>
-<span><span class="co">#&gt; $ fid         &lt;dbl&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,…</span></span>
-<span><span class="co">#&gt; $ date        &lt;date&gt; 2023-01-01, 2023-01-01, 2023-01-01, 2023-01-01, 2023-01-0…</span></span>
+<span><span class="co">#&gt; Rows: 507,401</span></span>
+<span><span class="co">#&gt; Columns: 12</span></span>
+<span><span class="co">#&gt; $ year        &lt;int&gt; 2014, 2014, 2014, 2014, 2014, 2014, 2014, 2014, 2014, 2014…</span></span>
+<span><span class="co">#&gt; $ race        &lt;int&gt; 1, 1, 1, 1, 1, 2, 1, 1, 1, 4, 3, 1, 1, 1, 1, 3, 1, 1, 4, 1…</span></span>
+<span><span class="co">#&gt; $ sex         &lt;int&gt; 1, 1, 2, 1, 1, 1, 1, 1, 2, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 1…</span></span>
+<span><span class="co">#&gt; $ reason      &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…</span></span>
+<span><span class="co">#&gt; $ outcome     &lt;int&gt; 2, 2, 2, 5, 5, 3, 2, 2, 2, 1, 1, 2, 5, 1, 1, 3, 2, 1, 2, 3…</span></span>
+<span><span class="co">#&gt; $ search      &lt;int&gt; 1, 1, 1, 1, 1, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…</span></span>
+<span><span class="co">#&gt; $ fid         &lt;int&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,…</span></span>
+<span><span class="co">#&gt; $ date        &lt;date&gt; 2014-01-02, 2014-01-02, 2014-01-03, 2014-01-02, 2014-01-0…</span></span>
 <span><span class="co">#&gt; $ month       &lt;int&gt; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…</span></span>
-<span><span class="co">#&gt; $ time_of_day &lt;int&gt; 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1, 1, 2, 2…</span></span>
-<span><span class="co">#&gt; $ time        &lt;chr&gt; "00:13", "00:17", "00:20", "00:47", "00:47", "00:53", "01:…</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span><span class="co">#&gt; $ time_of_day &lt;int&gt; 2, 2, 1, 2, 1, 3, 1, 3, 1, 1, 3, 3, 1, 4, 4, 1, 3, 2, 3, 4…</span></span>
+<span><span class="co">#&gt; $ time        &lt;chr&gt; "16:32", "16:45", "08:20", "16:50", "08:26", "17:06", "08:…</span></span>
+<span><span class="co">#&gt; $ time_format &lt;chr&gt; "timestamp", "timestamp", "timestamp", "timestamp", "times…</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <section id="categorical-variables-spss-codes-9" class="level3"><h3 class="anchored" data-anchor-id="categorical-variables-spss-codes-9">Categorical Variables (SPSS codes)</h3>
 <table class="caption-top table">
@@ -1689,11 +1693,11 @@ Note
 </tr>
 <tr class="even">
 <td><code>race</code></td>
-<td>1 = White, 2 = Black or African American, 3 = Hispanic or Latino, 4 = Asian, 5 = American Indian or Alaska Native, 6 = Native Hawaiian or Pacific Islander, 7 = Two or More Races, 8 = Unknown</td>
+<td>1 = White, 2 = Black, 3 = Hispanic, 4 = Asian, 5 = American Indian, 6 = Other</td>
 </tr>
 <tr class="odd">
 <td><code>sex</code></td>
-<td>1 = Male, 2 = Female, 3 = Unknown</td>
+<td>1 = Male, 2 = Female</td>
 </tr>
 <tr class="even">
 <td><code>reason</code></td>
@@ -1706,6 +1710,10 @@ Note
 <tr class="even">
 <td><code>search</code></td>
 <td>1 = None, 2 = Incident to arrest, 3 = Inventory, 4 = Consent, 5 = Probable cause</td>
+</tr>
+<tr class="odd">
+<td><code>time_format</code></td>
+<td>How the raw file wrote the time: <code>timestamp</code> (2014 and 2015), <code>clock</code> (13:33), <code>masked</code> (13:33:XX)</td>
 </tr>
 </tbody>
 </table>

@@ -14,12 +14,13 @@ census,LPD_Traffic_Stops_2018.csv,-,sex,blank,3
 census,LPD_Traffic_Stops_2018.csv,-,sex,not in codebook,2
 census,LPD_Traffic_Stops_2018.csv,-,sex,ok,50766
 census,LPD_Traffic_Stops_2018.csv,-,time,blank,3
-census,LPD_Traffic_Stops_2018.csv,-,time,incomplete,123
+census,LPD_Traffic_Stops_2018.csv,-,time,hour only,101
+census,LPD_Traffic_Stops_2018.csv,-,time,incomplete,40
 census,LPD_Traffic_Stops_2018.csv,-,time,no time recorded,132
 census,LPD_Traffic_Stops_2018.csv,-,time,ok,50480
-census,LPD_Traffic_Stops_2018.csv,-,time,out of range,23
+census,LPD_Traffic_Stops_2018.csv,-,time,out of range,9
 census,LPD_Traffic_Stops_2018.csv,-,time,spreadsheet error,1
-census,LPD_Traffic_Stops_2018.csv,-,time,unreadable,9
+census,LPD_Traffic_Stops_2018.csv,-,time,unreadable,5
 census,LPD_Traffic_Stops_2020_2021.csv,-,date,blank,1
 census,LPD_Traffic_Stops_2020_2021.csv,-,date,ok,57818
 census,LPD_Traffic_Stops_2020_2021.csv,-,outcome,blank,1
@@ -36,11 +37,11 @@ census,LPD_Traffic_Stops_2020_2021.csv,-,sex,blank,1
 census,LPD_Traffic_Stops_2020_2021.csv,-,sex,not in codebook,2
 census,LPD_Traffic_Stops_2020_2021.csv,-,sex,ok,57816
 census,LPD_Traffic_Stops_2020_2021.csv,-,time,blank,1
-census,LPD_Traffic_Stops_2020_2021.csv,-,time,incomplete,65
+census,LPD_Traffic_Stops_2020_2021.csv,-,time,hour only,63
+census,LPD_Traffic_Stops_2020_2021.csv,-,time,incomplete,20
 census,LPD_Traffic_Stops_2020_2021.csv,-,time,no time recorded,74
-census,LPD_Traffic_Stops_2020_2021.csv,-,time,ok,57565
-census,LPD_Traffic_Stops_2020_2021.csv,-,time,out of range,12
-census,LPD_Traffic_Stops_2020_2021.csv,-,time,unreadable,102
+census,LPD_Traffic_Stops_2020_2021.csv,-,time,ok,57629
+census,LPD_Traffic_Stops_2020_2021.csv,-,time,unreadable,32
 census,LPD_Traffic_Stops_2022.csv,-,date,blank,1
 census,LPD_Traffic_Stops_2022.csv,-,date,ok,25014
 census,LPD_Traffic_Stops_2022.csv,-,outcome,blank,25015
@@ -53,7 +54,8 @@ census,LPD_Traffic_Stops_2022.csv,-,search,ok,25014
 census,LPD_Traffic_Stops_2022.csv,-,sex,blank,1
 census,LPD_Traffic_Stops_2022.csv,-,sex,ok,25014
 census,LPD_Traffic_Stops_2022.csv,-,time,blank,1
-census,LPD_Traffic_Stops_2022.csv,-,time,incomplete,8
+census,LPD_Traffic_Stops_2022.csv,-,time,hour only,4
+census,LPD_Traffic_Stops_2022.csv,-,time,incomplete,4
 census,LPD_Traffic_Stops_2022.csv,-,time,no time recorded,55
 census,LPD_Traffic_Stops_2022.csv,-,time,ok,24949
 census,LPD_Traffic_Stops_2022.csv,-,time,out of range,2
@@ -70,11 +72,10 @@ census,LPD_Traffic_Stops_2023.csv,-,search,ok,36630
 census,LPD_Traffic_Stops_2023.csv,-,sex,blank,1
 census,LPD_Traffic_Stops_2023.csv,-,sex,ok,36630
 census,LPD_Traffic_Stops_2023.csv,-,time,blank,1
-census,LPD_Traffic_Stops_2023.csv,-,time,incomplete,15
+census,LPD_Traffic_Stops_2023.csv,-,time,hour only,16
 census,LPD_Traffic_Stops_2023.csv,-,time,no time recorded,74
 census,LPD_Traffic_Stops_2023.csv,-,time,ok,36538
 census,LPD_Traffic_Stops_2023.csv,-,time,out of range,2
-census,LPD_Traffic_Stops_2023.csv,-,time,unreadable,1
 census,LPD_Traffic_Stops_2024.csv,-,date,blank,1
 census,LPD_Traffic_Stops_2024.csv,-,date,ok,35738
 census,LPD_Traffic_Stops_2024.csv,-,outcome,blank,1
@@ -88,10 +89,11 @@ census,LPD_Traffic_Stops_2024.csv,-,search,ok,35738
 census,LPD_Traffic_Stops_2024.csv,-,sex,blank,1
 census,LPD_Traffic_Stops_2024.csv,-,sex,ok,35738
 census,LPD_Traffic_Stops_2024.csv,-,time,blank,1
-census,LPD_Traffic_Stops_2024.csv,-,time,incomplete,10
+census,LPD_Traffic_Stops_2024.csv,-,time,hour only,11
+census,LPD_Traffic_Stops_2024.csv,-,time,incomplete,1
 census,LPD_Traffic_Stops_2024.csv,-,time,no time recorded,34
 census,LPD_Traffic_Stops_2024.csv,-,time,ok,35685
-census,LPD_Traffic_Stops_2024.csv,-,time,out of range,4
+census,LPD_Traffic_Stops_2024.csv,-,time,out of range,2
 census,LPD_Traffic_Stops_2024.csv,-,time,spreadsheet error,4
 census,LPD_Traffic_Stops_2024.csv,-,time,unreadable,1
 census,LPD_Traffic_Stops_2025.csv,-,date,blank,2
@@ -107,11 +109,11 @@ census,LPD_Traffic_Stops_2025.csv,-,search,ok,39217
 census,LPD_Traffic_Stops_2025.csv,-,sex,blank,2
 census,LPD_Traffic_Stops_2025.csv,-,sex,ok,39217
 census,LPD_Traffic_Stops_2025.csv,-,time,blank,2
-census,LPD_Traffic_Stops_2025.csv,-,time,incomplete,8
+census,LPD_Traffic_Stops_2025.csv,-,time,hour only,11
 census,LPD_Traffic_Stops_2025.csv,-,time,no time recorded,77
 census,LPD_Traffic_Stops_2025.csv,-,time,ok,39127
 census,LPD_Traffic_Stops_2025.csv,-,time,out of range,1
-census,LPD_Traffic_Stops_2025.csv,-,time,unreadable,4
+census,LPD_Traffic_Stops_2025.csv,-,time,unreadable,1
 census,LPD_Traffic_Stops_2026.csv,-,date,blank,2
 census,LPD_Traffic_Stops_2026.csv,-,date,ok,24167
 census,LPD_Traffic_Stops_2026.csv,-,outcome,blank,2
@@ -125,10 +127,11 @@ census,LPD_Traffic_Stops_2026.csv,-,search,ok,24167
 census,LPD_Traffic_Stops_2026.csv,-,sex,blank,2
 census,LPD_Traffic_Stops_2026.csv,-,sex,ok,24167
 census,LPD_Traffic_Stops_2026.csv,-,time,blank,2
-census,LPD_Traffic_Stops_2026.csv,-,time,incomplete,6
+census,LPD_Traffic_Stops_2026.csv,-,time,hour only,6
+census,LPD_Traffic_Stops_2026.csv,-,time,incomplete,1
 census,LPD_Traffic_Stops_2026.csv,-,time,no time recorded,64
 census,LPD_Traffic_Stops_2026.csv,-,time,ok,24095
-census,LPD_Traffic_Stops_2026.csv,-,time,unreadable,2
+census,LPD_Traffic_Stops_2026.csv,-,time,unreadable,1
 census,LPD_traffic_stops_2014.csv,-,date,ok,54256
 census,LPD_traffic_stops_2014.csv,-,outcome,ok,54256
 census,LPD_traffic_stops_2014.csv,-,race,ok,54256
@@ -166,12 +169,13 @@ census,LPD_traffic_stops_2017.csv,-,search,ok,48337
 census,LPD_traffic_stops_2017.csv,-,sex,blank,3
 census,LPD_traffic_stops_2017.csv,-,sex,ok,48337
 census,LPD_traffic_stops_2017.csv,-,time,blank,3
-census,LPD_traffic_stops_2017.csv,-,time,incomplete,89
+census,LPD_traffic_stops_2017.csv,-,time,hour only,85
+census,LPD_traffic_stops_2017.csv,-,time,incomplete,26
 census,LPD_traffic_stops_2017.csv,-,time,no time recorded,95
 census,LPD_traffic_stops_2017.csv,-,time,ok,48118
-census,LPD_traffic_stops_2017.csv,-,time,out of range,16
+census,LPD_traffic_stops_2017.csv,-,time,out of range,3
 census,LPD_traffic_stops_2017.csv,-,time,spreadsheet error,2
-census,LPD_traffic_stops_2017.csv,-,time,unreadable,17
+census,LPD_traffic_stops_2017.csv,-,time,unreadable,8
 census,LPD_traffic_stops_2019.csv,-,date,ok,43310
 census,LPD_traffic_stops_2019.csv,-,date,outside file years,1
 census,LPD_traffic_stops_2019.csv,-,outcome,blank,1
@@ -185,11 +189,12 @@ census,LPD_traffic_stops_2019.csv,-,search,ok,43310
 census,LPD_traffic_stops_2019.csv,-,sex,blank,1
 census,LPD_traffic_stops_2019.csv,-,sex,ok,43310
 census,LPD_traffic_stops_2019.csv,-,time,blank,1
-census,LPD_traffic_stops_2019.csv,-,time,incomplete,82
+census,LPD_traffic_stops_2019.csv,-,time,hour only,62
+census,LPD_traffic_stops_2019.csv,-,time,incomplete,25
 census,LPD_traffic_stops_2019.csv,-,time,no time recorded,111
 census,LPD_traffic_stops_2019.csv,-,time,ok,43103
-census,LPD_traffic_stops_2019.csv,-,time,out of range,5
-census,LPD_traffic_stops_2019.csv,-,time,unreadable,9
+census,LPD_traffic_stops_2019.csv,-,time,out of range,4
+census,LPD_traffic_stops_2019.csv,-,time,unreadable,5
 file,LPD_Traffic_Stops_2018.csv,-,md5,e6561a0922214a59b2ff269187c57afb,50771
 file,LPD_Traffic_Stops_2020_2021.csv,-,md5,314b1b6bc781da69dc25d0020d29e247,57819
 file,LPD_Traffic_Stops_2022.csv,-,md5,c1a3dd2207ba675ffee2bb9b87449b9a,25015
@@ -205,16 +210,16 @@ file,LPD_traffic_stops_2019.csv,-,md5,92f9e27acbb2976779bfcd4ba7b092db,43311
 fingerprint,-,2014,md5,cff19c076e23dc135ef642a402b869a3,54256
 fingerprint,-,2015,md5,9f669ddeb38f18f8ac335af8dcbde90f,45073
 fingerprint,-,2016,md5,34e858380bc6d35e3e27f299b90f3b9a,47073
-fingerprint,-,2017,md5,b4baaa83b4e1fb4b9920813bd754b434,48337
-fingerprint,-,2018,md5,6f1ee50e789125629056bb5d50c3d609,50768
-fingerprint,-,2019,md5,4735b8e527ab87efc2ea1b7d6efaecdc,43310
-fingerprint,-,2020,md5,c89321174980d78f6179eb5a6001c3e8,29754
-fingerprint,-,2021,md5,e6270fd670b721795c7e7a8ae5c88240,28064
-fingerprint,-,2022,md5,15eabd06fe72b67d6a08c98303771125,25014
-fingerprint,-,2023,md5,ac2d627063462b155a026008c429fe20,36630
-fingerprint,-,2024,md5,2934b8d71901fc45cc8d412f2a6dd737,35738
-fingerprint,-,2025,md5,87a0c0b8124c5d93a875872ee9fb4320,39217
-fingerprint,-,2026,md5,6512875f2fe08bb84893e313ae39c1d3,24167
+fingerprint,-,2017,md5,e0307cdaed4fa761f836a86d15962a79,48337
+fingerprint,-,2018,md5,d86286a738381fdf7616d694a6e4bfee,50768
+fingerprint,-,2019,md5,cd8d485ef52787e9082dfdd38f7033bc,43310
+fingerprint,-,2020,md5,243b771b89d5a52e4ecb7a0ce8ffdf68,29754
+fingerprint,-,2021,md5,deb264fc035f8dadd4e0c4fcd1abd20c,28064
+fingerprint,-,2022,md5,12fb62363089d03461a7fd5659b24171,25014
+fingerprint,-,2023,md5,d0c3cd17c852c16130df8f427687581d,36630
+fingerprint,-,2024,md5,60edd700ea26fdfc4864bd4f4d5b3842,35738
+fingerprint,-,2025,md5,9400050bd169392797db2387412f95da,39217
+fingerprint,-,2026,md5,15ac6ee4e82453e3808ff784106b5ed6,24167
 levels,-,2014,date,present,54256
 levels,-,2014,month,1,5414
 levels,-,2014,month,10,4141
@@ -383,11 +388,11 @@ levels,-,2017,time,00:00,67
 levels,-,2017,time,present,48118
 levels,-,2017,time_format,(missing),2
 levels,-,2017,time_format,masked,48335
-levels,-,2017,time_of_day,(missing),219
-levels,-,2017,time_of_day,1,15590
-levels,-,2017,time_of_day,2,9605
-levels,-,2017,time_of_day,3,5894
-levels,-,2017,time_of_day,4,17029
+levels,-,2017,time_of_day,(missing),134
+levels,-,2017,time_of_day,1,15613
+levels,-,2017,time_of_day,2,9626
+levels,-,2017,time_of_day,3,5900
+levels,-,2017,time_of_day,4,17064
 levels,-,2018,date,present,50768
 levels,-,2018,month,1,3852
 levels,-,2018,month,10,3750
@@ -430,11 +435,11 @@ levels,-,2018,time,present,50480
 levels,-,2018,time_format,(missing),1
 levels,-,2018,time_format,clock,93
 levels,-,2018,time_format,masked,50674
-levels,-,2018,time_of_day,(missing),288
-levels,-,2018,time_of_day,1,15610
-levels,-,2018,time_of_day,2,8906
-levels,-,2018,time_of_day,3,7602
-levels,-,2018,time_of_day,4,18362
+levels,-,2018,time_of_day,(missing),187
+levels,-,2018,time_of_day,1,15641
+levels,-,2018,time_of_day,2,8928
+levels,-,2018,time_of_day,3,7611
+levels,-,2018,time_of_day,4,18401
 levels,-,2019,date,present,43310
 levels,-,2019,month,1,4316
 levels,-,2019,month,10,2978
@@ -473,11 +478,11 @@ levels,-,2019,time,(missing),207
 levels,-,2019,time,00:00,55
 levels,-,2019,time,present,43103
 levels,-,2019,time_format,masked,43310
-levels,-,2019,time_of_day,(missing),207
-levels,-,2019,time_of_day,1,14817
-levels,-,2019,time_of_day,2,8742
+levels,-,2019,time_of_day,(missing),145
+levels,-,2019,time_of_day,1,14836
+levels,-,2019,time_of_day,2,8765
 levels,-,2019,time_of_day,3,6112
-levels,-,2019,time_of_day,4,13432
+levels,-,2019,time_of_day,4,13452
 levels,-,2020,date,present,29754
 levels,-,2020,month,1,4122
 levels,-,2020,month,10,2124
@@ -515,17 +520,17 @@ levels,-,2020,search,5,640
 levels,-,2020,sex,(missing),1
 levels,-,2020,sex,1,17977
 levels,-,2020,sex,2,11776
-levels,-,2020,time,(missing),202
+levels,-,2020,time,(missing),138
 levels,-,2020,time,00:00,64
-levels,-,2020,time,present,29552
-levels,-,2020,time_format,(missing),92
+levels,-,2020,time,present,29616
+levels,-,2020,time_format,(missing),28
 levels,-,2020,time_format,clock,4061
-levels,-,2020,time_format,masked,25601
-levels,-,2020,time_of_day,(missing),202
-levels,-,2020,time_of_day,1,9226
-levels,-,2020,time_of_day,2,5349
-levels,-,2020,time_of_day,3,4080
-levels,-,2020,time_of_day,4,10897
+levels,-,2020,time_format,masked,25665
+levels,-,2020,time_of_day,(missing),95
+levels,-,2020,time_of_day,1,9282
+levels,-,2020,time_of_day,2,5378
+levels,-,2020,time_of_day,3,4082
+levels,-,2020,time_of_day,4,10917
 levels,-,2021,date,present,28064
 levels,-,2021,month,1,2575
 levels,-,2021,month,10,2044
@@ -567,11 +572,11 @@ levels,-,2021,time,00:00,44
 levels,-,2021,time,present,28013
 levels,-,2021,time_format,clock,21711
 levels,-,2021,time_format,masked,6353
-levels,-,2021,time_of_day,(missing),51
-levels,-,2021,time_of_day,1,6993
-levels,-,2021,time_of_day,2,5880
-levels,-,2021,time_of_day,3,4848
-levels,-,2021,time_of_day,4,10292
+levels,-,2021,time_of_day,(missing),31
+levels,-,2021,time_of_day,1,6996
+levels,-,2021,time_of_day,2,5885
+levels,-,2021,time_of_day,3,4850
+levels,-,2021,time_of_day,4,10302
 levels,-,2022,date,present,25014
 levels,-,2022,month,1,2647
 levels,-,2022,month,10,1817
@@ -607,11 +612,11 @@ levels,-,2022,time,00:00,47
 levels,-,2022,time,present,24949
 levels,-,2022,time_format,clock,19162
 levels,-,2022,time_format,masked,5852
-levels,-,2022,time_of_day,(missing),65
-levels,-,2022,time_of_day,1,5250
-levels,-,2022,time_of_day,2,5160
+levels,-,2022,time_of_day,(missing),61
+levels,-,2022,time_of_day,1,5251
+levels,-,2022,time_of_day,2,5161
 levels,-,2022,time_of_day,3,4720
-levels,-,2022,time_of_day,4,9819
+levels,-,2022,time_of_day,4,9821
 levels,-,2023,date,present,36630
 levels,-,2023,month,1,2566
 levels,-,2023,month,10,2525
@@ -651,11 +656,11 @@ levels,-,2023,time,00:00,58
 levels,-,2023,time,present,36538
 levels,-,2023,time_format,clock,28111
 levels,-,2023,time_format,masked,8519
-levels,-,2023,time_of_day,(missing),92
+levels,-,2023,time_of_day,(missing),76
 levels,-,2023,time_of_day,1,8109
-levels,-,2023,time_of_day,2,7637
-levels,-,2023,time_of_day,3,6932
-levels,-,2023,time_of_day,4,13860
+levels,-,2023,time_of_day,2,7642
+levels,-,2023,time_of_day,3,6935
+levels,-,2023,time_of_day,4,13868
 levels,-,2024,date,present,35738
 levels,-,2024,month,1,2764
 levels,-,2024,month,10,2569
@@ -696,11 +701,11 @@ levels,-,2024,time,present,35685
 levels,-,2024,time_format,(missing),4
 levels,-,2024,time_format,clock,27313
 levels,-,2024,time_format,masked,8421
-levels,-,2024,time_of_day,(missing),53
-levels,-,2024,time_of_day,1,7488
-levels,-,2024,time_of_day,2,7760
-levels,-,2024,time_of_day,3,6593
-levels,-,2024,time_of_day,4,13844
+levels,-,2024,time_of_day,(missing),42
+levels,-,2024,time_of_day,1,7490
+levels,-,2024,time_of_day,2,7761
+levels,-,2024,time_of_day,3,6597
+levels,-,2024,time_of_day,4,13848
 levels,-,2025,date,present,39217
 levels,-,2025,month,1,4019
 levels,-,2025,month,10,2498
@@ -740,11 +745,11 @@ levels,-,2025,time,00:00,41
 levels,-,2025,time,present,39127
 levels,-,2025,time_format,clock,30520
 levels,-,2025,time_format,masked,8697
-levels,-,2025,time_of_day,(missing),90
-levels,-,2025,time_of_day,1,10684
+levels,-,2025,time_of_day,(missing),79
+levels,-,2025,time_of_day,1,10685
 levels,-,2025,time_of_day,2,8525
 levels,-,2025,time_of_day,3,5334
-levels,-,2025,time_of_day,4,14584
+levels,-,2025,time_of_day,4,14594
 levels,-,2026,date,present,24167
 levels,-,2026,month,1,3677
 levels,-,2026,month,2,3487
@@ -780,8 +785,8 @@ levels,-,2026,time,00:00,40
 levels,-,2026,time,present,24095
 levels,-,2026,time_format,clock,18877
 levels,-,2026,time_format,masked,5290
-levels,-,2026,time_of_day,(missing),72
+levels,-,2026,time_of_day,(missing),66
 levels,-,2026,time_of_day,1,7182
-levels,-,2026,time_of_day,2,5015
+levels,-,2026,time_of_day,2,5017
 levels,-,2026,time_of_day,3,3736
-levels,-,2026,time_of_day,4,8162
+levels,-,2026,time_of_day,4,8166

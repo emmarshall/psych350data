@@ -9,12 +9,17 @@
 #' `outcome` is missing for every 2022 record because the portal's 2022 file
 #' leaves it blank.
 #'
-#' A value is kept only if the raw file states it completely. Times that are
-#' blank, incomplete, out of range or unreadable are `NA`, and so are codes
-#' that are not in the LPD code tables. `time_of_day` is `NA` whenever `time`
-#' is. Records with no usable field were dropped. Every rejected value and
-#' dropped record is listed with its raw text in
-#' `data-raw/lpd_stops/checks/lpd_data_issues.csv`.
+#' A value is kept only if the raw file states it completely. Codes that are
+#' not in the LPD code tables are `NA`. Records with no usable field were
+#' dropped. Every rejected value and dropped record is listed with its raw
+#' text in `data-raw/lpd_stops/checks/lpd_data_issues.csv`.
+#'
+#' Times written `13:33` and `13:33:XX` are read the same way: the `XX` stands
+#' in for the seconds. `time` is `NA` for 1,391 stops whose time is blank,
+#' incomplete, out of range or unreadable in the raw file. For 359 of them the
+#' raw file gives a complete hour but no usable minute, as in `11: :XX`, and
+#' `time_of_day` is taken from the hour. `time_of_day` is `NA` for the other
+#' 1,032.
 #'
 #' Categorical variables are stored as integer codes. [export_lpd_sav()] adds
 #' the value labels.
@@ -30,8 +35,8 @@
 #'   \item{fid}{Record ID from the raw file. `year` and `fid` together identify a record}
 #'   \item{date}{Date of the stop}
 #'   \item{month}{Month of the stop (1–12)}
-#'   \item{time_of_day}{Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4)}
-#'   \item{time}{Time of the stop (HH:MM, 24-hour format)}
+#'   \item{time_of_day}{Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4). Taken from `time`, or from the hour alone when the raw file gives a complete hour but no usable minute}
+#'   \item{time}{Time of the stop (HH:MM, 24-hour format). `NA` when the raw file does not give a complete time}
 #'   \item{time_format}{How the raw file wrote the time: `"timestamp"` (2014 and 2015), `"clock"` (13:33) or `"masked"` (13:33:XX). The 2018 file and the files from 2020 on hold both forms, and outcomes differ sharply between them}
 #' }
 #'

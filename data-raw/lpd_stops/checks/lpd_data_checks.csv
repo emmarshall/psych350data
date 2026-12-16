@@ -11,9 +11,9 @@ F3,Fabrication,"Every kept code is the raw text, character for character",pass,T
 F4,Fabrication,Every kept date matches the digits of the raw text (second reading),pass,TRUE,
 F5,Fabrication,"Every kept time is the raw text, character for character",pass,TRUE,
 F6,Fabrication,Midnight (00:00) appears only where the raw file says midnight,pass,TRUE,754 midnight stops
-F7,Fabrication,Time of day matches a lookup by hour and is missing when time is,pass,TRUE,
+F7,Fabrication,Time of day matches a lookup by hour and needs a time or a readable hour,pass,TRUE,359 stops with time of day from the hour alone
 F8,Fabrication,"Month and year agree with the date, and month is missing when date is",pass,TRUE,
-F9,Fabrication,Every raw value that became NA is in the issues log,pass,TRUE,1468 rejected values
+F9,Fabrication,Every raw value that became NA is in the issues log,pass,TRUE,1404 rejected values
 F10,Fabrication,A field has a value exactly when its status is ok,pass,TRUE,
 O1,Output,"Columns, their order and their types are as documented",pass,TRUE,
 O2,Output,"One row per year and fid, and neither is ever missing",pass,TRUE,
