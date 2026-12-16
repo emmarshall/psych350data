@@ -1,32 +1,48 @@
-#' Lincoln Police Department Traffic Stops Data
+#' Lincoln Police Department Traffic and Pedestrian Stops
 #'
-#' Traffic stop records from the Lincoln Police Department Open Data Portal,
-#' compiled from a multi-sheet Excel file with one sheet per year and stacked
-#' into a single data frame. Date and time variables have been parsed and
-#' a time-of-day category added. All categorical variables are stored as
-#' integers with SPSS-style value labels.
+#' Stop records from the Lincoln Police Department, built from the yearly CSV
+#' files posted on the Lincoln Open Data Portal. The portal describes them as
+#' traffic and pedestrian stop records collected to comply with Nebraska
+#' Revised Statute 20-504. No variable says which kind of stop a record is.
+#'
+#' The data cover 2014 to 2026, and the 2026 file ends on 11 August 2026.
+#' `outcome` is missing for every 2022 record because the portal's 2022 file
+#' leaves it blank.
+#'
+#' A value is kept only if the raw file states it completely. Times that are
+#' blank, incomplete, out of range or unreadable are `NA`, and so are codes
+#' that are not in the LPD code tables. `time_of_day` is `NA` whenever `time`
+#' is. Records with no usable field were dropped. Every rejected value and
+#' dropped record is listed with its raw text in
+#' `data-raw/lpd_stops/checks/lpd_data_issues.csv`.
+#'
+#' Categorical variables are stored as integer codes. [export_lpd_sav()] adds
+#' the value labels.
 #'
 #' @format A tibble with the following variables:
 #' \describe{
-#'   \item{year}{Year of the traffic stop (from Excel sheet name)}
-#'   \item{fid}{Feature ID — unique stop identifier}
-#'   \item{date}{Date of the traffic stop}
-#'   \item{month}{Month of the traffic stop (1–12)}
-#'   \item{time}{Time of the traffic stop (HH:MM, 24-hour format)}
-#'   \item{time_of_day}{Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4)}
-#'   \item{race}{Driver race/ethnicity: White (1), Black (2), Hispanic (3), Asian (4), American Indian (5), Other (6)}
-#'   \item{sex}{Driver sex: Male (1), Female (2)}
+#'   \item{year}{Year of the stop}
+#'   \item{race}{Race/ethnicity of the person stopped: White (1), Black (2), Hispanic (3), Asian (4), American Indian (5), Other (6)}
+#'   \item{sex}{Sex of the person stopped: Male (1), Female (2)}
 #'   \item{reason}{Reason for stop: Traffic probable cause (1), Criminal probable cause (2), Other (3)}
-#'   \item{outcome}{Stop outcome: Traffic warning (1), Traffic official (2), Criminal cite and release (3), Lodged in jail (4), None (5)}
+#'   \item{outcome}{Outcome of stop: Traffic warning (1), Traffic official (2), Criminal cite and release (3), Lodged in jail (4), None (5)}
 #'   \item{search}{Search conducted: None (1), Incident to arrest (2), Inventory (3), Consent (4), Probable cause (5)}
+#'   \item{fid}{Record ID from the raw file. `year` and `fid` together identify a record}
+#'   \item{date}{Date of the stop}
+#'   \item{month}{Month of the stop (1–12)}
+#'   \item{time_of_day}{Time of day: Morning 5am–noon (1), Afternoon noon–5pm (2), Evening 5pm–9pm (3), Night 9pm–5am (4)}
+#'   \item{time}{Time of the stop (HH:MM, 24-hour format)}
+#'   \item{time_format}{How the raw file wrote the time: `"timestamp"` (2014 and 2015), `"clock"` (13:33) or `"masked"` (13:33:XX). The 2018 file and the files from 2020 on hold both forms, and outcomes differ sharply between them}
 #' }
 #'
-#' @note Column names and categorical values reflect the LPD data dictionary.
-#'   Check \code{data-raw/lpd_stops_data.R} if the portal changes its export
-#'   format.
+#' @note Codes and labels are from "Police stops field values" in the LPD code
+#'   tables, which do not define "Traffic official". The data are built by
+#'   `data-raw/lpd_stops/lpd-dataprep.R`, which stops if a raw file no longer
+#'   matches its recorded format or the build no longer matches its baseline.
 #'
-#' @source Lincoln Police Department Open Data Portal.
-#'   \url{https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about}
+#' @source Lincoln Police Department, Lincoln Open Data Portal,
+#'   \url{https://opendata.lincoln.ne.gov}. One dataset per year, for example
+#'   \url{https://opendata.lincoln.ne.gov/datasets/lpd-traffic-stops-2023/about}.
 "lpd_data"
 
 
@@ -95,6 +111,7 @@ label_lpd <- function(df, use_sentinel = TRUE) {
     month       = "Month of traffic stop (1-12)",
     time        = "Time of traffic stop (HH:MM, 24-hour)",
     time_of_day = "Time of day (1=Morning, 2=Afternoon, 3=Evening, 4=Night)",
+    time_format = "How the raw file wrote the time (timestamp, clock, masked)",
     race        = "Driver race/ethnicity",
     sex         = "Driver sex (1=Male, 2=Female)",
     reason      = "Reason for stop (1=Traffic, 2=Criminal, 3=Other)",

@@ -1,0 +1,1484 @@
+file,year,fid,field,raw,problem
+LPD_Traffic_Stops_2018.csv,2018,372,time,24:20:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,562,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,707,time,83:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,973,time,12:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,1063,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,1235,time,11:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,1505,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,1507,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,1669,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,1808,time,01:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,1968,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,2112,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,2231,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,2385,time,05:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,2785,time,22: :XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,3210,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,3594,time,11:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,3638,time,24:71:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,3644,time,`3:20:XX,unreadable
+LPD_Traffic_Stops_2018.csv,2018,3753,time,15:7:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,3770,time,17:71:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,4062,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,4088,time,00:80:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,4502,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,4671,time,17:71:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,4777,time,20:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,5115,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,5127,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,5551,time,00:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,5622,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,5864,time,20:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,5945,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,6106,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,6721,time,40:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,6740,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,6772,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,7201,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,7333,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,7438,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,7442,time,00:6:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,7746,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,8126,time,14:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,8155,time,11:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,8267,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,8271,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,8339,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,8351,time,01:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,8437,time,91:40:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,8515,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,8733,time,03:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,8796,time,11:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,8923,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,8924,time,/0:05:XX,unreadable
+LPD_Traffic_Stops_2018.csv,2018,8996,time,20:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,9018,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,9078,time,#NAME?,spreadsheet error
+LPD_Traffic_Stops_2018.csv,2018,9107,time,11:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,9310,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,9436,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,9865,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,9972,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,10124,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,10169,time,55:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,10326,time,50:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,10331,time,00: :XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,10662,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,10826,time,32:38:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,11013,time,24: :XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,11019,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,11131,time,11:4:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,11224,time,14:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,11407,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,11562,time,12:-3:XX,unreadable
+LPD_Traffic_Stops_2018.csv,2018,11597,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,11727,time,20:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,12158,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,12190,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,12825,time,97:45:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,13041,time,08:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,13473,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,13792,time,05:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,14004,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,14181,time,93:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,14187,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,14193,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,14445,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,14454,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,14513,time,16:84:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,14693,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,14799,time,13:65:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,15285,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,15295,time,01: :XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,15564,time,02:8:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,15654,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,16021,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,16118,time,1-:02:XX,unreadable
+LPD_Traffic_Stops_2018.csv,2018,16365,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,17552,time,41:9:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,17878,time,10:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,17998,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,18130,time,54:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,18386,time,09:85:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,18477,time,10:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,18634,time,05:89:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,18688,time,01:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,18767,time,18:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,19400,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,19483,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,19488,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,19635,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,19957,time,00:61:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,20262,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,20364,time,1: :XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,20393,time,08:65:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,20524,time,03:4:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,20585,time,00:4:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,20834,time,84:8:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,21227,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,21331,time,11:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,21854,time,91:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,21992,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,22239,time,10:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,22243,race,W,not in codebook
+LPD_Traffic_Stops_2018.csv,2018,22243,sex,M,not in codebook
+LPD_Traffic_Stops_2018.csv,2018,22316,time,90:42:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,22332,time,16:2W:XX,unreadable
+LPD_Traffic_Stops_2018.csv,2018,22476,time,13:2*:XX,unreadable
+LPD_Traffic_Stops_2018.csv,2018,22718,time,92:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,22787,time,00:80:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,22844,time,22:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,23463,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,23521,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,23799,time,90:11:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,23823,race,W,not in codebook
+LPD_Traffic_Stops_2018.csv,2018,23823,sex,M,not in codebook
+LPD_Traffic_Stops_2018.csv,2018,24442,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,25128,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,25131,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,25486,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,25576,time,70:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,25577,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,25578,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,25587,time,00:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,25601,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,25949,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,26132,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,26526,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,26646,time,61:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,26652,time,63:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,26653,time,63:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,26654,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,26716,time,09:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,26881,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,27052,time,25:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,27419,time,01:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,27457,time,52:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,27458,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,27725,time,09:6:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28130,time,22:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28200,time,22:4:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28231,time,14:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28240,time,34:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28246,time,42:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28311,time,23:8:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28316,time,24:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28321,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,28453,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,28530,time,72:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28846,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,28897,time,31:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,28919,time,02: :XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,29047,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,29107,time,10:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,29117,time,12:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,30123,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,30204,time,15:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,30523,time,12:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,30545,time,11:4:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,30779,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,30881,time,03:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,30903,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,30908,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,31113,time,32:9:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,31248,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,31367,time,11:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,31392,time,13:7:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,31646,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,31775,time,00:85:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,32064,time,20:9:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,32071,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,32138,time,80:15:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,32513,time,14:4:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,32662,time,13:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,33176,time,42:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,33326,time,44:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,33787,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,33909,time,30:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,33910,time,32:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,33962,time,11:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,33965,time,01:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,34188,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,34189,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,34281,time,08:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,34469,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,34471,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,34614,time,11:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,34924,time,15:86:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,35031,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,35324,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,35330,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,35338,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,35777,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,35964,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,36434,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,36614,time,94:8:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,36620,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,36723,time,10:7:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,36865,time,23: :XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,37294,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,37402,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,37460,time,84:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,37485,time,13:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,37603,time,23:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,37703,time,09:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,38048,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,38422,time,31:2:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,38429,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,38436,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,38693,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,38828,time,``:24:XX,unreadable
+LPD_Traffic_Stops_2018.csv,2018,39320,time,23:75:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,39793,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,40278,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,40293,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,40365,time,22:8:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,40430,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,40445,time,00:82:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,40586,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,40882,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,41026,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,41822,time,20:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,41841,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,42344,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,42502,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,42509,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,43134,time,42:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,43138,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,43142,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,43205,time,10:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,43373,time,45:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,43379,time,45:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,43385,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,43543,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,43544,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,43616,time,11:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,43753,time,12:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,43851,time,22:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,43938,time,85:6:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,44056,time,94:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,44286,time,21:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,44772,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,44777,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,44795,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,44923,time,01: :XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,45942,time,23:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,46084,time,14:3:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,46106,time,91:29:XX,out of range
+LPD_Traffic_Stops_2018.csv,2018,46171,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,46360,time,03: :XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,46406,time,13:4:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,46475,time,WA:A6:XX,unreadable
+LPD_Traffic_Stops_2018.csv,2018,46791,time,22:4O:XX,unreadable
+LPD_Traffic_Stops_2018.csv,2018,46886,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,47126,time,00:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,47428,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,47561,time,32:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,47767,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,48142,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,48185,time,22:1:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,48528,time,25:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,48597,time,10:4:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,48859,time,10:8:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,49033,time,14:4:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,49117,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,49165,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,49569,time,51:5:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,49570,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,49799,time,31:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,50364,time,10:0:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,50507,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,50580,time,: :XX,no time recorded
+LPD_Traffic_Stops_2018.csv,2018,50697,time,22:7:XX,incomplete
+LPD_Traffic_Stops_2018.csv,2018,50763,record,,empty record dropped
+LPD_Traffic_Stops_2018.csv,2018,50766,record,,empty record dropped
+LPD_Traffic_Stops_2018.csv,2018,50768,record,,empty record dropped
+LPD_Traffic_Stops_2020_2021.csv,2020,12,time,10:9:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,49,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,167,time,02:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,373,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,656,time,14:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,677,time,20:87:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,756,time,09:2:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,809,time,09:3O:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,839,time,34:4:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,843,time,40: :XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,848,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,856,time,09:2:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,982,time,11:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,1001,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,1059,time,15:`0:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,1206,time,03:3:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,1270,time,11:2-:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,1500,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,1503,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,1594,time,13: :XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,2088,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,3021,time,08: :XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,3043,time,03:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,3292,time,21:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,3296,time,22:9:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,3297,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,3471,time,09:+5:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,3585,time,12:3:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,4245,time,43:3:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,4251,time,8: :XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,4277,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,4461,time,05:83:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,5331,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,5568,time,12:61:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,6973,time,04:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,6993,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,7255,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,7282,time,02:84:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,7490,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,7881,time,22:60:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,7899,time,43:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,7900,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,8073,time,22:-5:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,8300,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,8925,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,9621,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,9651,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,9653,time,00:3:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,9692,time,11:7:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,9742,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,10178,time,0.:83:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,10319,time,12:61:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,10342,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,10736,time,01:81:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,10845,time,22:91:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,10850,time,90:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,10851,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,10978,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,11405,time,83:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,11725,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,11874,time,08: :XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,11994,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,12003,time,16:69:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,12184,time,13:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,12645,time,41:4:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,12680,time,03:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,13211,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,13901,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,14024,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,14032,time,`5:36:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,14343,time,32:7:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,14720,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,14854,time,11:7:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,15084,time,34:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,15594,time,10:3:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,15710,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,15744,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,15790,time,18:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,16010,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,16205,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,17027,time,00:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,17029,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,17386,time,1: :XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,17924,reason,2A,not in codebook
+LPD_Traffic_Stops_2020_2021.csv,2020,18163,race,U,not in codebook
+LPD_Traffic_Stops_2020_2021.csv,2020,18163,sex,M,not in codebook
+LPD_Traffic_Stops_2020_2021.csv,2020,18163,time,16:15:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,18312,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,18703,time,00:84:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2020,18732,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,19025,time,95:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,19107,time,93:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,19108,time,95:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,19564,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,19737,time,23:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,19857,time,02:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,20052,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,20135,time,75:6:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,20261,time,14:16:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20271,time,14:34:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20356,time,09:24:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20371,time,16:00:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20454,time,08:57:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20460,time,917,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20488,time,1001,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20495,time,1010,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20514,time,743,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20515,time,756,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20519,time,07:53:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20522,time,803,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20523,time,810,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20524,time,814,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20525,time,834,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20526,time,835,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20527,time,844,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20528,time,850,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20529,time,854,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20536,time,08:36:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20590,time,09:27:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20602,time,09:43:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20633,time,1027,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20643,time,1049,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20648,time,10:10:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20649,time,10:17:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20659,time,10:21:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20663,time,10:49:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20669,time,10:50:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20673,time,1136,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20678,time,1157,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20679,time,13:49:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20689,time,14:12:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20693,time,1334,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20694,time,14:18:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20698,time,1335,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20699,time,14:50:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20703,time,1345,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20704,time,14:57:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20708,time,1349,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20709,time,15:14:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20714,time,13:34:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20717,time,1403,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20718,time,1419,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20719,time,1420,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20720,time,1421,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20743,time,15:18:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20767,time,16:04:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20774,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,20817,time,08:12:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20858,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,20870,time,10:41:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20878,time,08:12:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20881,time,11:06:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20884,time,08:42:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20888,time,11:06:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20895,time,11:25:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20898,time,08:45:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20902,time,11:35:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20905,time,08:45:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20909,time,11:35:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20912,time,10:07:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20916,time,14:55:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20926,time,10:15:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20930,time,15:14:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20972,time,15:38:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20977,time,15:41:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20980,time,10:16:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20983,time,15:53:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20989,time,16:01:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,20998,time,10:26:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21012,time,10:41:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21016,time,756,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21022,time,759,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21023,time,10:45:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21029,time,10:51:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21121,time,14:24:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21123,time,14:47:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21149,time,07:49:WR,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21152,time,808,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21153,time,08:00:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21157,time,08:11:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21159,time,08:37:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21161,time,08:43:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21162,time,08:44:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21164,time,08:53:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21166,time,08:56:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21167,time,09:01:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21170,time,09:39:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21171,time,09:48:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21172,time,10:16:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21174,time,10:26:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21175,time,10:29:EC,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2020,21750,time,00:4:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,21941,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,23278,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,23762,reason,1A,not in codebook
+LPD_Traffic_Stops_2020_2021.csv,2020,24029,time,03:2:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,24558,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,25536,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,27252,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,27339,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,27996,time,04:1:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2020,28795,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,28813,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,28890,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,29047,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2020,29610,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,30351,time,22:60:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2021,30787,time,23:3:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,30903,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,31077,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,31813,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,32185,time,00:6:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,32747,time,-7:00:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2021,33382,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,33606,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,33931,time,01:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,34122,time,21:1:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,34687,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,35125,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,35792,time,14:3:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,35830,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,36286,time,1: :XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,36347,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,36574,time,02:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,36618,time,14:72:XX,out of range
+LPD_Traffic_Stops_2020_2021.csv,2021,37144,time,17:--:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2021,37586,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,38117,time,12:3:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,38661,reason,2A,not in codebook
+LPD_Traffic_Stops_2020_2021.csv,2021,39161,time,17:2:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,40612,time,13: :XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,42406,time,01:1:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,43567,time,03:1:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,43866,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,44616,time,82:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,44621,time,90:7:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,45292,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,45451,time,01:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,45891,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,46751,sex,4,not in codebook
+LPD_Traffic_Stops_2020_2021.csv,2021,47408,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,48005,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,48723,time,12:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,51427,time,11:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,52118,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,52246,time,03:8:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,52948,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,53222,time,05:5:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,53451,time,O3:30:XX,unreadable
+LPD_Traffic_Stops_2020_2021.csv,2021,54125,time,05:2:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,54326,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,54534,time,30:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,55893,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,56202,time,30:0:XX,incomplete
+LPD_Traffic_Stops_2020_2021.csv,2021,56744,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,57210,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,57377,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,57488,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,2021,57548,time,: :XX,no time recorded
+LPD_Traffic_Stops_2020_2021.csv,,57819,record,,empty record dropped
+LPD_Traffic_Stops_2022.csv,2022,111,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,403,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,404,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,946,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,1301,time,44:3:XX,incomplete
+LPD_Traffic_Stops_2022.csv,2022,1833,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,2000,time,91:56:XX,out of range
+LPD_Traffic_Stops_2022.csv,2022,2092,time,52:2:XX,incomplete
+LPD_Traffic_Stops_2022.csv,2022,2435,time,93:7:XX,incomplete
+LPD_Traffic_Stops_2022.csv,2022,3112,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,3469,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,3687,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,4438,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,4490,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,5204,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,5516,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,5873,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,5884,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,6400,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,7008,time,13: :XX,incomplete
+LPD_Traffic_Stops_2022.csv,2022,7514,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,7516,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,7923,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,8693,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,9898,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,10039,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,10340,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,10588,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,10642,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,10760,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,11909,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,12993,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,14416,time,21:5:XX,incomplete
+LPD_Traffic_Stops_2022.csv,2022,14809,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,15412,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,15493,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,15841,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,16360,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,17073,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,17572,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,17573,time,09:2:XX,incomplete
+LPD_Traffic_Stops_2022.csv,2022,17683,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,18507,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,18714,time,32:15:XX,out of range
+LPD_Traffic_Stops_2022.csv,2022,18755,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,19064,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,19092,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,19500,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,19907,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,20261,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,20495,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,20974,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,21697,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,22758,time,21:7:XX,incomplete
+LPD_Traffic_Stops_2022.csv,2022,22795,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,23229,time,42:7:XX,incomplete
+LPD_Traffic_Stops_2022.csv,2022,23298,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,23487,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,23689,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,23775,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,24417,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,24418,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,24447,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,24746,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,24775,time,: :XX,no time recorded
+LPD_Traffic_Stops_2022.csv,2022,24884,record,,empty record dropped
+LPD_Traffic_Stops_2023.csv,2023,979,time,15:1:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,1041,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,1101,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,1340,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,1341,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,1550,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,2124,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,2125,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,2330,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,2331,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,2457,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,2458,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,2719,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,2999,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,3237,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,3899,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,3984,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,4038,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,4097,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,4218,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,5411,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,6168,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,6221,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,6358,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,6752,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,7251,time,20:0:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,7474,time,00:6:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,7809,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,8168,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,8557,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,8710,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,8799,time,20:0:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,9261,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,9439,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,9588,time,17:5-:XX,unreadable
+LPD_Traffic_Stops_2023.csv,2023,11210,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,11714,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,11774,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,12698,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,12917,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,13045,time,21:1:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,13429,time,22:5:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,13737,time,16:5:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,14910,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,15658,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,16892,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,17241,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,17609,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,17775,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,18492,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,19063,time,22:2:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,20053,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,20811,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,20993,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,21094,time,14:5:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,21288,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,21405,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,21951,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,22128,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,22386,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,22607,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,22618,time,00:7:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,23324,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,23548,time,04:0:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,24509,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,24510,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,24712,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,25276,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,25733,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,26625,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,26731,time,29:45:XX,out of range
+LPD_Traffic_Stops_2023.csv,2023,27212,time,00:6:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,27433,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,27434,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,28024,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,28026,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,28337,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,28932,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,29074,time,13:0:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,29100,time,22:0:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,30340,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,31037,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,31306,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,32078,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,32425,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,32903,time,13:9:XX,incomplete
+LPD_Traffic_Stops_2023.csv,2023,33872,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,34010,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,34620,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,34727,time,91:00:XX,out of range
+LPD_Traffic_Stops_2023.csv,2023,35115,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,35617,time,: :XX,no time recorded
+LPD_Traffic_Stops_2023.csv,2023,36581,record,,empty record dropped
+LPD_Traffic_Stops_2024.csv,2024,397,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,542,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,1725,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,1870,time,13:1:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,2085,time,#NAME?,spreadsheet error
+LPD_Traffic_Stops_2024.csv,2024,2108,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,2464,time,91:20:XX,out of range
+LPD_Traffic_Stops_2024.csv,2024,2719,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,4813,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,6789,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,6930,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,7048,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,7626,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,8077,time,02:4:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,10628,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,10629,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,11337,time,20:64:XX,out of range
+LPD_Traffic_Stops_2024.csv,2024,12127,time,20:5:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,14254,time,43:5:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,14261,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,14630,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,14894,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,14956,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,15677,time,#NAME?,spreadsheet error
+LPD_Traffic_Stops_2024.csv,2024,17203,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,17476,time,20:0:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,17922,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,18276,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,19290,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,19476,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,19922,time,#NAME?,spreadsheet error
+LPD_Traffic_Stops_2024.csv,2024,20042,time,#NAME?,spreadsheet error
+LPD_Traffic_Stops_2024.csv,2024,20314,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,20410,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,22604,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,23389,time,00:1:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,24440,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,25086,time,--:18:XX,unreadable
+LPD_Traffic_Stops_2024.csv,2024,26140,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,27955,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,28440,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,28659,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,28882,time,11:0:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,28973,time,18:94:XX,out of range
+LPD_Traffic_Stops_2024.csv,2024,32995,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,33454,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,33725,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,33906,time,00:3:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,33998,time,80:37:XX,out of range
+LPD_Traffic_Stops_2024.csv,2024,34703,time,10:7:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,35531,time,: :XX,no time recorded
+LPD_Traffic_Stops_2024.csv,2024,35537,time,01:0:XX,incomplete
+LPD_Traffic_Stops_2024.csv,2024,35668,record,,empty record dropped
+LPD_Traffic_Stops_2024.csv,2024,35694,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,1277,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,1982,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,2643,time,23:0:XX,incomplete
+LPD_Traffic_Stops_2025.csv,2025,2647,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,2823,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,3011,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,3191,time,21:5:XX,incomplete
+LPD_Traffic_Stops_2025.csv,2025,4377,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,4470,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,4702,time,21:`1:XX,unreadable
+LPD_Traffic_Stops_2025.csv,2025,4988,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,5820,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,6447,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,6479,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,7397,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,7541,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,7546,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,9128,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,9433,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,9632,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,10129,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,11203,time,`4:57:XX,unreadable
+LPD_Traffic_Stops_2025.csv,2025,11858,time,21:-2:XX,unreadable
+LPD_Traffic_Stops_2025.csv,2025,11960,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,12886,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,13719,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,16682,time,22:3:XX,incomplete
+LPD_Traffic_Stops_2025.csv,2025,17502,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,17520,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,17566,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,17868,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,18150,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,18318,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,18553,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,19149,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,19684,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,20284,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,20319,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,20326,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,20467,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,20536,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,21176,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,21248,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,22094,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,23227,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,23450,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,24131,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,24176,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,24180,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,24689,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,24695,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,25745,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,26350,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,26716,time,24:33:XX,out of range
+LPD_Traffic_Stops_2025.csv,2025,27029,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,27533,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,27781,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,28100,time,00:4:XX,incomplete
+LPD_Traffic_Stops_2025.csv,2025,28179,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,28332,time,02:5:XX,incomplete
+LPD_Traffic_Stops_2025.csv,2025,28386,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,28406,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,28662,time,23:4-:XX,unreadable
+LPD_Traffic_Stops_2025.csv,2025,28929,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,29072,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,29495,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,29643,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,30489,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,31159,time,00:3:XX,incomplete
+LPD_Traffic_Stops_2025.csv,2025,31339,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,31806,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,31888,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,31971,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,32432,time,21:0:XX,incomplete
+LPD_Traffic_Stops_2025.csv,2025,33037,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,33430,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,33591,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,33894,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,34085,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,34283,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,34605,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,34972,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,35452,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,35542,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,35794,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,36217,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,36930,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,37178,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,37442,time,: :XX,no time recorded
+LPD_Traffic_Stops_2025.csv,2025,38583,time,10:5:XX,incomplete
+LPD_Traffic_Stops_2025.csv,2025,39218,record,,empty record dropped
+LPD_Traffic_Stops_2025.csv,2025,39219,record,,empty record dropped
+LPD_Traffic_Stops_2026.csv,2026,398,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,472,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,760,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,916,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,1101,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,1490,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,1728,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,2239,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,2327,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,2696,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,3385,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,3708,time,00:2:XX,incomplete
+LPD_Traffic_Stops_2026.csv,2026,3828,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,3890,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,4078,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,4080,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,4288,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,4748,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,4817,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,4818,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,5169,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,5318,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,5688,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,5689,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,6397,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,6489,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,6535,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,6677,time,14:0:XX,incomplete
+LPD_Traffic_Stops_2026.csv,2026,7426,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,7501,time,00:2\:XX,unreadable
+LPD_Traffic_Stops_2026.csv,2026,8271,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,8277,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,8529,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,8570,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,9003,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,9026,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,9281,time,03:0:XX,incomplete
+LPD_Traffic_Stops_2026.csv,2026,9572,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,9863,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,10807,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,11134,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,11138,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,11303,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,11396,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,11488,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,11659,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,11660,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,12077,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,12189,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,12402,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,13228,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,13394,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,14089,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,14183,time,00:1:XX,incomplete
+LPD_Traffic_Stops_2026.csv,2026,15196,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,15518,time,1-:47:XX,unreadable
+LPD_Traffic_Stops_2026.csv,2026,15569,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,15600,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,15762,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,16292,time,12:9:XX,incomplete
+LPD_Traffic_Stops_2026.csv,2026,16549,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,16935,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,17277,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,17579,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,19971,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,20182,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,20416,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,21132,time,81:1:XX,incomplete
+LPD_Traffic_Stops_2026.csv,2026,21269,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,22664,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,23098,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,23132,time,: :XX,no time recorded
+LPD_Traffic_Stops_2026.csv,2026,24069,record,,empty record dropped
+LPD_Traffic_Stops_2026.csv,2026,24070,record,,empty record dropped
+LPD_traffic_stops_2014.csv,2014,13898,search,0,not in codebook
+LPD_traffic_stops_2015.csv,2015,30456,search,0,not in codebook
+LPD_traffic_stops_2016.csv,2016,693,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,973,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,981,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,1040,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,1587,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,1861,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,1966,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,1968,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,2287,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,2623,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,2635,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,2826,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,2957,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,3105,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,3284,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,3379,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,3597,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,3599,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,4089,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,4096,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,4520,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,4578,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,4615,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,4623,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,4631,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,5303,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,5700,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,6798,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,6990,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,7176,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,7383,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,9547,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,11908,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,12699,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,13907,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,13986,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,14290,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,14296,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,14368,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,14574,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,14583,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,15019,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,16292,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,16650,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,16674,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,17004,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,17595,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,18280,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,18746,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,18753,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,18936,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,19610,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,20178,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,20238,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,20247,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,20385,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,20387,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,20725,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,21569,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,21846,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,22730,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,23187,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,23189,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,23382,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,24157,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,24781,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,25326,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,25355,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,25544,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,25993,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,25994,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,25995,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,26249,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,26429,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,26736,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,26938,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,27382,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,27395,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,27973,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,29312,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,29904,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,30219,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,30307,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,31375,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,31497,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,31702,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,32071,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,33999,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,34302,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,34655,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,35051,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,35138,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,36160,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,36793,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,36795,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,37457,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,37473,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,37478,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,37620,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,37626,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,38724,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,39153,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,39156,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,39732,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,39932,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,40364,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,41147,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,41795,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,43239,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,43454,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,44230,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,45015,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,45792,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,46666,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,46674,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2016.csv,2016,46684,time,#VALUE!,spreadsheet error
+LPD_traffic_stops_2017.csv,2017,143,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,198,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,199,time,00: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,260,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,533,time,23:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,728,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,763,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,841,time,00:92:XX,out of range
+LPD_traffic_stops_2017.csv,2017,897,time,11:7:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1270,time,16:2:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1371,time,12:4:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1597,time,84:8:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1598,time,90:7:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1599,time,92:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1600,time,94:6:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1808,time,03: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1986,time,93:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1987,time,94:4:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1988,time,95:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1989,time,95:9:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,1990,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,2278,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,2481,time,10:8:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,2619,time,24:00:XX,out of range
+LPD_traffic_stops_2017.csv,2017,2648,time,01:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,2932,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,3696,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,3721,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,3936,time,15:63:XX,out of range
+LPD_traffic_stops_2017.csv,2017,4673,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,4674,time,-0:80:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,5244,time,11: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,5322,time,16:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,5623,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,5624,time,`6:30:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,5772,time,21:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,5824,time,09:*2:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,6273,time,`6:45:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,6799,time,12:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,7311,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,7312,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,7313,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,7340,time,04:1:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,7611,time,13:6:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,7692,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,8108,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,8242,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,8249,time,00:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,8758,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,8759,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,8769,time,00:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,9180,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,9284,time,03:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,9392,time,13:2:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,9583,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,9956,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,10689,time,40:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,10690,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,10732,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,10749,time,00:2:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,10924,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,11314,time,10:-2:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,11535,time,23:4`:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,12221,time,00:82:XX,out of range
+LPD_traffic_stops_2017.csv,2017,12348,time,15:77:XX,out of range
+LPD_traffic_stops_2017.csv,2017,12374,time,19:3O:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,12553,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,12991,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,13167,time,1: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,13390,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,13451,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,13573,time,09:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,13646,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,14648,time,90:8:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,14879,time,02:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,15759,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,16322,time,17:70:XX,out of range
+LPD_traffic_stops_2017.csv,2017,16351,time,31:35:XX,out of range
+LPD_traffic_stops_2017.csv,2017,16352,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,16353,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,16703,time,92:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,17307,time,22:4:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,17363,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,17661,time,94:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,17787,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,18140,time,16:77:XX,out of range
+LPD_traffic_stops_2017.csv,2017,18533,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,18976,time,17:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,19509,time,23:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,19606,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,19801,time,OO:08:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,20268,time,14:84:XX,out of range
+LPD_traffic_stops_2017.csv,2017,20297,time,#NAME?,spreadsheet error
+LPD_traffic_stops_2017.csv,2017,21390,time,15:1:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,21469,time,19:1:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,22071,time,05:87:XX,out of range
+LPD_traffic_stops_2017.csv,2017,22398,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,22508,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,22509,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,22527,time,04:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,22660,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,23808,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,23973,time,16:85:XX,out of range
+LPD_traffic_stops_2017.csv,2017,24014,time,12:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,24174,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,24419,time,00:8:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,24826,time,23:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,24993,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,25084,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,25416,time,70:20:XX,out of range
+LPD_traffic_stops_2017.csv,2017,25930,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,26120,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,26242,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,26390,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,26391,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,26412,time,02:83:XX,out of range
+LPD_traffic_stops_2017.csv,2017,26438,time,00:6:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,26724,time,14:1:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,27227,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,27510,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,27514,time,@#:!:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,27638,time,82:6:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,27666,time,06:65:XX,out of range
+LPD_traffic_stops_2017.csv,2017,28102,time,01:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,28676,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,28726,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,28730,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,28745,time,00:84:XX,out of range
+LPD_traffic_stops_2017.csv,2017,29100,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,29656,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,29784,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,29873,time,08:/4:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,30059,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,30452,time,13:2:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,30516,time,01:9:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,30776,time,2: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,30777,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,30916,time,00:2:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,31031,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,31402,time,95:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,31403,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,31567,time,02: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,31730,time,10:1:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,31913,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,32344,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,32692,time,OO:09:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,32847,time,10:1:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,33061,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,33176,time,1: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,33239,time,09:1`:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,33649,time,00:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,33739,time,23: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,34470,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,34471,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,34472,time,.0:91:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,34731,time,03:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,34944,time,05:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,35196,time,34:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,35254,time,0: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,35273,time,17:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,35358,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,35403,time,11:7:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,35496,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,35719,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,35920,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,36068,time,09:1:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,36351,time,10:6:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,36439,time,13:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,36642,time,85:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,36683,time,17:1:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,36909,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,36969,time,22:7:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,36996,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,37157,time,13:8:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,37731,time,95:4:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,38246,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,38664,time,13: :XX,incomplete
+LPD_traffic_stops_2017.csv,2017,39036,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,39120,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,39369,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,39371,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,39373,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,39376,time,*7:17:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,39499,time,10:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,39615,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,39616,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,39875,time,00:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,40127,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,40902,time,11:3*:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,40979,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,41043,time,09:+0:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,41477,time,15:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,41580,time,94:8:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,42063,time,13:7:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,42235,time,14:0-:XX,unreadable
+LPD_traffic_stops_2017.csv,2017,42521,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,42660,time,32:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,42663,time,33:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,43334,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,43438,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,43778,time,92:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,43863,time,#NAME?,spreadsheet error
+LPD_traffic_stops_2017.csv,2017,44229,time,10:2:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,44262,time,09:2:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,44312,time,83:9:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,45079,time,08:0:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,45167,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,45265,time,21:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,45450,time,00:82:XX,out of range
+LPD_traffic_stops_2017.csv,2017,45505,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,45610,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,46032,time,23:5:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,46669,time,22:8:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,47219,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,47437,time,05:3:XX,incomplete
+LPD_traffic_stops_2017.csv,2017,47575,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,47658,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,47863,time,: :XX,no time recorded
+LPD_traffic_stops_2017.csv,2017,48281,record,,empty record dropped
+LPD_traffic_stops_2017.csv,2017,48282,record,,empty record dropped
+LPD_traffic_stops_2017.csv,2017,48283,record,,empty record dropped
+LPD_traffic_stops_2017.csv,2017,48312,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,141,time,12:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,146,time,14:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,866,time,92:6:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,876,time,01:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,1183,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,1184,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,1342,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,1465,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,1466,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,1998,time,10:2:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,2091,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,2225,time,08:3:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,2309,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,2310,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,2439,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,2676,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,2677,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,2955,time,11: :XX,incomplete
+LPD_traffic_stops_2019.csv,2019,3363,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,3701,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,4125,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,4500,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,4823,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,4951,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,5044,time,01:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,5152,time,22:60:XX,out of range
+LPD_traffic_stops_2019.csv,2019,5284,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,5404,time,13:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,5777,time,00:6:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,6284,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,6373,time,00:3:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,6392,time,05:8:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,6412,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,6620,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,6676,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,6872,time,13:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,7144,time,13: :XX,incomplete
+LPD_traffic_stops_2019.csv,2019,7632,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,7640,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,7825,time,84:8:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,7831,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,7883,time,10:3:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,8156,time,10:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,8321,time,15:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,8395,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,8747,time,14:3:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9035,time,80:6:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9041,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,9044,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,9147,time,21:4:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9192,time,23:2:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9196,time,43:7:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9198,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,9206,time,32:4:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9565,time,32: :XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9569,time,41:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9573,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,9768,time,30:4:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9839,time,42:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9843,time,48: :XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9871,time,14:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,9959,time,00:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,10299,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,10429,time,10:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,10483,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,10973,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,11340,time,13:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,11482,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,11751,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,11791,time,14:8:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,12562,time,24:50:XX,out of range
+LPD_traffic_stops_2019.csv,2019,12959,time,00:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,13344,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,13552,time,24:42:XX,out of range
+LPD_traffic_stops_2019.csv,2019,14816,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,14860,time,13:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,14888,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,15088,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,15168,time,12:4O:XX,unreadable
+LPD_traffic_stops_2019.csv,2019,15824,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,16123,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,16261,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,16760,time,05:8:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,16929,time,09:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,17175,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,17209,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,17498,time,03:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,17612,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,17614,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,17620,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,17741,time,10:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,18581,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,18859,time,11:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,18944,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,19242,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,19833,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,19834,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,19835,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,19877,time,09:4:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,20244,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,20433,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,20646,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,20746,time,09:2:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,20985,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,21002,time,02:4:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,21257,time,10:8:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,21307,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,21545,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,21894,time,13:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,21915,time,99:49:XX,out of range
+LPD_traffic_stops_2019.csv,2019,21919,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,22183,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,22203,time,54:4:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,22502,time,31:37:XX,out of range
+LPD_traffic_stops_2019.csv,2019,22840,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,23238,time,74:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,23403,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,23498,time,13: :XX,incomplete
+LPD_traffic_stops_2019.csv,2019,23808,time,03:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,23845,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,24463,time,09:3:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,24863,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,24969,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,25312,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,25821,time,08:4`:XX,unreadable
+LPD_traffic_stops_2019.csv,2019,25934,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,26772,time,21:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,26789,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,27093,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,27239,time,1/:47:XX,unreadable
+LPD_traffic_stops_2019.csv,2019,27452,time,14:4:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,28306,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,28617,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,29018,time,16:-0:XX,unreadable
+LPD_traffic_stops_2019.csv,2019,29095,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,29111,time,01:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29190,time,31:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29510,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,29654,time,82:6:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29700,time,83:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29704,time,10:7:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29706,time,83:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29713,time,84:2:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29769,time,84:9:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29774,time,85:8:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29980,time,81:4:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,29981,time,82:2:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,30374,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,30375,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,31437,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,31605,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,31606,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,31993,time,12:1:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,32772,time,72:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,32801,time,24:1:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,32905,time,12:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,33219,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,33220,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,33221,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,33222,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,33343,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,33683,time,23:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,33977,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,34046,time,14: :XX,incomplete
+LPD_traffic_stops_2019.csv,2019,34184,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,34607,time,08:4:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,34686,time,23:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,34711,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,34744,time,12:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,34841,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,35105,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,35219,time,15:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,35944,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,36073,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,36099,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,36904,time,31:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,36939,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,37253,time,10:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,37365,time,V1:43:XX,unreadable
+LPD_traffic_stops_2019.csv,2019,37414,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,37477,time,1/:/8:XX,unreadable
+LPD_traffic_stops_2019.csv,2019,37569,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,38115,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,38196,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,38492,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,39174,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,39178,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,39332,time,*9:4*:XX,unreadable
+LPD_traffic_stops_2019.csv,2019,39333,time,*9:48:XX,unreadable
+LPD_traffic_stops_2019.csv,2019,40201,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,40309,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,40382,time,23:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,41156,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,41233,time,23: :XX,incomplete
+LPD_traffic_stops_2019.csv,2019,41485,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,41552,time,12:-1:XX,unreadable
+LPD_traffic_stops_2019.csv,2019,41804,time,13:3:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,41915,time,21:5:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,42133,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,42514,time,32:2:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,42798,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,42805,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,42997,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,42998,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,42999,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,43113,time,: :XX,no time recorded
+LPD_traffic_stops_2019.csv,2019,43274,time,21:0:XX,incomplete
+LPD_traffic_stops_2019.csv,2019,43307,date,1970/01/01 00:00:00+00,outside file years
+LPD_traffic_stops_2019.csv,2019,43307,record,,empty record dropped

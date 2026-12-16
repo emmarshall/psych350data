@@ -1,0 +1,109 @@
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+here() starts at /Users/emma/docs/psych350data
+
+Records by year
+# A tibble: 13 × 6
+    year records first_date last_date  time_missing outcome_missing
+   <int>   <int> <date>     <date>            <int>           <int>
+ 1  2014   54256 2014-01-01 2014-12-31            0               0
+ 2  2015   45073 2015-01-01 2015-12-31            0               0
+ 3  2016   47073 2016-01-01 2016-12-31          116               0
+ 4  2017   48337 2017-01-01 2017-12-31          219               0
+ 5  2018   50768 2018-01-01 2018-12-31          288               0
+ 6  2019   43310 2019-01-01 2019-12-31          207               0
+ 7  2020   29754 2020-01-01 2020-12-31          202               0
+ 8  2021   28064 2021-01-01 2021-12-31           51               0
+ 9  2022   25014 2022-01-01 2022-12-31           65           25014
+10  2023   36630 2023-01-01 2023-12-31           92               0
+11  2024   35738 2024-01-01 2024-12-31           53               0
+12  2025   39217 2025-01-01 2025-12-31           90               0
+13  2026   24167 2026-01-01 2026-08-11           72               0
+
+Rejected raw values and dropped records
+# A tibble: 11 × 3
+   field  problem                  n
+   <chr>  <chr>                <int>
+ 1 date   outside file years       1
+ 2 race   not in codebook          3
+ 3 reason not in codebook          3
+ 4 record empty record dropped    15
+ 5 search not in codebook          2
+ 6 sex    not in codebook          4
+ 7 time   incomplete             406
+ 8 time   no time recorded       716
+ 9 time   out of range            65
+10 time   spreadsheet error      123
+11 time   unreadable             145
+
+Checks
+# A tibble: 24 × 4
+   id    status blocking
+   <chr> <chr>  <lgl>   
+ 1 S1    pass   TRUE    
+ 2 S2    pass   TRUE    
+ 3 S3    pass   TRUE    
+ 4 S4    pass   TRUE    
+ 5 S5    pass   FALSE   
+ 6 S6    FAIL   FALSE   
+ 7 F1    pass   TRUE    
+ 8 F2    pass   TRUE    
+ 9 F3    pass   TRUE    
+10 F4    pass   TRUE    
+11 F5    pass   TRUE    
+12 F6    pass   TRUE    
+13 F7    pass   TRUE    
+14 F8    pass   TRUE    
+15 F9    pass   TRUE    
+16 F10   pass   TRUE    
+17 O1    pass   TRUE    
+18 O2    pass   TRUE    
+19 O3    pass   TRUE    
+20 O4    pass   TRUE    
+21 B1    pass   TRUE    
+22 B2    pass   TRUE    
+23 B3    pass   TRUE    
+24 B4    pass   TRUE    
+   check                                                                
+   <chr>                                                                
+ 1 Each file gives one record per data line, with no parsing problems   
+ 2 Record IDs are whole numbers and unique within each file             
+ 3 Month-first dates cannot be read as day-first                        
+ 4 A column standing in for OUTCOME (TIC in 2022) is still blank        
+ 5 Every year between the first and the last has a raw file             
+ 6 Outcome is recorded in every year                                    
+ 7 Every raw record is either in lpd_data or logged as dropped          
+ 8 No field has a value where the raw field is blank                    
+ 9 Every kept code is the raw text, character for character             
+10 Every kept date matches the digits of the raw text (second reading)  
+11 Every kept time is the raw text, character for character             
+12 Midnight (00:00) appears only where the raw file says midnight       
+13 Time of day matches a lookup by hour and is missing when time is     
+14 Month and year agree with the date, and month is missing when date is
+15 Every raw value that became NA is in the issues log                  
+16 A field has a value exactly when its status is ok                    
+17 Columns, their order and their types are as documented               
+18 One row per year and fid, and neither is ever missing                
+19 Every value is in its allowed range                                  
+20 The table survives being saved and read back unchanged               
+21 Raw files are byte-for-byte the baseline files                       
+22 Raw values by status match the baseline                              
+23 Counts of every level by year match the baseline                     
+24 Every cell of lpd_data matches the baseline fingerprint for its year 
+
+Needs attention
+  S6 [FAIL] Outcome is recorded in every year. Outcome missing for most records in 2022
+✔ Setting active project to "/Users/emma/docs/psych350data".
+✔ Saving "lpd_data" to "data/lpd_data.rda".
+☐ Document your data (see <https://r-pkgs.org/data.html>).
+
+Saved 507,401 records to data/lpd_data.rda

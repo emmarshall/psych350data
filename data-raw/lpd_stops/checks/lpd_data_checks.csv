@@ -1,0 +1,25 @@
+id,group,check,status,blocking,detail
+S1,Source,"Each file gives one record per data line, with no parsing problems",pass,TRUE,
+S2,Source,Record IDs are whole numbers and unique within each file,pass,TRUE,
+S3,Source,Month-first dates cannot be read as day-first,pass,TRUE,
+S4,Source,A column standing in for OUTCOME (TIC in 2022) is still blank,pass,TRUE,
+S5,Source,Every year between the first and the last has a raw file,pass,FALSE,
+S6,Source,Outcome is recorded in every year,FAIL,FALSE,Outcome missing for most records in 2022
+F1,Fabrication,Every raw record is either in lpd_data or logged as dropped,pass,TRUE,
+F2,Fabrication,No field has a value where the raw field is blank,pass,TRUE,
+F3,Fabrication,"Every kept code is the raw text, character for character",pass,TRUE,
+F4,Fabrication,Every kept date matches the digits of the raw text (second reading),pass,TRUE,
+F5,Fabrication,"Every kept time is the raw text, character for character",pass,TRUE,
+F6,Fabrication,Midnight (00:00) appears only where the raw file says midnight,pass,TRUE,754 midnight stops
+F7,Fabrication,Time of day matches a lookup by hour and is missing when time is,pass,TRUE,
+F8,Fabrication,"Month and year agree with the date, and month is missing when date is",pass,TRUE,
+F9,Fabrication,Every raw value that became NA is in the issues log,pass,TRUE,1468 rejected values
+F10,Fabrication,A field has a value exactly when its status is ok,pass,TRUE,
+O1,Output,"Columns, their order and their types are as documented",pass,TRUE,
+O2,Output,"One row per year and fid, and neither is ever missing",pass,TRUE,
+O3,Output,Every value is in its allowed range,pass,TRUE,
+O4,Output,The table survives being saved and read back unchanged,pass,TRUE,
+B1,Baseline,Raw files are byte-for-byte the baseline files,pass,TRUE,
+B2,Baseline,Raw values by status match the baseline,pass,TRUE,
+B3,Baseline,Counts of every level by year match the baseline,pass,TRUE,
+B4,Baseline,Every cell of lpd_data matches the baseline fingerprint for its year,pass,TRUE,

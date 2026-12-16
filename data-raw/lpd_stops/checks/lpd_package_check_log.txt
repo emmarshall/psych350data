@@ -1,0 +1,32 @@
+[1] TRUE TRUE TRUE TRUE TRUE
+ℹ Setting Config/roxygen2/version to "8.0.0"
+ℹ Loading psych350data
+✖ export_helpers.R:50: @importFrom must be only 1 line long, not 2.
+ℹ The first line is "haven read_sav zap_missing zap_labels zap_label
+  is.labelled"
+Writing 'candy.Rd'
+Writing 'candy_simple.Rd'
+Writing 'cheese_data.Rd'
+Writing 'interpersonal_data.Rd'
+Writing 'self_descriptive_data.Rd'
+Writing 'football.Rd'
+Writing 'hindsight_mg_data.Rd'
+Writing 'hindsight_wg_data.Rd'
+Writing 'hotones.Rd'
+Writing 'hotones_sauces.Rd'
+Writing 'hotones_episodes.Rd'
+Writing 'huskers.Rd'
+Writing 'lpd_data.Rd'
+Writing 'mcu.Rd'
+Writing 'mock_jury.Rd'
+Writing 'parent_child_data.Rd'
+Writing 'superman.Rd'
+Writing 'superman_smes.Rd'
+Writing 'superman_movies.Rd'
+Writing 'tip_jokes.Rd'
+Writing 'psych350data-package.Rd'
+copied: TRUE 
+rows 507401 years 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 
+Saved: /var/folders/sh/jqx4668538x6gxwzqysc9hmc0000gn/T//Rtmpf2BG1x/file4b8a103a970e.sav
+sav rows 507401 cols 12 outcome NA 25014 time_of_day NA 1455 consent 4860 
+prep cols 18 
